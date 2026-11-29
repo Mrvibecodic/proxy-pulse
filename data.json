@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:37:49.103713Z",
+  "generated_at": "2026-11-29T09:43:07.085993Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43230,
+            "stars": 43231,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-11-29T07:11:38Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-29T09:13:08Z",
+            "pushed_at": "2026-11-29T09:38:08Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,48 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "b9a88d5",
+                  "message": "ddns-scripts: apply HTTPS settings to https:// URLs",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:38:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/b9a88d58c4caad01a76bc123710b5db209ea72c1"
+                },
+                {
+                  "sha": "26bced9",
+                  "message": "ddns-scripts: use HTTPS for providers that support it",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:38:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/26bced9cb3319236d88e1758199acea5ba0e2071"
+                },
+                {
+                  "sha": "a6b4bc9",
+                  "message": "ddns-scripts: use HTTPS for providers that redirect to it",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:38:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/a6b4bc9a96bdace3efa9f01f89beeb8edb2d085a"
+                },
+                {
+                  "sha": "9b185a0",
+                  "message": "ddns-scripts: use HTTPS for variomedia.de",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:38:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/9b185a05d32a3bc920f2324d225ce0388fad68b1"
+                },
+                {
+                  "sha": "907cdb8",
+                  "message": "ddns-scripts: remove ddnss.de",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:38:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/907cdb8bc912e17b0b1f596a996de70f5d948537"
+                },
+                {
+                  "sha": "100f60e",
+                  "message": "ddns-scripts: remove defunct providers",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:38:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/100f60e6a7a51cfd2b64fa8f856e612c5873306a"
+                },
+                {
                   "sha": "3f7273f",
                   "message": "ruby: backport removal of reserve_stack",
                   "author": "Josef Schlehofer",
@@ -3301,48 +3343,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-18T07:31:40Z",
                   "url": "https://github.com/openwrt/packages/commit/938bb6df0afe95be67d8c3d6cefcda3796276032"
-                },
-                {
-                  "sha": "0c7eba4",
-                  "message": "libcurl-gnutls: strip with binutils strip",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-18T07:30:58Z",
-                  "url": "https://github.com/openwrt/packages/commit/0c7eba4e2c77c237d20b11d3238eb5ad2c73c2fe"
-                },
-                {
-                  "sha": "5552d5d",
-                  "message": "libcurl-gnutls: update to 8.23.0",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-18T07:30:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/5552d5d211768b43c3fc2aae31fc4dc923ff532e"
-                },
-                {
-                  "sha": "ff23a0e",
-                  "message": "libcurl-gnutls: update to 8.20.0",
-                  "author": "Daniel Golle",
-                  "date": "2026-11-18T07:30:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/ff23a0e1b09c6c84e3ca5587cb03e48fa52e599c"
-                },
-                {
-                  "sha": "5181e84",
-                  "message": "libcurl-gnutls: update to cURL release 8.14.1",
-                  "author": "Daniel Golle",
-                  "date": "2026-11-18T07:30:32Z",
-                  "url": "https://github.com/openwrt/packages/commit/5181e8488e9d3fe44c4078008807175e884f74a0"
-                },
-                {
-                  "sha": "702ded1",
-                  "message": "curl: update to 8.23.0",
-                  "author": "Ivan Pavlov",
-                  "date": "2026-11-17T09:44:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/702ded1e54b7460016f6338b79d76f60a7bcf97d"
-                },
-                {
-                  "sha": "4207995",
-                  "message": "git: update to 2.50.2",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-17T09:43:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/4207995c230b05fda8cbb9a2571f74b7960640f6"
                 }
               ]
             },
@@ -5379,7 +5379,7 @@
             "stars": 18237,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-11-27T18:16:57Z",
+            "pushed_at": "2026-11-29T09:40:45Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "3bdc41c",
+            "sha": "cb708dd",
             "branch": "main",
-            "date": "2026-11-28T22:26:46Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/3bdc41cf0d4a0fe3c8b3d47f1df993a2ca77dcaf"
+            "date": "2026-11-28T22:36:51Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/cb708dda86c8257728e1cdd64148fb68b79a06c0"
           }
         },
         {
