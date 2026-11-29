@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:30:56.970757Z",
+  "generated_at": "2026-11-29T20:36:14.907232Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-29T18:18:32Z",
+            "pushed_at": "2026-11-29T20:31:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,20 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "37b72e5",
+                  "message": "ddns-scripts: add support for query type in busybox nslookup",
+                  "author": "Jorge Gallegos",
+                  "date": "2026-11-29T20:31:52Z",
+                  "url": "https://github.com/openwrt/packages/commit/37b72e5f2f6c1dea6008222579dea1235f324d7f"
+                },
+                {
+                  "sha": "d5a69cd",
+                  "message": "ddns-scripts: add DNSimple DNS provider and bump to v2.8.6",
+                  "author": "Jorge Gallegos",
+                  "date": "2026-11-29T20:31:52Z",
+                  "url": "https://github.com/openwrt/packages/commit/d5a69cde35330fd801944d35df4e9728a791cb54"
+                },
+                {
                   "sha": "6735879",
                   "message": "owut: update to 2026.11.26",
                   "author": "Eric Fahlgren",
@@ -3544,20 +3558,6 @@
                   "author": "Nikita Solianik",
                   "date": "2026-11-21T11:28:56Z",
                   "url": "https://github.com/openwrt/packages/commit/211801cf6c3bb6007bfc6394bcd4f731078baf9a"
-                },
-                {
-                  "sha": "a3df40f",
-                  "message": "nginx: only build luajit2 if required",
-                  "author": "Florian Wagner",
-                  "date": "2026-11-21T11:28:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/a3df40fd2b385e9875ec1c3c5be23b861a76cc7d"
-                },
-                {
-                  "sha": "da4e543",
-                  "message": "nginx: update repository of maintained naxsi module",
-                  "author": "Keiji Hata",
-                  "date": "2026-11-21T11:28:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/da4e543d768db055773a0d9f2d5678377c084a17"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "4114644",
-            "branch": "cursor/operator-wiring-sharing-5eb8",
-            "date": "2026-11-27T23:00:48Z",
-            "url": "https://github.com/grafana/grafana/commit/4114644b7c13c45aafc25b73237f52e01bce7f3f"
+            "sha": "8168407",
+            "branch": "jh/jest-ci-cache",
+            "date": "2026-11-27T13:34:22Z",
+            "url": "https://github.com/grafana/grafana/commit/8168407dced28cbc55d9f389623ecaa40bdcd783"
           }
         },
         {
@@ -5871,7 +5871,7 @@
             "stars": 10710,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-11-29T19:52:06Z",
+            "pushed_at": "2026-11-29T20:32:51Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
