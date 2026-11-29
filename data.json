@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:11:18.003691Z",
+  "generated_at": "2026-11-29T09:16:35.209862Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-29T08:54:36Z",
+            "pushed_at": "2026-11-29T09:13:08Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,69 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "9b4a086",
+                  "message": "ddns-scripts: switch simply.com to ddns.simply.com",
+                  "author": "Tom Sommer",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/9b4a08616828a75c50f9a6b53b6c4d4d1544f891"
+                },
+                {
+                  "sha": "b170bb6",
+                  "message": "ddns-scripts: apply HTTPS settings to https:// URLs",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/b170bb6e71e8d6777328a44f57fb2408d9f2bf91"
+                },
+                {
+                  "sha": "97393bb",
+                  "message": "ddns-scripts: use HTTPS for providers that support it",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/97393bb10d233a1070975eb38359a8428db06dba"
+                },
+                {
+                  "sha": "4e5e663",
+                  "message": "ddns-scripts: use HTTPS for providers that redirect to it",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/4e5e663d12f00c68fff75b932a5ec774c7fb0849"
+                },
+                {
+                  "sha": "dd9747e",
+                  "message": "ddns-scripts: update to 2.8.5",
+                  "author": "Andy Chiang",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/dd9747e191c793730fa7616de1b4237252b2ad2e"
+                },
+                {
+                  "sha": "0e3605e",
+                  "message": "ddns-scripts: use retry interval on error 127",
+                  "author": "Andy Chiang",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/0e3605ed2337633810da0a08f8bd2e8ca5b097dd"
+                },
+                {
+                  "sha": "896c944",
+                  "message": "ddns-scripts: fix debug log for interface IP",
+                  "author": "Andy Chiang",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/896c944ca04899978b7dbeaa2dbbb53c8c612166"
+                },
+                {
+                  "sha": "a9067e0",
+                  "message": "ddns-scripts: add netcup.com-v2 service",
+                  "author": "Dieter Softwaresonnenschein",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/a9067e04c7ebc44b8c804127d7cb75a7602713ae"
+                },
+                {
+                  "sha": "1ad0a1a",
+                  "message": "ddns-scripts: add ionos.com dyndns provider",
+                  "author": "Lasse Hanschen",
+                  "date": "2026-11-29T09:13:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/1ad0a1a850369a98bf8b77ba2e916d9bb82aab53"
+                },
+                {
                   "sha": "51050ed",
                   "message": "csshnpd: bump to c1.2.0 release",
                   "author": "Chris Swan",
@@ -3495,69 +3558,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-21T11:28:56Z",
                   "url": "https://github.com/openwrt/packages/commit/ec1831d4fb398e88089210ea31ac3ff94c246183"
-                },
-                {
-                  "sha": "92ed28a",
-                  "message": "nginx: update to 1.30.3",
-                  "author": "Jan Klos",
-                  "date": "2026-11-21T11:28:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/92ed28af6ebf53e5a9ac4afde9d961eab9da8144"
-                },
-                {
-                  "sha": "c3c438f",
-                  "message": "nginx: update to 1.30.2",
-                  "author": "Seo Suchan",
-                  "date": "2026-11-21T11:28:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/c3c438f0f566409e9903b7bc3e10c5f16ba5654b"
-                },
-                {
-                  "sha": "7625a21",
-                  "message": "nginx: fix module depends on nginx",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-11-21T11:28:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/7625a21049d0f7caf25c6acdf3a49f622301c6df"
-                },
-                {
-                  "sha": "0b3330b",
-                  "message": "mox-pkcs11: fix broken Makefile",
-                  "author": "Trix Taiclet",
-                  "date": "2026-11-21T10:21:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/0b3330b3ccc2d9b643db2f822b7a8d3edb41350c"
-                },
-                {
-                  "sha": "ec70338",
-                  "message": "mox-pkcs11: add new package",
-                  "author": "Tomáš Macholda",
-                  "date": "2026-11-21T10:21:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/ec70338669134a3c308c013ca7fc8730a168900f"
-                },
-                {
-                  "sha": "e61fb9a",
-                  "message": "xray-core: update to 26.11.9",
-                  "author": "Tianling Shen",
-                  "date": "2026-11-21T10:17:15Z",
-                  "url": "https://github.com/openwrt/packages/commit/e61fb9a58bebdcc0571e7600285425ddbe7bbdf5"
-                },
-                {
-                  "sha": "ea2476b",
-                  "message": "netbird: update to 0.82.0",
-                  "author": "Sami Salonen",
-                  "date": "2026-11-21T07:01:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/ea2476bc1f32115b9929a4dd58c6180fa2c92d92"
-                },
-                {
-                  "sha": "7f2a6bb",
-                  "message": "nextdns: update to version 1.50.2",
-                  "author": "Olivier Poitrey",
-                  "date": "2026-11-21T06:49:38Z",
-                  "url": "https://github.com/openwrt/packages/commit/7f2a6bbc0a95c2d213dde4399de0911ccf2ce528"
-                },
-                {
-                  "sha": "ccb56ef",
-                  "message": "banip: release 1.9.2-1",
-                  "author": "Dirk Brenken",
-                  "date": "2026-11-20T21:20:13Z",
-                  "url": "https://github.com/openwrt/packages/commit/ccb56eff0a2e913a89b9ea5d1a829a442165d1d3"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78311,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-11-29T04:08:16Z",
+            "pushed_at": "2026-11-29T09:12:49Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68017,
+            "stars": 68018,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-11-28T12:12:42Z",
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "01bdf54",
-            "branch": "main",
-            "date": "2026-11-27T08:23:59Z",
-            "url": "https://github.com/grafana/loki/commit/01bdf54ba871b2a654431a1841e74944527a859b"
+            "sha": "cc8707b",
+            "branch": "jnewbigin/logqlbench-high-cardinality-shapes",
+            "date": "2026-11-27T00:10:16Z",
+            "url": "https://github.com/grafana/loki/commit/cc8707be7f342d284fe3c522bead0c68bb1376af"
           }
         }
       ]
