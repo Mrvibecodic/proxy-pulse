@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:27:20.885160Z",
+  "generated_at": "2026-11-29T22:32:37.413108Z",
   "groups": [
     {
       "id": "cores",
@@ -4863,12 +4863,21 @@
             "stars": 175,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-11-29T21:45:18Z",
+            "pushed_at": "2026-11-29T22:30:15Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v7.9.1",
+              "tag": "v7.9.1",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.9.1",
+              "published_at": "2026-11-29T22:30:15Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v7.9.1\r\n\r\nfix(geo): the \"updated X ago\" status and the merged-list log line moved on every maintenance pass even when nothing was downloaded. They now move only on a real fetch cycle (a download or a confirmed-unchanged 304), so cache-only passes are fully silent — the same behavior as the dibdot list.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v7.9.0",
               "tag": "v7.9.0",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v7.8.2\r\n\r\nfix(core): reclaim a Mihomo left by the previous daemon before auto-start.\r\n\r\nfix(packaging): run the OpenWrt stop cleanup from service_stopped.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v7.8.1",
-              "tag": "v7.8.1",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.8.1",
-              "published_at": "2026-11-26T17:45:48Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v7.8.1\r\n\r\nfeat(web): revalidate static assets via version-based ETag.\r\n\r\nfix(packaging): start after --update when the auto-start flag is set.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "a1ee9de",
-            "branch": "evictorero/notebook-create-page",
-            "date": "2026-11-27T20:04:40Z",
-            "url": "https://github.com/grafana/grafana/commit/a1ee9def415cf06b4356bbdd868b94904824e145"
+            "sha": "0ab52a7",
+            "branch": "main",
+            "date": "2026-11-27T17:47:08Z",
+            "url": "https://github.com/grafana/grafana/commit/0ab52a7161beb3bd7963ea2a97ac41266c98e959"
           }
         },
         {
@@ -5432,10 +5432,10 @@
             }
           ],
           "last_commit": {
-            "sha": "f8cf1c1",
-            "branch": "fix-lib-backup-hash-mutable-files",
-            "date": "2026-11-27T14:46:23Z",
-            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/f8cf1c1ea1676c7d906d60ab316232c5d6b28ac9"
+            "sha": "0fc083b",
+            "branch": "cluster",
+            "date": "2026-11-27T16:38:53Z",
+            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/0fc083bd0328540aba8094cae035f82b4ab93eaa"
           }
         },
         {
