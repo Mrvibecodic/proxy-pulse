@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:50:04.030767Z",
+  "generated_at": "2026-11-29T08:55:22.630940Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29401,
+            "stars": 29402,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-11-29T08:29:51Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-29T08:49:47Z",
+            "pushed_at": "2026-11-29T08:54:36Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "5ab7c34",
+                  "message": "nano: move the default editor snippet to /usr/lib/profile.d",
+                  "author": "Daniel Golle",
+                  "date": "2026-11-29T08:54:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/5ab7c340f62e7f49d431d483b4d276a96083180f"
+                },
+                {
+                  "sha": "9827d4c",
+                  "message": "proxychains-ng: update to version 4.18",
+                  "author": "Daniel Bermond",
+                  "date": "2026-11-29T08:52:59Z",
+                  "url": "https://github.com/openwrt/packages/commit/9827d4cb1a0e0359571a7c93a54aa272dd0733b4"
+                },
+                {
+                  "sha": "4d4806f",
+                  "message": "alsa-lib: update to 1.2.16.1",
+                  "author": "James Buren",
+                  "date": "2026-11-29T08:50:23Z",
+                  "url": "https://github.com/openwrt/packages/commit/4d4806f38c69bf08d14d3e81e8aa42107887ec50"
+                },
+                {
                   "sha": "e1108a3",
                   "message": "csshnpd: bump to c1.2.1 release",
                   "author": "Chris Swan",
@@ -2032,27 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-11-25T13:28:30Z",
                   "url": "https://github.com/openwrt/packages/commit/d971e5ddd7ebd1e03e3ae8c0fe96dd3a20fccfab"
-                },
-                {
-                  "sha": "9daecef",
-                  "message": "ffmpeg: reconnect a stream the peer closes abruptly",
-                  "author": "Daniel Golle",
-                  "date": "2026-11-25T13:28:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/9daecefafcd2c1ca8c9e4c243b3029060ae722f8"
-                },
-                {
-                  "sha": "2506fba",
-                  "message": "ffmpeg: define sunxi AFBC formats for the V4L2 Request API",
-                  "author": "Mirko Vogt",
-                  "date": "2026-11-25T13:28:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/2506fbabd0fc6d182eb74374096c903fe05b17f4"
-                },
-                {
-                  "sha": "ea15f30",
-                  "message": "msmtp: add missing dependencies for msmtp-queue",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-11-25T04:44:45Z",
-                  "url": "https://github.com/openwrt/packages/commit/ea15f3057aac203c6eb2246614c2d0e9803999bf"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95016,
+            "stars": 95017,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-11-29T00:04:36Z",
