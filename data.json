@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:44:44.974125Z",
+  "generated_at": "2026-11-29T08:50:04.030767Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36209,
+            "stars": 36210,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-11-29T01:21:43Z",
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1711,
+            "stars": 1712,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-11-21T09:56:04Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-29T08:40:23Z",
+            "pushed_at": "2026-11-29T08:49:47Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "e1108a3",
+                  "message": "csshnpd: bump to c1.2.1 release",
+                  "author": "Chris Swan",
+                  "date": "2026-11-29T08:49:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/e1108a3d2fd5840a8679db02cedf1a73d8496d72"
+                },
+                {
+                  "sha": "9ec23a1",
+                  "message": "tgt: update to 1.0.98",
+                  "author": "Maxim Storchak",
+                  "date": "2026-11-29T08:48:48Z",
+                  "url": "https://github.com/openwrt/packages/commit/9ec23a1c5efe5f7166f587e222e24ec8310f5e58"
+                },
+                {
+                  "sha": "1a6a525",
+                  "message": "ripgrep: bump to 16.0.0",
+                  "author": "John Audia",
+                  "date": "2026-11-29T08:47:51Z",
+                  "url": "https://github.com/openwrt/packages/commit/1a6a525e9f2e2a394c77982fbb70c81e5824d94b"
+                },
+                {
+                  "sha": "b1a282f",
+                  "message": "xfrpc: update to 5.11.1004",
+                  "author": "Dengfeng Liu",
+                  "date": "2026-11-29T08:47:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/b1a282f5bb7759fe6a65932badde70d5eecbf5f8"
+                },
+                {
                   "sha": "a400c83",
                   "message": "luajit2: update to 2026-11-17",
                   "author": "Javier Marcet",
@@ -2025,34 +2053,6 @@
                   "author": "Roberto Andrei Bolda",
                   "date": "2026-11-25T04:44:45Z",
                   "url": "https://github.com/openwrt/packages/commit/ea15f3057aac203c6eb2246614c2d0e9803999bf"
-                },
-                {
-                  "sha": "ea11c8e",
-                  "message": "python-starlette: bump to 1.10.0",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-11-24T20:04:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/ea11c8e94b573ff83d74cec14b8f9bb31aa9483f"
-                },
-                {
-                  "sha": "2dd902e",
-                  "message": "yt-dlp: bump to 2026.11.23",
-                  "author": "George Sapkin",
-                  "date": "2026-11-24T19:15:23Z",
-                  "url": "https://github.com/openwrt/packages/commit/2dd902e9ae68a62c75ab31400fbc643a9cdfc7aa"
-                },
-                {
-                  "sha": "a831d8d",
-                  "message": "unbound: seed the odhcpd DHCP records when starting",
-                  "author": "David Härdeman",
-                  "date": "2026-11-24T16:48:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/a831d8d08229e2ab2258c9c8a5eee196c98e6423"
-                },
-                {
-                  "sha": "4063bd1",
-                  "message": "unbound: get odhcpd leases via ubus",
-                  "author": "David Härdeman",
-                  "date": "2026-11-24T16:48:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/4063bd145edb7e4876545718fbc1325a115f372d"
                 }
               ]
             },
@@ -3350,6 +3350,20 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "51050ed",
+                  "message": "csshnpd: bump to c1.2.0 release",
+                  "author": "Chris Swan",
+                  "date": "2026-11-29T08:49:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/51050edfe6188c3ab95fc9ac65d3e37101eace84"
+                },
+                {
+                  "sha": "295c3d0",
+                  "message": "telegraf: update to 1.40.4",
+                  "author": "Niklas Thorild",
+                  "date": "2026-11-29T08:47:05Z",
+                  "url": "https://github.com/openwrt/packages/commit/295c3d0df0fd830be6dcf585efb0f42d99633c45"
+                },
+                {
                   "sha": "19706cb",
                   "message": "banip: update 1.9.2-2",
                   "author": "Dirk Brenken",
@@ -3544,20 +3558,6 @@
                   "author": "Dirk Brenken",
                   "date": "2026-11-20T21:20:13Z",
                   "url": "https://github.com/openwrt/packages/commit/ccb56eff0a2e913a89b9ea5d1a829a442165d1d3"
-                },
-                {
-                  "sha": "ffed039",
-                  "message": "ruby: add test-version.sh from master",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T23:45:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/ffed039a088c83927bec1d94b94839899e5c7f27"
-                },
-                {
-                  "sha": "872db21",
-                  "message": "ruby: update to 3.4.13",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T23:45:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/872db21c37f4e0a13a62c2117f6bf6c8ec0cba0a"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "d6799a2",
-            "branch": "main",
-            "date": "2026-11-27T09:43:07Z",
-            "url": "https://github.com/grafana/grafana/commit/d6799a292ae55130f9151b4da907ebdd4e9be8bb"
+            "sha": "d8076dc",
+            "branch": "cursor/provisioning-v1beta2-read-connectors-88d7",
+            "date": "2026-11-27T08:21:37Z",
+            "url": "https://github.com/grafana/grafana/commit/d8076dcbf7e4d37fe68ede04e8f8a4218f2e310b"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "66967a8",
-            "branch": "ivkalita/dataobj-bloom-deny-list-experiment",
-            "date": "2026-11-27T07:20:04Z",
-            "url": "https://github.com/grafana/loki/commit/66967a8321378184c4339f55be36c6c40b3e0f74"
+            "sha": "01bdf54",
+            "branch": "main",
+            "date": "2026-11-27T08:23:59Z",
+            "url": "https://github.com/grafana/loki/commit/01bdf54ba871b2a654431a1841e74944527a859b"
           }
         }
       ]
