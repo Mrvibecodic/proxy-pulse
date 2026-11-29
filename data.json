@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:45:06.016054Z",
+  "generated_at": "2026-11-29T21:50:22.919785Z",
   "groups": [
     {
       "id": "cores",
@@ -4863,12 +4863,21 @@
             "stars": 175,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-11-29T21:05:07Z",
+            "pushed_at": "2026-11-29T21:45:18Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v7.9.0",
+              "tag": "v7.9.0",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.9.0",
+              "published_at": "2026-11-29T21:45:19Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v7.9.0\r\n\r\nfeat(geo): external CIDR lists bypass (issue #57).\r\n- Settings → Options → Reserved networks: external subnet lists (plain text or Mihomo `.mrs`) are downloaded daily into the same firewall bypass set — traffic to those subnets never reaches Mihomo, regardless of core restarts and reloads.\r\n- Presets RU/BY/UA/KZ/CN/IR, or any country by its two-letter code (checked against the catalog). Per-list status: CIDR count, last update, errors; one-click refresh; auto-refresh every 24 h.\r\n- Fails safe: a broken list keeps its previous copy, and on the iptables backend the `ipset` package is required — without it external lists are skipped while the built-in RFC ranges keep working.\r\n\r\nfix(install): failed downloads now say why — no HTTPS in the stock wget, timeout, DNS, or an HTTP status — instead of a bare connection error. The README also gains the OpenWrt `wget-ssl` preamble.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v7.8.4",
               "tag": "v7.8.4",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v7.8.1\r\n\r\nfeat(web): revalidate static assets via version-based ETag.\r\n\r\nfix(packaging): start after --update when the auto-start flag is set.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v7.8.0",
-              "tag": "v7.8.0",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.8.0",
-              "published_at": "2026-11-25T16:27:02Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v7.8.0\r\n\r\n### Highlights\r\n\r\n**Prizrak-Core** is now a first-class kernel in Settings and the installer, next to Mihomo Stable and Alpha (plus the lighter **Prizrak-Kroha** build).\r\n\r\nOn top of Mihomo, Prizrak-Core adds Xray-core compatibility — mux.cool, finalmask, REALITY with ML-DSA-65, XHTTP flow control, and mKCP for VLESS — and the smart proxy group.\r\n\r\nChannel names match everywhere: `mihomo-stable`, `mihomo-alpha`, `prizrak-core`, `prizrak-kroha`.\r\n\r\n### Also in this release\r\n\r\n- **Installer:** on a terminal you can choose update or reinstall, pick a kernel (including keep the current one or Prizrak-Core), set the UI port, and optionally turn on self-signed HTTPS. The final summary is shorter.\r\n- **Kernel downloads** can be cancelled mid-flight. Unused `.ssclash.prev` backups are no longer written.\r\n- On **Keenetic**, the service comes back cleanly after a self-update.\r\n- **Dashboard:** Mihomo Smart groups are treated as normal policy groups, and the auto placeholder is not shown as if you had pinned a node.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78332,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-11-29T20:10:13Z",
+            "pushed_at": "2026-11-29T21:46:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
