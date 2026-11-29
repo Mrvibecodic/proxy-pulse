@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:34:09.548114Z",
+  "generated_at": "2026-11-29T08:39:27.942112Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-29T08:34:07Z",
+            "pushed_at": "2026-11-29T08:38:49Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,41 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "d73a468",
+                  "message": "libupm: use the Python 3 integer conversion in SWIG",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-29T08:38:49Z",
+                  "url": "https://github.com/openwrt/packages/commit/d73a46815fb89eeafc74d9ec40d4ad421c59a034"
+                },
+                {
+                  "sha": "bb3258c",
+                  "message": "softethervpn: use GNU C17 for the stable 4.x source",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-29T08:37:13Z",
+                  "url": "https://github.com/openwrt/packages/commit/bb3258c66a476d138a08f9b7b01bebd32ee6233c"
+                },
+                {
+                  "sha": "a214e3e",
+                  "message": "madplay: use GNU C17 for full-NLS builds with GCC 15",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-29T08:36:50Z",
+                  "url": "https://github.com/openwrt/packages/commit/a214e3e3e7ab68deb9d2334418dd6ef702970d9c"
+                },
+                {
+                  "sha": "fd1c435",
+                  "message": "jupp: build legacy callbacks in GNU C17 mode",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-29T08:35:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/fd1c435266aa95edd86574fe815ca7354476b5c1"
+                },
+                {
+                  "sha": "d6001f3",
+                  "message": "cqueues: retain GNU C99 for the bundled DNS callbacks",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-29T08:35:29Z",
+                  "url": "https://github.com/openwrt/packages/commit/d6001f323f71f7e1b0bbce386a8b86d2d2784c0f"
+                },
+                {
                   "sha": "6cc62b0",
                   "message": "alpine: use GNU C17 for the legacy collation APIs",
                   "author": "Hauke Mehrtens",
@@ -2018,41 +2053,6 @@
                   "author": "Hannu Nyman",
                   "date": "2026-11-24T16:39:04Z",
                   "url": "https://github.com/openwrt/packages/commit/e277ccea8ce381862421cf006c6d5e02c5600ac4"
-                },
-                {
-                  "sha": "d736154",
-                  "message": "telegraf: update to 1.40.4",
-                  "author": "Niklas Thorild",
-                  "date": "2026-11-24T16:13:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/d736154a432919323404e862515a6eb5f711b542"
-                },
-                {
-                  "sha": "2658a63",
-                  "message": "python-boto3: bump to 1.44.10",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-11-24T15:52:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/2658a632b0d57c669c86c44f1c0fd8533c40a905"
-                },
-                {
-                  "sha": "d626134",
-                  "message": "python-botocore: bump to 1.44.10",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-11-24T15:52:23Z",
-                  "url": "https://github.com/openwrt/packages/commit/d626134115ae9fc71781e5a5d5ff1161cf5088ad"
-                },
-                {
-                  "sha": "f661fd0",
-                  "message": "python-eventlet: bump to 0.41.3",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-11-24T15:52:05Z",
-                  "url": "https://github.com/openwrt/packages/commit/f661fd08ab36b5efac7a767e750cc40cf6049328"
-                },
-                {
-                  "sha": "873a89b",
-                  "message": "opennds: update to 11.2.0",
-                  "author": "Rob White",
-                  "date": "2026-11-24T15:51:35Z",
-                  "url": "https://github.com/openwrt/packages/commit/873a89bcbb24305619190adfc84e01081b20c204"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "7826055",
-            "branch": "cursor/operator-runtime-clients-5eb8",
-            "date": "2026-11-26T23:30:37Z",
-            "url": "https://github.com/grafana/grafana/commit/78260557d7a10df378a63a5072854e4350ec2316"
+            "sha": "d6799a2",
+            "branch": "main",
+            "date": "2026-11-27T09:43:07Z",
+            "url": "https://github.com/grafana/grafana/commit/d6799a292ae55130f9151b4da907ebdd4e9be8bb"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "a89db62",
-            "branch": "release-please--branches--release-3.7.x",
-            "date": "2026-11-27T13:40:21Z",
-            "url": "https://github.com/grafana/loki/commit/a89db620e40867dbd5e4d810893be6bea402bbf1"
+            "sha": "66967a8",
+            "branch": "ivkalita/dataobj-bloom-deny-list-experiment",
+            "date": "2026-11-27T07:20:04Z",
+            "url": "https://github.com/grafana/loki/commit/66967a8321378184c4339f55be36c6c40b3e0f74"
           }
         }
       ]
