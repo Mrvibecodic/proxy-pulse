@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:28:50.928970Z",
+  "generated_at": "2026-11-29T08:34:09.548114Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29401,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-11-28T22:17:18Z",
+            "pushed_at": "2026-11-29T08:29:51Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-27T20:51:39Z",
+            "pushed_at": "2026-11-29T08:34:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "6cc62b0",
+                  "message": "alpine: use GNU C17 for the legacy collation APIs",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-29T08:34:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/6cc62b05dd16c87ac2797774b471b92bf80e2563"
+                },
+                {
                   "sha": "3fe8d80",
                   "message": "banip: update 1.9.2-2",
                   "author": "Dirk Brenken",
@@ -2046,13 +2053,6 @@
                   "author": "Rob White",
                   "date": "2026-11-24T15:51:35Z",
                   "url": "https://github.com/openwrt/packages/commit/873a89bcbb24305619190adfc84e01081b20c204"
-                },
-                {
-                  "sha": "99260bc",
-                  "message": "python-charset-normalizer: bump to 3.5.3",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-11-24T15:50:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/99260bce5b97574114188b33b955af303b78c092"
                 }
               ]
             },
@@ -5664,7 +5664,7 @@
           "track": "releases",
           "meta": {
             "description": "Прослойка-ру-зеркало для подписок Remnawave с расширенными возможностями",
-            "stars": 104,
+            "stars": 105,
             "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware",
             "default_branch": "main",
             "pushed_at": "2026-11-25T21:00:49Z",
