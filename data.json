@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:10:42.349965Z",
+  "generated_at": "2026-11-30T13:16:02.592137Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8212,
+            "stars": 8213,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-11-29T14:01:49Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 27748,
+            "stars": 27749,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-11-29T02:11:27Z",
@@ -5175,7 +5175,7 @@
             "stars": 78346,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T13:10:40Z",
+            "pushed_at": "2026-11-30T13:15:58Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5243,7 +5243,7 @@
             "stars": 68044,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T13:10:50Z",
+            "pushed_at": "2026-11-30T13:12:34Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
@@ -5296,10 +5296,10 @@
             }
           ],
           "last_commit": {
-            "sha": "a543043",
-            "branch": "perfloop-pr-open-e1g8nbh183",
-            "date": "2026-11-30T11:53:28Z",
-            "url": "https://github.com/prometheus/prometheus/commit/a543043808f8fe06d37e68fd1242e73c3e1f216b"
+            "sha": "3dd2b07",
+            "branch": "deps-update/react-app",
+            "date": "2026-11-28T03:55:43Z",
+            "url": "https://github.com/prometheus/prometheus/commit/3dd2b07e05e750af682b193e35c9ae2570f8e3f6"
           }
         },
         {
@@ -5311,7 +5311,7 @@
             "stars": 81709,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-11-30T13:09:56Z",
+            "pushed_at": "2026-11-30T13:13:26Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5800,7 +5800,7 @@
           "track": "releases",
           "meta": {
             "description": null,
-            "stars": 3770,
+            "stars": 3771,
             "url": "https://github.com/Zephyruso/zashboard",
             "default_branch": "main",
             "pushed_at": "2026-11-27T07:48:04Z",
@@ -5878,6 +5878,15 @@
           },
           "releases": [
             {
+              "name": "v3.2.1",
+              "tag": "v3.2.1",
+              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.2.1",
+              "published_at": "2026-11-30T13:16:01Z",
+              "prerelease": false,
+              "author": "arcane-github-automation[bot]",
+              "body": "\u003e [!NOTE]\n\u003e This release fixes security hardening across auth, agents, and project paths, along with backup reliability, GitOps redeploys, and frontend responsiveness. It also includes performance work and removes dead code.\n\n## Security\n\n- Block self password changes through the user update endpoint (#5083) (@kmendell)\n- Rate limit password change, reauth, OIDC device code, and token endpoints (#5093, #5119) (@kmendell)\n- Sign OIDC state and require a nonce on callback (#5104) (@kmendell)\n- Compare cached agent tokens in constant time (#5089) (@kmendell)\n- Limit unauthenticated agent tunnel register message size (#5084) (@kmendell)\n- Keep Rustic secrets out of the container environment (#5085) (@kmendell)\n- Enforce the upload size limit on legacy multipart uploads (#5088) (@kmendell)\n- Reject git repository URLs with embedded passwords (#5090) (@kmendell)\n- Reject project paths outside configured roots (#5135) (@kmendell)\n- Refuse to remove the projects root when destroying a project (#5133) (@kmendell)\n- Close websockets when their session is revoked (#5120) (@kmendell)\n- Answer invalid proxy actions with 400 instead of 403 (#5050) (@WTFitsmemyself)\n- Answer 404 or 405 for unmapped proxied routes instead of 403 (#5109) (@kmendell)\n\n## Backups\n\n- Exclude buildx volumes from volume backup schedules (#5063) (@neurekadev)\n- Let global project backup schedules exclude volumes (#5057) (@neurekadev)\n- Bump Rustic to v0.12.0 for its prune data-loss fix (#5077) (@neurekadev)\n- Pass OPENDAL_ENABLE_VIRTUAL_HOST_STYLE to Rustic (#5108) (@aloneangel45)\n- Apply the SELinux label=disable fallback to the system recovery helper (#5145) (@aloneangel45)\n- Time out env restore after a cancelled validation (#5087) (@kmendell)\n- Run global project backups on remote environments (#5106) (@kmendell)\n\n## Agents and Environments\n\n- Serve the agent health check over a unix socket (#5072) (@kmendell)\n- Show agents that fail requests as not responding (#5126) (@kmendell)\n- Keep the first agent disconnect reason and record lost connections (#5130) (@kmendell)\n- Stop the websocket fallback on agent registration rejection (#5142) (@kmendell)\n- Include all containers in environment automations (#5160) (@kmendell)\n- Mark row environment fields read-only in the API schema (#5170) (@jmrplens)\n- Warn when the projects directory is not mounted into the container (#5173) (@kmendell)\n\n## Projects, GitOps, and Scheduling\n\n- Resolve ECR registry credentials for the image update check (#5053) (@btajuddin)\n- Try every matching registry credential when pulling images (#5080) (@kmendell)\n- Respect the pull policy when redeploying projects (#5116) (@kmendell)\n- Redeploy GitOps projects after pushing local compose edits (#5110) (@kmendell)\n- Skip disabled repositories in GitOps syncs (#5172) (@kmendell)\n- Finish project rollback when the request is cancelled (#5132) (@kmendell)\n- Delete project image updates when destroying a project (#5098) (@kmendell)\n- Skip auto-heal restarts for containers being updated (#5095) (@kmendell)\n- Validate cron schedules the way the scheduler parses them (#5086) (@kmendell)\n- Reschedule cleanup jobs when their intervals change (#5094) (@kmendell)\n- Prune old image patch history during event cleanup (#5099) (@kmendell)\n- Allow dot-prefixed file names in git path validation (#5100) (@kmendell)\n- Record local activity tracking and align project update permissions in webhooks (#5049) (@aloneangel45)\n- Report compose load errors in the project update check (#5169) (@jmrplens)\n- Store explicit zero sync limits and backupOnSave on create (#5168) (@jmrplens)\n\n## Frontend\n\n- Defer and frame-budget table row mounting to cut navigation and click lag (#5105, #5113) (@kmendell)\n- Open backups pages without waiting for backup history (#5061) (@neurekadev)\n- Match the markdown preview toggle to editor controls (#5079) (@neurekadev)\n- Allow deleting binary files in workspaces (#5125) (@neurekadev)\n- Keep a later edit from being hidden by a deleted new file (#5137) (@neurekadev)\n- Keep an edit to a file renamed into a deleted path (#5157) (@fuadsn)\n- Stage edited text on every overwrite upload of a file (#5158) (@fuadsn)\n- Show a message when a log stream has no output yet (#5162) (@kmendell)\n- Warn when image patching lacks the containerd store (#5174) (@kmendell)\n\n## Performance\n\n- Dedupe compose file and env reads in project details (#5144) (@kmendell)\n- Batch container icon metadata and update info per page (#5152) (@kmendell)\n- Remove the stale topology cache and batch volume and sync lookups (#5153) (@kmendell)\n- Speed up slow e2e tests (#5151) (@kmendell)\n\n## Refactors, Tests, and Docs\n\n- Remove dead auth, environment, OIDC, and agent tunnel code (#5103, #5140) (@kmendell)\n- Remove unused scheduler Reschedule methods (#5101) (@kmendell)\n- Remove unused CLI client and endpoint helpers (#5102) (@kmendell)\n- Remove unused ExtractRegistryHost and reuse retention days (#5118) (@kmendell)\n- Remove unused failure messages from project operations (#5143) (@kmendell)\n- Build project metadata env once per request (#5141) (@kmendell)\n- Embed the manager URL in agent enrollment tokens (#5131) (@kmendell)\n- Split timeouts into individual settings (#5161) (@kmendell)\n- Move the compose diagnostics helper into test utils (#5149) (@kmendell)\n- Consolidate shared frontend editors and byte formatting (#5148) (@kmendell)\n- Back up and restore volumes, projects, and the system with exact file checks in e2e tests (#5092) (@neurekadev)\n- Have agents read the contributing guidelines (#5117) (@neurekadev)\n\n"
+            },
+            {
               "name": "v3.2.0",
               "tag": "v3.2.0",
               "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.2.0",
@@ -5912,15 +5921,6 @@
               "prerelease": false,
               "author": "arcane-github-automation[bot]",
               "body": "\u003e [!NOTE]\n\u003e This release fixes agent-mode startup and performance problems, tightens certificate and update verification, and corrects several Docker, Swarm, and backup behaviors. Agents now skip manager-only work, and updates are always verified.\n\n### Agent mode\n\n- Skip manager-only scheduled jobs in agent mode (#4779, @gongloo)\n- Skip manager-only RBAC and OIDC backfills on agent startup (#4776, @gongloo)\n- Avoid redundant SQLite prepared statement cache and read pool on agent (#4778, @gongloo)\n- Strip CR and LF from agent tunnel values in logs (#4771, @kmendell)\n\n### Security and updates\n\n- Reject legacy edge SPIFFE client certificates (#4795, @kmendell)\n- Remove the `newSelfUpdater` preview and always verify updates (#4773, @kmendell)\n- Bump `kit.getarcane.app/acfs` to v0.10.3 (#4796, @kmendell)\n\n### Docker and containers\n\n- Time out Docker disk usage requests (#4774, @kmendell)\n- Match digest-strategy containers to tag update records (#4772, @kmendell)\n- Pass enabled features into Docker backend builds (#4793, @kmendell)\n\n### Stacks and configuration\n\n- Keep stack `.env` across git syncs and editor saves (#4783, @NullishUsername)\n- Skip global env file writes when unchanged or read-only (#4794, @kmendell)\n\n### Backups\n\n- Copy Rustic CA bundle into the container before start (#4797, @kmendell)\n\n### Build\n\n- Exclude the embedded Scalar bundle when building without the frontend (#4777, @gongloo)\n\n"
-            },
-            {
-              "name": "v3.0.0",
-              "tag": "v3.0.0",
-              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.0.0",
-              "published_at": "2026-11-14T22:09:18Z",
-              "prerelease": false,
-              "author": "arcane-github-automation[bot]",
-              "body": "\u003e [!NOTE]\n\u003e This release adds a redesigned dashboard and activity center, live upgrade progress, customizable views, and expanded backup and GitOps capabilities. It also brings substantial performance, security, agent, and interface improvements, alongside breaking changes to legacy protocols and configuration.\n\n### Upgrades, updates, and image security\n- Stream upgrade progress and logs for individual and all-environment upgrades, aggregate activity across environments, improve update status popovers, and finalize upgrade jobs after external manager upgrades (`743a49e`, `387b17c` (#4539), `8fbf5b8`, `e63f8f5`; @kmendell).\n- Improve update details with commit notes for next-channel updates, image release notes, image creation dates and versions, detail-page update status and pull actions, and Docker Hardened Image status. Add vulnerability-based update blocking and improve risk scoring (`b55472a`, `948386d`, `163f854` (#4665), `2e00ddc` (#4708), `0d8373f` (#4692), `0fbfac4` (#4760), `835b5ca`; @kmendell).\n- Add queued-agent updates and update counts to Update all; configure parallel agent upgrades and move the all-environments limit into environment settings (`494e56e` (#4766), `74f9187`, `f01697e`; @kmendell).\n- Fix update handling for pending self-updates, scoped update deadlines and partial results, and image digest parsing. Improve scanning by resolving images to their repository digest and scanning selected images by ID (`2330877` (#4661), `7960d6a`, `bbb7fa8`, `df5a590` (#4724), `3471a4b` (#4719); @kmendell).\n\n### Dashboard and interface\n- Add customizable, saved dashboard layouts, a free-form widget grid, per-environment reclaimable space, and configurable widgets with label filters. Add grid views to lists (`5dcfc6c`, `d0f0cf1`, `9cde649`, `8d4223f`, `fdc093c`; @kmendell).\n- Redesign the activity center and refresh the overall layout, tabs, badges, and tables. Add status-badge animations, a redesigned loading bar and log viewer, and improved update views (`32acf02`, `5a3fc6b`, `617f012`, `5442a9f` (#4543), `6b7ac72`, `4c8a574`, `ccb052b`; @kmendell).\n- Improve dashboard and container status details with health icons, memory usage rings, centered stat rings, and clearer container/project labels. Hide disabled environments and show the update section on beta builds (`3910558`, `29072e3`, `66aae0d`, `7d04b16`, `da69ea6`, `f4c615b`, `0c7978a` (#4728); @kmendell).\n- Add account preferences for toast position and typography, environment color swatches and custom colors, and custom theme and brand-asset uploads. Hide sensitive values and improve the theme picker (`4bf7909`, `a0abd9b`, `6163994`, `b8a5b76` (#4666), `136c903`, `fe88cbd` (#4746), `704c5ee`, `12650c6`, `128ed88`; @kmendell).\n- Improve navigation, settings organization, sidebar and page-header layouts, mobile actions, and mobile code-editor behavior. Hide navigation from users without permissions (`58b6c3e`, `f8613a1`, `b27f503`, `c628b0f`, `e6b98a5`, `f3f0e3a` (#4738, @Mczubi), `029c86a` (#4737, @neurekadev)).\n- Improve project and stack headers, editor controls, workspace context menus, and build workspace views. Add syntax-highlighted code blocks and configurable editor tab width (`86584e7`, `5fdd04d`, `40696ed`, `611e826`, `18017b8`, `a5c97ea`, `057c794`, `9547293`; @kmendell).\n- Stabilize tables and log rendering, improve list loading and cached frontend data, and reduce frontend bundle size (`dc4b0c1`, `ece3b0a`, `1b0051b` (#4726), `afd6162` (#4729); @kmendell).\n\n### Backups, projects, and GitOps\n- Expand system backups to remote environments, improve volume backup retention and pruning, restore volume workspace files, and back up on save without requiring auto-sync (`4d7c69e` (#4715), `478f59d` (#4673, @neurekadev), `ac709be` (#4674, @neurekadev), `bb38da8` (#4675, @neurekadev), `deb583e` (#4687, @neurekadev), `64c2d63` (#4682); @kmendell for other listed changes).\n- Improve backup reliability and restore behavior: list backups across environments, return clear client errors, optimize restore selection checks, and tune scheduled disk-usage and repository pruning (`37b2c3b` (#4649), `79b2410` (#4672, @jmrplens), `156c987` (#4688, @neurekadev), `6801314`, `0971972`, `478f59d` (#4673, @neurekadev), `ac709be` (#4674, @neurekadev); @kmendell for other listed changes).\n- Improve GitOps sync and backup workflows with repository and branch defaults, synced-commit recovery, Compose override selection, sync environment variables, linked-project backup pulls, and Swarm stack-name validation (`8f97870`, `a8f5813` (#4644), `5512cc3` (#4718, @NullishUsername), `307e0d6` (#4763), `1286248` (#4659, @NullishUsername); @kmendell for other listed changes).\n- Support multiple project directories, Git repository provider links, and substitution-only global variables. Fix archived-project deletion and workspace file persistence (`82aa75b` (#4740), `6a1ebbd` (#4710), `71288d9` (#4651, @Dim145), `bc945f0` (#4703), `1070cd9`; @kmendell for other listed changes).\n- Load project and volume workspace folders on demand, improve volume folder listing and staged rename paths, and fix project file permissions and environment-file display (`3387e5a` (#4689, @neurekadev), `2f60193` (#4690, @neurekadev), `b349514` (#4768), `f93a51d`, `36cf97c`; @kmendell for other listed changes).\n\n### Agents, containers, and operations\n- Rename edge agents to Arcane agents, remove the polling agent, and migrate agents to reusable enrollment tokens. Improve agent connection recovery, tunnel restarts, host details, mTLS enrollment, and upgrade transport performance (`41e0699`, `8da6084` (#4646, @NullishUsername), `1fd0dc2`, `8378277`, `d52ad50`, `43d2cb5`, `97fe8e3` (#4742), `7954f76` (#4720), `162c5c0` (#4733); @kmendell for other listed changes).\n- Improve agent tunnel and HTTP/2 configuration, proxy performance, response-header filtering, and hostname forwarding. Dispatch notifications over the tunnel and improve notification version details (`83f46c9` (#4662), `f505fb7`, `d7f6065`, `22fbc2c`, `6ea76d7`; @kmendell).\n- Improve container stats sampling and CPU sorting, Docker list caching, and Podman Quadlet/systemd handling. Fix container exec terminal sizing and event names (`8ff8359` (#4658, @somaz94), `08659b1`, `cdd8179`, `1cd0a1b` (#4700, @Mczubi), `8953c4b` (#4759, @jmrplens); @kmendell for other listed changes).\n- Improve job-run details and history, scheduler lease recovery and efficiency, and cleanup of orphaned workflow cancellation jobs (`4701c63`, `13bb0dd`, `7b689c9`, `421c145` (#4707), `9b6b054` (#4725); @kmendell).\n- Prevent overlapping auto-heal runs while keeping recovery active after errors, and fix runtime identity handling (`d4a2aa1`, `51f9bb4`; @kmendell).\n\n### Security, configuration, and reliability\n- Strengthen password-change enforcement, password-policy settings, and account controls. Add default admin credentials through environment configuration and block email changes when OIDC account merging is enabled (`3e27477`, `a588d62` (#4747), `7171251` (#4709), `5879713` (#4741); @kmendell).\n- Harden security headers, WebSocket limits, proxy protocol handling, and path validation. Patch Echo’s IP-header spoofing issue and sanitize denied-request logging (`e840114` (#4743), `054aa6b`, `f20f081`, `e91e96c`, `9181ec8` (#4712), `ea0f187` (#4713); @kmendell).\n- Improve API-key validation, reduce duplicate telemetry, and shut down the telemetry provider cleanly. Return field-level validation errors and correct invalid-input responses (`0f45f14`, `796f04f`, `353ab2a`, `17ce4ad`; @kmendell).\n- Fix authentication token-refresh timing, permission-dependent event queries, and page loading after query errors. Add copy actions to error and warning toasts (`eddb9f2` (#4745), `21a014c`, `7174532`, `631fae1` (#4749); @kmendell).\n\n### Platform and developer changes\n- Consolidate types, prefix configuration variables with `ARCANE_`, bump modules to v3, and replace SQL migrations with Goose migrations and a v2 baseline. Remo"
             }
           ],
           "last_commit": {
