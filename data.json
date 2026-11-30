@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:12:58.160863Z",
+  "generated_at": "2026-11-30T07:18:17.216150Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43251,
+            "stars": 43252,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-11-29T07:11:38Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-30T00:36:34Z",
+            "pushed_at": "2026-11-30T07:18:17Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "c8698f5",
+                  "message": "basicstation: make the TLS constructor prototype explicit",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-30T07:18:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/c8698f57924b2824e43c2a9aaeaea0ec1faf0e08"
+                },
+                {
+                  "sha": "76e63f3",
+                  "message": "xinetd: specify GNU C17 for legacy callbacks",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-11-30T07:15:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/76e63f338e0c3ad59f72a86a06a841610e42025f"
+                },
+                {
                   "sha": "239b088",
                   "message": "Revert \"kea: bump to 3.3.4\"",
                   "author": "Noah Meyerhans",
@@ -2039,20 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-11-27T09:05:31Z",
                   "url": "https://github.com/openwrt/packages/commit/3247b51e6e503830a2caab486a668523cee70891"
-                },
-                {
-                  "sha": "4fc06f4",
-                  "message": "owut: update to 2026.11.26",
-                  "author": "Eric Fahlgren",
-                  "date": "2026-11-27T09:04:21Z",
-                  "url": "https://github.com/openwrt/packages/commit/4fc06f45126727c0cd772febff0e4243a949156a"
-                },
-                {
-                  "sha": "8721bc8",
-                  "message": "btop: move the alias snippet to /usr/lib/profile.d",
-                  "author": "Daniel Golle",
-                  "date": "2026-11-27T09:03:51Z",
-                  "url": "https://github.com/openwrt/packages/commit/8721bc82863793041cb0650f879c13903aa181e6"
                 }
               ]
             },
