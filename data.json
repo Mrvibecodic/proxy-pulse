@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:18:17.216150Z",
+  "generated_at": "2026-11-30T07:23:35.379025Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8167,
+            "stars": 8168,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-11-29T14:01:49Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-30T07:18:17Z",
+            "pushed_at": "2026-11-30T07:20:02Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "196699c",
+                  "message": "strongswan: log swanctl init warnings and errors to syslog",
+                  "author": "Florian Eckert",
+                  "date": "2026-11-30T07:20:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/196699ce410c3f8f4e3df7c08f47e92778947a4e"
+                },
+                {
+                  "sha": "b006174",
+                  "message": "strongswan: add esp_proposal to the simple configuration mode",
+                  "author": "Florian Eckert",
+                  "date": "2026-11-30T07:20:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/b006174e2b45e66c6edb64160f686ab4ceb413a0"
+                },
+                {
+                  "sha": "ba30377",
+                  "message": "strongswan: add child config for the simple configuration mode",
+                  "author": "Florian Eckert",
+                  "date": "2026-11-30T07:20:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/ba3037760bb4338e2250d797ae447a8d22e7c375"
+                },
+                {
+                  "sha": "694aeef",
+                  "message": "strongswan: add simple configuration mode to swanctl config",
+                  "author": "Florian Eckert",
+                  "date": "2026-11-30T07:20:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/694aeefd76a76700b31a96b44c2146d7f2ea4c95"
+                },
+                {
+                  "sha": "32d5874",
+                  "message": "strongswan: add revocation option to swanctl remote section",
+                  "author": "Florian Eckert",
+                  "date": "2026-11-30T07:20:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/32d58747fedca99a4e456213b06401cfaacd5422"
+                },
+                {
+                  "sha": "69f5968",
+                  "message": "strongswan: add cache_crls option to swanctl init",
+                  "author": "Florian Eckert",
+                  "date": "2026-11-30T07:20:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/69f5968f04bf7f7f3d0bfa81f602cc879e9c186e"
+                },
+                {
                   "sha": "c8698f5",
                   "message": "basicstation: make the TLS constructor prototype explicit",
                   "author": "Hauke Mehrtens",
@@ -2011,48 +2053,6 @@
                   "author": "Dirk Brenken",
                   "date": "2026-11-27T16:18:18Z",
                   "url": "https://github.com/openwrt/packages/commit/b3b37d4f602b96fd2e7a5f03ca0e966ca2bb23a7"
-                },
-                {
-                  "sha": "19501dd",
-                  "message": "iperf: fix build with PIE by respecting user CFLAGS/CXXFLAGS",
-                  "author": "Florian Eckert",
-                  "date": "2026-11-27T15:05:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/19501dda7d0c7959e9730b4dd4a650ad1d9a6e8e"
-                },
-                {
-                  "sha": "c8d1a70",
-                  "message": "gnupg2: select gnupg2 from gnupg2-utils",
-                  "author": "Florian Eckert",
-                  "date": "2026-11-27T13:31:58Z",
-                  "url": "https://github.com/openwrt/packages/commit/c8d1a7092364714e74d09024224c9c923b94c72e"
-                },
-                {
-                  "sha": "f942410",
-                  "message": "nginx: fix the build of nginx-mod-njs with GCC 15",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-27T13:18:02Z",
-                  "url": "https://github.com/openwrt/packages/commit/f942410ffe0425b9c44508e867042265454c791d"
-                },
-                {
-                  "sha": "b6fad06",
-                  "message": "isc-dhcp: restore the resolver configuration on stop",
-                  "author": "Daniel Golle",
-                  "date": "2026-11-27T09:07:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/b6fad06a7f0185ee067b3605d585ad721baafd58"
-                },
-                {
-                  "sha": "7c7ead9",
-                  "message": "isc-dhcp: replace resolv.conf.d/resolv.conf atomically",
-                  "author": "Daniel Golle",
-                  "date": "2026-11-27T09:07:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/7c7ead971f02fb484cc5eb5249637e50d390073d"
-                },
-                {
-                  "sha": "3247b51",
-                  "message": "unbound: replace resolv.conf.d/resolv.conf atomically",
-                  "author": "Daniel Golle",
-                  "date": "2026-11-27T09:05:31Z",
-                  "url": "https://github.com/openwrt/packages/commit/3247b51e6e503830a2caab486a668523cee70891"
                 }
               ]
             },
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68041,
+            "stars": 68040,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-11-30T06:22:08Z",
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 81705,
+            "stars": 81706,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-11-30T06:53:30Z",
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10725,
+            "stars": 10726,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-11-30T04:01:07Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "771ae16",
+            "sha": "edb7528",
             "branch": "main",
-            "date": "2026-11-28T01:31:01Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/771ae168d3d5e6115064835ec63870934e5a68ed"
+            "date": "2026-11-28T03:46:12Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/edb75287a68aafa4d36c79784da9765039111d2e"
           }
         },
         {
