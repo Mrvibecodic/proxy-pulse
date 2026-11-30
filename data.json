@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:06:31.290448Z",
+  "generated_at": "2026-11-30T12:11:52.020691Z",
   "groups": [
     {
       "id": "cores",
@@ -16,7 +16,7 @@
             "stars": 43253,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
-            "pushed_at": "2026-11-29T07:11:38Z",
+            "pushed_at": "2026-11-30T12:09:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71564206?v=4",
             "owner": "XTLS"
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8195,
+            "stars": 8196,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-11-29T14:01:49Z",
@@ -1190,7 +1190,7 @@
             "stars": 4691,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-11-30T10:56:07Z",
+            "pushed_at": "2026-11-30T12:11:31Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "1105a16",
+                  "message": "net-snmp: bump PKG_RELEASE",
+                  "author": "Christian Korber",
+                  "date": "2026-11-30T12:11:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/1105a16c640c489e1f62b2b12810df80004cf7d8"
+                },
+                {
+                  "sha": "cd1270d",
+                  "message": "net-snmp: add security_level option to snmpv3 config",
+                  "author": "Christian Korber",
+                  "date": "2026-11-30T12:11:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/cd1270d96bfafa5606660b935367fdf9c174fd88"
+                },
+                {
+                  "sha": "990cea4",
+                  "message": "net-snmp: add security_level for mode setting",
+                  "author": "Christian Korber",
+                  "date": "2026-11-30T12:11:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/990cea4c850d5e556a469819223f4985f18b4648"
+                },
+                {
+                  "sha": "7767a90",
+                  "message": "net-snmp: move variables auth_type, privacy_type and privacy_pass to top",
+                  "author": "Christian Korber",
+                  "date": "2026-11-30T12:11:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/7767a901579b6474be985c184955d2f1a63b5a85"
+                },
+                {
                   "sha": "7803fa0",
                   "message": "nginx: install the lua-resty modules where luajit2 finds them",
                   "author": "Josef Schlehofer",
@@ -2025,34 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-11-29T08:36:50Z",
                   "url": "https://github.com/openwrt/packages/commit/a214e3e3e7ab68deb9d2334418dd6ef702970d9c"
-                },
-                {
-                  "sha": "fd1c435",
-                  "message": "jupp: build legacy callbacks in GNU C17 mode",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-11-29T08:35:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/fd1c435266aa95edd86574fe815ca7354476b5c1"
-                },
-                {
-                  "sha": "d6001f3",
-                  "message": "cqueues: retain GNU C99 for the bundled DNS callbacks",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-11-29T08:35:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/d6001f323f71f7e1b0bbce386a8b86d2d2784c0f"
-                },
-                {
-                  "sha": "6cc62b0",
-                  "message": "alpine: use GNU C17 for the legacy collation APIs",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-11-29T08:34:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/6cc62b05dd16c87ac2797774b471b92bf80e2563"
-                },
-                {
-                  "sha": "3fe8d80",
-                  "message": "banip: update 1.9.2-2",
-                  "author": "Dirk Brenken",
-                  "date": "2026-11-27T20:36:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/3fe8d804b1f9df60e082ce6f3dd09d433384952f"
                 }
               ]
             },
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 27744,
+            "stars": 27745,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-11-29T02:11:27Z",
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78346,
+            "stars": 78347,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T12:06:37Z",
+            "pushed_at": "2026-11-30T12:09:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "1521507",
-            "branch": "RafaelPaulovic/unified-storage-embeddings-scope-limits",
-            "date": "2026-11-30T10:48:01Z",
-            "url": "https://github.com/grafana/grafana/commit/15215079ac8987e4205e7d0d01627c1e3f8ce3fa"
+            "sha": "ac5c363",
+            "branch": "alerting/gma-rule-editor-k8s-load",
+            "date": "2026-11-30T10:52:07Z",
+            "url": "https://github.com/grafana/grafana/commit/ac5c363e831dffd7e4093c072e017776c667eddc"
           }
         },
         {
@@ -5243,7 +5243,7 @@
             "stars": 68043,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T11:55:26Z",
+            "pushed_at": "2026-11-30T12:08:38Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
