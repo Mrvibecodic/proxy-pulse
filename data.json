@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:59:29.313673Z",
+  "generated_at": "2026-11-30T21:04:49.318274Z",
   "groups": [
     {
       "id": "cores",
@@ -293,7 +293,7 @@
           "track": "releases",
           "meta": {
             "description": "A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease of use.",
-            "stars": 5413,
+            "stars": 5414,
             "url": "https://github.com/remnawave/panel",
             "default_branch": "main",
             "pushed_at": "2026-11-19T03:59:59Z",
@@ -577,6 +577,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash для Android android-v0.1.27",
+              "tag": "android-v0.1.27",
+              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.27",
+              "published_at": "2026-11-30T21:00:32Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "\n### Ядро Clod Core\n\n- Встроенное ядро обновлено до Mihomo 1.19.34 с нашими доработками поверх.\n- Автовыбор сервера сам замечает, что сервер перестал отвечать, и сразу переключается на рабочий.\n- Серверы реже ошибочно считаются нерабочими: короткие сбои, переход с Wi-Fi на мобильную сеть и даже потеря связи на несколько минут после сна больше не помечают их недоступными.\n- Когда сервер снова заработал, автовыбор сам возвращается на него примерно через минуту.\n- Проверка сомнительного сервера не обрывает текущие загрузки и звонки.\n- Серверы XHTTP открывают страницы меньшим числом соединений, быстрее приходят в себя после сбоя сети и не зависают при множестве одновременных запросов.\n- После пробуждения телефона серверы Hysteria2 и TUIC отвечают сразу, а не через полминуты.\n- Маскировка соединения под браузер обновлена до свежих версий Chrome и Firefox, обновлена библиотека шифрования соединений.\n\n### Изменено\n\n- Установочный пакет стал примерно вдвое меньше.\n- В журнале видно состояние VPN-подключения и итог его восстановления, а при большом потоке строк — сколько из них пропущено.\n- Если провайдер включил приём, приложение отправляет ему служебную статистику о работе серверов — подробнее в политике конфиденциальности.\n\n### Исправлено\n\n- Когда у Wi-Fi пропадает интернет, приложение сразу переходит на мобильную сеть и перепроверяет серверы.\n- После возврата на Wi-Fi приложение снова пользуется его DNS.\n- После отключения VPN больше не мелькает прошлая подписка, а отметки серверов остаются на месте.\n- Проверка серверов без VPN сразу начинается на новой подписке, начинается заново при смене сети и сообщает, если проверить не удалось.\n- При нехватке места на устройстве подписка больше не обновляется наполовину.\n- Если импорт файла оборвался, файл подписки больше не портится.\n- Обновлённая гео-база больше не заменяется встроенной, негодная не загружается, а подключение не ждёт её долгой загрузки.\n- Фоновая проверка обновлений больше не срывается в момент пробуждения телефона."
+            },
+            {
               "name": "Clod Clash для Android android-v0.1.27-alpha.9",
               "tag": "android-v0.1.27-alpha.9",
               "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.27-alpha.9",
@@ -611,22 +620,13 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\nТолько для тестеров.\n\n### Изменено\n\n- Автовыбор сервера быстрее замечает, что сервер перестал отвечать, и переключается на рабочий, не дожидаясь очередной проверки.\n- Когда сервер снова заработал, автовыбор сам возвращается на него примерно через минуту.\n\n### Исправлено\n\n- Короткий сбой сети или переход с Wi-Fi на мобильную сеть больше не помечает рабочие серверы недоступными."
-            },
-            {
-              "name": "Clod Clash для Android android-v0.1.27-alpha.5",
-              "tag": "android-v0.1.27-alpha.5",
-              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.27-alpha.5",
-              "published_at": "2026-11-15T21:58:50Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "\nТолько для тестеров.\n\n### Изменено\n\n- Установочный пакет стал примерно вдвое меньше.\n\n### Исправлено\n\n- После пробуждения телефона серверы Hysteria2 и TUIC отвечают сразу, а не через полминуты.\n- Фоновая проверка обновлений больше не срывается в момент пробуждения телефона."
             }
           ],
           "last_commit": {
-            "sha": "bfae949",
+            "sha": "6a7910e",
             "branch": "main",
-            "date": "2026-11-30T20:32:34Z",
-            "url": "https://github.com/Mrvibecodic/clod-clash-android/commit/bfae94953e7fcfafad86ad7723735f1b063e145a"
+            "date": "2026-11-29T17:27:12Z",
+            "url": "https://github.com/Mrvibecodic/clod-clash-android/commit/6a7910eb8de4766017bc2ac982dc30400a855b25"
           }
         },
         {
@@ -5175,7 +5175,7 @@
             "stars": 78352,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T20:57:23Z",
+            "pushed_at": "2026-11-30T21:02:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "617b981",
-            "branch": "main",
-            "date": "2026-11-30T20:29:46Z",
-            "url": "https://github.com/grafana/grafana/commit/617b9811389ad8162a35b4c45610662b83f3270a"
+            "sha": "6e91bf5",
+            "branch": "dj/adaptive-logs-include-dropped-logs-include-additional-logs",
+            "date": "2026-11-30T15:30:09Z",
+            "url": "https://github.com/grafana/grafana/commit/6e91bf58f5bb59f9809ac14088897527c0162ef5"
           }
         },
         {
@@ -5588,7 +5588,7 @@
           "track": "releases",
           "meta": {
             "description": "Система для продажи подписок в тг и вебе с вебадминкой интегрированный c Remnawave 3.0.0+ (https://docs.rw)",
-            "stars": 1196,
+            "stars": 1197,
             "url": "https://github.com/BEDOLAGA-DEV/remnawave-bedolaga-telegram-bot",
             "default_branch": "main",
             "pushed_at": "2026-11-13T21:54:19Z",
