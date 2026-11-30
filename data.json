@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:16:02.592137Z",
+  "generated_at": "2026-11-30T13:21:25.386991Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36237,
+            "stars": 36238,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-11-30T11:10:48Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8213,
+            "stars": 8216,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-11-29T14:01:49Z",
@@ -963,10 +963,10 @@
             }
           ],
           "last_commit": {
-            "sha": "1108302",
+            "sha": "420b04f",
             "branch": "dev",
-            "date": "2026-11-27T18:59:09Z",
-            "url": "https://github.com/throneproj/Throne/commit/1108302181bb3f7a3fd1c2c1b7fd3b68f6c9f967"
+            "date": "2026-11-29T14:00:16Z",
+            "url": "https://github.com/throneproj/Throne/commit/420b04f726a9618670762d2f326a39828929b76b"
           }
         },
         {
@@ -4863,12 +4863,21 @@
             "stars": 175,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T13:08:58Z",
+            "pushed_at": "2026-11-30T13:20:36Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v7.9.2",
+              "tag": "v7.9.2",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.9.2",
+              "published_at": "2026-11-30T13:20:36Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v7.9.2\r\n\r\nfeat(geo): lists from ipcidr rule-providers, exceptions and own settings block for external subnet lists.\r\n- Exceptions negate the bypass at firewall level (nft geo_except / ipset clash_reserved_geo_exc); sources in parity: inline CIDRs, URL lists, selected ipcidr rule-providers.\r\n\r\nfix(geo): clean converter errors instead of raw core panics.\r\n- Classify convert-ruleset output; skip doomed conversion retries.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v7.9.1",
               "tag": "v7.9.1",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v7.8.3\r\n\r\nfeat(dashboard): smart group support.\r\n- Weights/ranks UI, stats strip, include-all dedup, selection chain dialog, pin/unpin, weight flush, live per-node group tests. Elements hide on cores without smart support.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v7.8.2",
-              "tag": "v7.8.2",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.8.2",
-              "published_at": "2026-11-27T12:03:10Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v7.8.2\r\n\r\nfix(core): reclaim a Mihomo left by the previous daemon before auto-start.\r\n\r\nfix(packaging): run the OpenWrt stop cleanup from service_stopped.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78346,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T13:15:58Z",
+            "pushed_at": "2026-11-30T13:17:54Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5243,7 +5243,7 @@
             "stars": 68044,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-11-30T13:12:34Z",
+            "pushed_at": "2026-11-30T13:21:00Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
@@ -5311,7 +5311,7 @@
             "stars": 81709,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-11-30T13:13:26Z",
+            "pushed_at": "2026-11-30T13:17:05Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
