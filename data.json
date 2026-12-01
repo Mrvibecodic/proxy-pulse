@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:53:36.832272Z",
+  "generated_at": "2026-12-01T11:58:58.442687Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-01T09:16:05Z",
+            "pushed_at": "2026-12-01T11:57:57Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "2db9615",
+                  "message": "ddns-scripts: fix ULA/deprecated IPv6 in interface mode, update to 2.8.7",
+                  "author": "Andy Chiang",
+                  "date": "2026-12-01T11:57:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/2db9615cacf5e635f851ae3dc9e24e0d33150c9e"
+                },
+                {
                   "sha": "5a1600c",
                   "message": "netatalk: add missing CONFLICTS between variants",
                   "author": "Antonio Pastor",
@@ -2046,13 +2053,6 @@
                   "author": "Daniel Bermond",
                   "date": "2026-11-29T08:52:59Z",
                   "url": "https://github.com/openwrt/packages/commit/9827d4cb1a0e0359571a7c93a54aa272dd0733b4"
-                },
-                {
-                  "sha": "4d4806f",
-                  "message": "alsa-lib: update to 1.2.16.1",
-                  "author": "James Buren",
-                  "date": "2026-11-29T08:50:23Z",
-                  "url": "https://github.com/openwrt/packages/commit/4d4806f38c69bf08d14d3e81e8aa42107887ec50"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "a127207",
+                  "message": "ddns-scripts: add nomadns.net provider",
+                  "author": "Valère Morin",
+                  "date": "2026-12-01T11:57:57Z",
+                  "url": "https://github.com/openwrt/packages/commit/a127207d35bbc03d43ece1a9e6fcba22065c9f53"
+                },
+                {
                   "sha": "9255496",
                   "message": "tailscale: update to 1.104.6",
                   "author": "Sandro Jäckel",
@@ -3551,13 +3558,6 @@
                   "author": "Noah Meyerhans",
                   "date": "2026-11-21T19:20:36Z",
                   "url": "https://github.com/openwrt/packages/commit/36bcf38e0b95786b1c39e958683cf1e6f737f5dd"
-                },
-                {
-                  "sha": "7079258",
-                  "message": "nginx: update to 1.30.7",
-                  "author": "Christian Marangi",
-                  "date": "2026-11-21T11:28:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/70792587c1d0e22d0be73cc64b8fb1e2cd4722c9"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78371,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-01T11:50:31Z",
+            "pushed_at": "2026-12-01T11:57:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "45c645b",
-            "branch": "RafaelPaulovic/unified-storage-embeddings-scope-limits",
-            "date": "2026-12-01T09:56:44Z",
-            "url": "https://github.com/grafana/grafana/commit/45c645ba29d5eaf410ad277b22840377a83fb733"
+            "sha": "a49417f",
+            "branch": "dt/2305",
+            "date": "2026-11-30T23:25:19Z",
+            "url": "https://github.com/grafana/grafana/commit/a49417fbc3023cf279e9a25e84be6f8630295759"
           }
         },
         {
@@ -5311,7 +5311,7 @@
             "stars": 81725,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-01T11:52:14Z",
+            "pushed_at": "2026-12-01T11:54:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5447,7 +5447,7 @@
             "stars": 29310,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-01T11:45:09Z",
+            "pushed_at": "2026-12-01T11:57:28Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
