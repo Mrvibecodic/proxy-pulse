@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:36:36.618059Z",
+  "generated_at": "2026-12-01T06:41:56.117010Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36256,
+            "stars": 36257,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-11-30T11:10:48Z",
@@ -5039,12 +5039,21 @@
             "stars": 95075,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
-            "pushed_at": "2026-12-01T06:36:13Z",
+            "pushed_at": "2026-12-01T06:39:09Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
             "owner": "louislam"
           },
           "releases": [
+            {
+              "name": "2.5.13",
+              "tag": "2.5.13",
+              "url": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.13",
+              "published_at": "2026-12-01T06:39:09Z",
+              "prerelease": false,
+              "author": "louislam",
+              "body": "### 🐞 Bug Fixes\r\n- #8070 fix: correct SNMPv3 session and username persistence (Thanks @PSBsrl)\r\n\r\n### ⬆️ Security Fixes\r\n- #8293 #8226 #8201 chore: Update dependencies \r\n- [Docker] Update Chromium to reject the eMudhra cert (Mainly affected real browser monitors)\r\n"
+            },
             {
               "name": "3.0.0-beta.3",
               "tag": "3.0.0-beta.3",
@@ -5080,15 +5089,6 @@
               "prerelease": false,
               "author": "louislam",
               "body": "### ⬆️ Security Fixes\r\n- #8187 fix: sandbox a dangerous library \r\n- #8167 chore: Update dependencies \r\n\r\n\r\n"
-            },
-            {
-              "name": "2.5.11",
-              "tag": "2.5.11",
-              "url": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.11",
-              "published_at": "2026-11-12T09:20:06Z",
-              "prerelease": false,
-              "author": "louislam",
-              "body": "### ⬆️ Security Fixes\r\n- #8094 chore: Update dependencies \r\n- GHSA-437w-j82f-9vjh fix: [Admin Only] RCE via an upstream package's regression (Details will be revealed after 7 days) (Thanks @Tomer-PL)\r\n"
             }
           ],
           "last_commit": {
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78361,
+            "stars": 78362,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-01T06:35:34Z",
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "14b737e",
-            "branch": "release-3.7.x",
-            "date": "2026-12-01T01:26:50Z",
-            "url": "https://github.com/grafana/loki/commit/14b737eb28e3325e7961569b6be3cda43526a9de"
+            "sha": "0d872cc",
+            "branch": "jnewbigin/enforce-max-query-intermediate-series",
+            "date": "2026-12-01T06:25:53Z",
+            "url": "https://github.com/grafana/loki/commit/0d872cc7318660863984ec262203ca85b8327c19"
           }
         }
       ]
