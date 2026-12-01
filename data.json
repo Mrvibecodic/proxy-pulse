@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:52:57.592796Z",
+  "generated_at": "2026-12-01T14:58:26.339083Z",
   "groups": [
     {
       "id": "cores",
@@ -4135,7 +4135,7 @@
           "track": "releases",
           "meta": {
             "description": "DPI bypass multi platform",
-            "stars": 17723,
+            "stars": 17724,
             "url": "https://github.com/bol-van/zapret",
             "default_branch": "master",
             "pushed_at": "2026-11-13T13:15:23Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 27773,
+            "stars": 27774,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-11-29T02:11:27Z",
@@ -5175,7 +5175,7 @@
             "stars": 78377,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-01T14:52:53Z",
+            "pushed_at": "2026-12-01T14:55:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5243,12 +5243,21 @@
             "stars": 68074,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-12-01T14:07:45Z",
+            "pushed_at": "2026-12-01T14:58:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
           },
           "releases": [
+            {
+              "name": "3.17.0-rc.0 / 2026-11-30",
+              "tag": "v3.17.0-rc.0",
+              "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0",
+              "published_at": "2026-12-01T14:55:51Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "Prometheus `v3.17.0-rc.0` is out for testing 🎉 \r\n\r\nAcross 188 PRs and 362 changed files (+41,942 / -20,606 lines, the largest code diff of the last five minor releases), 71 contributors (including 36 first-time contributors) landed major Remote Write 2.0, metadata, PromQL, and performance improvements 💪🏽 \r\n\r\nThanks everyone! ❤️ \r\n\r\n### Highlights\r\n\r\n- Remote Write 2.0 readiness: experimental `stateless` and `stateless-st` modes (#20098), per-batch exemplar coalescing onto matching series (#20070), per-field metadata delivery metrics (#20107), and WAL metadata fallback when `type-and-unit-labels` is enabled (#20223).\r\n- Metric metadata end to end: experimental `metadata-relabeling` via `__type__`, `__unit__`, and `__help__` (#20101), recording rule `metadata` blocks (#20243), automatic recording rule metadata deduction (#20274), and stripping reserved schema labels from alerts (#20407).\r\n- PromQL and histograms: bitwise operators `bitand`, `bitor`, and `bitxor` (#19827), unquoted UTF-8 and dotted names accepted by default (#20169, #20345), querying NHCB as classic histograms behind `promql-native-histograms-as-classic` (#18048), and `OpenMetricsText2.0.0-rc` scrape support (#20091).\r\n- Performance: incremental sliding windows in `rate`, `increase`, `resets`, and `changes` (#20353), in-place unary float evaluation (#20355), float-only quantile scratch buffers (#20341), lower-memory `scrapeCache` and slice-based staleness tracking (#20316, #20318, #20319, #20321, #20322), and faster XOR/histogram chunk writes (#20404).\r\n- Search API and SD: boolean `search_expr` (#20460) and `metadata-default-time-range` (#20308), Kubernetes `__meta_kubernetes_service_loadbalancer_ips` (#20411), AWS MQ SD (#19750), and Azure `machine_state` (#17851).\r\n- Security and reliability: Go 1.26.10 (#20156), `golang.org/x/net` v0.62.0 (#20211), `/graph` open-redirect fix (#20055), and TSDB WAL/exemplar replay and OTLP fixes.\r\n\r\n### Changelog\r\n\r\n- [SECURITY] Build: Bump Go to 1.26.10 (CVE-2026-111943). #20156\r\n- [SECURITY] Dependencies: Bump `golang.org/x/net` to v0.62.0 (CVE-2026-78661 / GO-2026-6860, CVE-2026-97045 / GO-2026-6866). #20211\r\n- [SECURITY] UI: Fix open redirect in the `/graph` compatibility redirect, where `..` segments in the query string were resolved into the redirect target. #20055\r\n- [CHANGE] Kubernetes SD: `__meta_kubernetes_service_loadbalancer_ip` is again populated only from `spec.loadBalancerIP`, reverting the change from 3.15. It is deprecated in favor of `__meta_kubernetes_service_loadbalancer_ips` and will be removed in Prometheus 4.0. #20411\r\n- [CHANGE] OTLP: Deprecate the `otlp-deltatocumulative` feature flag in favor of `otlp-native-delta-ingestion`. #19950\r\n- [CHANGE] PromQL: Reject an empty data label selector in the experimental `info` function. Write `info(v)` instead of `info(v, {})`. #19820\r\n- [CHANGE] Relabel: Validate static `replacement` values for `target_label: __type__` against known OpenMetrics metric types. #20101\r\n- [CHANGE] Rules: Strip reserved `__type__` and `__unit__` schema labels from `Alert.Labels`, `ALERTS`, and `ALERTS_FOR_STATE`, including when explicitly set in alerting rule or group `labels`. #20407\r\n- [FEATURE] API: Add `metadata-default-time-range` feature flag. With it, the series, label names, label values and search endpoints apply a default time range when `start` or `end` is omitted, and return a warning. #20308\r\n- [FEATURE] API: Add a `search_expr` parameter with `AND`, `OR` and `NOT` to the experimental search endpoints. #20460\r\n- [FEATURE] AWS SD: Add MQ role (`mq`) for discovering Amazon MQ brokers. #19750\r\n- [FEATURE] Azure SD: Add `__meta_azure_machine_state` label with the VM power state. It is fetched with one additional subscription-wide request per refresh. #17851\r\n- [FEATURE] Kubernetes SD: Add `__meta_kubernetes_service_loadbalancer_ips` with the comma-separated IPs from `status.loadBalancer.ingress`. #20411\r\n- [FEATURE] PromQL: Accept unquoted Unicode and dotted names by default; `--enable-feature=promql-unquoted-utf8-names` now enables unquoted printing only, while quoted printing remains the default for compatibility with earlier 3.x releases. #20169 #20345\r\n- [FEATURE] PromQL: Add bitwise binary operators `bitand`, `bitor`, and `bitxor`. #19827\r\n- [FEATURE] PromQL: Query native histograms with custom buckets (NHCB) as classic histograms behind `--enable-feature=promql-native-histograms-as-classic`. #18048\r\n- [FEATURE] Relabel: Allow reading and modifying metric metadata via `__type__`, `__unit__`, and `__help__` labels in `metric_relabel_configs` behind `--enable-feature=metadata-relabeling`. Pre-existing use of these reserved label names as temporary labels in `metric_relabel_configs` will interact with this feature when enabled. #20101\r\n- [FEATURE] Remote Write: Add experimental `mode` configuration field (`stateless`, `stateless-st`) for Remote-Write 2.0 mode negotiation and data filtering. #20098\r\n- [FEATURE] Rules: Add `--enable-feature=auto-recording-metadata` to automatically deduce series metadata for recording rules. #20274\r\n- [FEATURE] Rules: Add optional `metadata` configuration block (`help`, `type`, and `unit`) to recording rules and append configured metadata when `metadata-wal-records` or `type-and-unit-labels` is enabled. #20243\r\n- [FEATURE] UI: Support unquoted Unicode and dotted PromQL names. #20170\r\n- [ENHANCEMENT] API: The experimental search endpoints add a `returned` field to the success trailer holding the number of results in the response. #20436\r\n- [ENHANCEMENT] Remote write: Add `prometheus_remote_storage_samples_metadata_total` and `prometheus_remote_storage_histograms_metadata_total` metrics, with a `field` label (`type`, `unit`, `help`), counting samples and histograms sent via Remote Write 2.0 whose series have that metadata field set. #20107\r\n- [ENHANCEMENT] Remote write: Coalesce exemplars onto matching `io.prometheus.write.v2.TimeSeries` entries within a batch across all Remote-Write 2.0 modes (`none`, `stateless`, and `stateless-st`), enabling exemplar delivery in `stateless` and `stateless-st`. Unmatched exemplars are still sent detached in `none` mode instead of dropped. #20070\r\n- [ENHANCEMENT] Scrape: Support `OpenMetricsText2.0.0-rc` (`application/openmetrics-text;version=2.0.0-rc`) when `--enable-feature=openmetrics2` is enabled. #20091\r\n- [ENHANCEMENT] TSDB, Agent: Write the zero sample for a start timestamp (`created-timestamp-zero-ingestion`) with that start timestamp, like the samples that follow. This keeps XOR2 chunks about three times smaller. #20074\r\n- [ENHANCEMENT] TSDB: Add `prometheus_tsdb_duplicate_samples_total` and per-series commit statistics for duplicate-timestamp samples discarded during ingestion. #19711\r\n- [ENHANCEMENT] TSDB: Add `prometheus_tsdb_head_chunk_reads_of_removed_series_total` to count skipped reads of chunks belonging to series evicted from the head by `CompactSelectedSeries` or `CompactStaleHead`. #20204\r\n- [ENHANCEMENT] TSDB: Make postings context-aware to allow cancellation of queries during long postings iterations. #20406\r\n- [ENHANCEMENT] TSDB: Prevent frequent compaction notifications from starving periodic block reloads and mmap. #20161\r\n- [ENHANCEMENT] UI: Emphasize the focused graph series with a thicker line when hovering over the graph or its legend. #20470\r\n- [ENHANCEMENT] promtool: `tsdb analyze --extended` now also reports disk usage by metric name. #16701\r\n- [PERF] Agent: Clear pointer references in pooled appender slices and preallocate `sampleSeries`. #20320\r\n- [PERF] PromQL: Avoid per-step float slice shifts in `matrixIterSlice` and scan sliding windows incrementally in `rate`, `increase`, `resets`, and `changes`. #20353\r\n- [PERF] PromQL: Evaluate simple unary float functions in place on matrices and evaluate `timestamp` and `start_timestamp` over vector selectors without `rangeEval`. #20355\r\n- [PERF] PromQL: Reduce allocations in `quantile`, `quantile_over_time` and `mad_over_time` with float-only"
+            },
             {
               "name": "3.16.0 / 2026-11-04",
               "tag": "v3.16.0",
@@ -5284,15 +5293,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "- [SECURITY] Container images: Update CA certificates to distrust \"emSign ECC Root CA - G3\" and \"Comodo AAA Services root\" following the compromise of eMudhra intermediate CA private keys.\r\n- [SECURITY] Build with Go 1.27.3 to fix vulnerabilities in `net/http`, `net/textproto`, `crypto/tls` and `html/template`.\r\n- [SECURITY] Bump golang.org/x/net to v0.60.0 to fix HTTP/2 vulnerabilities (GO-2026-6603, GO-2026-6610, GO-2026-6611, GO-2026-6612, GO-2026-6617).\r\n"
-            },
-            {
-              "name": "3.13.5 / 2026-10-21",
-              "tag": "v3.13.5",
-              "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.5",
-              "published_at": "2026-10-21T12:06:36Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "- [SECURITY] Container images: Update CA certificates to distrust \"emSign ECC Root CA - G3\" and \"Comodo AAA Services root\" following the compromise of eMudhra intermediate CA private keys.\r\n- [SECURITY] Build with Go 1.26.10 to fix vulnerabilities in `net/http`, `net/textproto`, `crypto/tls` and `html/template`.\r\n- [SECURITY] Bump golang.org/x/net to v0.60.0 to fix HTTP/2 vulnerabilities (GO-2026-6603, GO-2026-6610, GO-2026-6611, GO-2026-6612, GO-2026-6617).\r\n- [SECURITY] Bump OpenTelemetry to v1.45.0 to fix exporter endpoint URLs leaking into info logs (GO-2026-6505).\r\n- [CHANGE] Building Prometheus now requires Go 1.26 or later.\r\n"
             }
           ],
           "last_commit": {
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10759,
+            "stars": 10760,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-01T04:45:26Z",
