@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:59:08.342969Z",
+  "generated_at": "2026-12-01T16:04:38.346513Z",
   "groups": [
     {
       "id": "cores",
@@ -577,6 +577,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash для Android android-v0.1.28-alpha.1",
+              "tag": "android-v0.1.28-alpha.1",
+              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.28-alpha.1",
+              "published_at": "2026-12-01T16:02:28Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\n### Ядро Clod Core\n\n- После переключения между Wi-Fi и мобильной сетью сайты открываются сразу: ядро больше не ждёт ответов на запросы, ушедшие ещё по старой сети.\n- Правила для сайтов срабатывают надёжнее: пробные соединения браузера больше не сбивают распознавание сайта, а заглавные буквы в адресе не мешают правилам.\n- Серверы XHTTP больше не пытаются работать через устаревшие соединения, а подключение не падает, если на телефоне сбиты дата и время.\n- Маскировка соединения под Firefox стала ещё ближе к настоящему браузеру.\n- Мелкие исправления для серверов Hysteria и ShadowTLS."
+            },
+            {
               "name": "Clod Clash для Android android-v0.1.27",
               "tag": "android-v0.1.27",
               "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.27",
@@ -611,15 +620,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\nТолько для тестеров.\n\n### Исправлено\n\n- Потеря связи на несколько минут, в том числе сразу после выхода телефона из сна, больше не помечает рабочие серверы недоступными."
-            },
-            {
-              "name": "Clod Clash для Android android-v0.1.27-alpha.6",
-              "tag": "android-v0.1.27-alpha.6",
-              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.27-alpha.6",
-              "published_at": "2026-11-20T20:08:28Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "\nТолько для тестеров.\n\n### Изменено\n\n- Автовыбор сервера быстрее замечает, что сервер перестал отвечать, и переключается на рабочий, не дожидаясь очередной проверки.\n- Когда сервер снова заработал, автовыбор сам возвращается на него примерно через минуту.\n\n### Исправлено\n\n- Короткий сбой сети или переход с Wi-Fi на мобильную сеть больше не помечает рабочие серверы недоступными."
             }
           ],
           "last_commit": {
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8395,
+            "stars": 8396,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-11-29T14:01:49Z",
@@ -5175,7 +5175,7 @@
             "stars": 78379,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-01T15:58:25Z",
+            "pushed_at": "2026-12-01T16:00:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "1513f64",
-            "branch": "renovate/rolldown-1.x",
-            "date": "2026-12-01T10:10:43Z",
-            "url": "https://github.com/grafana/grafana/commit/1513f647a4877bf81d1c4b9cd9d02f8236c5e74c"
+            "sha": "afe7c95",
+            "branch": "rpaulovic/structured-closed-queue-error",
+            "date": "2026-11-30T08:48:19Z",
+            "url": "https://github.com/grafana/grafana/commit/afe7c95ad38326b2a6303f962ec02e8ee3710d48"
           }
         },
         {
@@ -5447,7 +5447,7 @@
             "stars": 29312,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-01T15:51:56Z",
+            "pushed_at": "2026-12-01T16:02:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "3f6755b",
-            "branch": "chaudum/update-ssd-to-distributed-guide",
-            "date": "2026-12-01T12:09:26Z",
-            "url": "https://github.com/grafana/loki/commit/3f6755bfd62de66fe0a6b5ff5c8ddb9f22f1e5ad"
+            "sha": "b649a28",
+            "branch": "release-please--branches--release-3.7.x",
+            "date": "2026-12-01T02:09:21Z",
+            "url": "https://github.com/grafana/loki/commit/b649a287b952eaec5874a2966fc0462f61fb689b"
           }
         }
       ]
@@ -5871,7 +5871,7 @@
             "stars": 10760,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-01T15:58:30Z",
+            "pushed_at": "2026-12-01T16:00:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
