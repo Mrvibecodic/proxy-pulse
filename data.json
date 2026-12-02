@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:23:49.590155Z",
+  "generated_at": "2026-12-02T09:29:13.297586Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29443,
+            "stars": 29444,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-02T02:44:56Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-01T11:57:57Z",
+            "pushed_at": "2026-12-02T09:28:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "29ddb79",
+                  "message": "pbr: update to 1.2.4-2",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-02T09:28:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/29ddb79f928677fe7f3b7ddd2a75b280b89ea334"
+                },
+                {
                   "sha": "2db9615",
                   "message": "ddns-scripts: fix ULA/deprecated IPv6 in interface mode, update to 2.8.7",
                   "author": "Andy Chiang",
@@ -2046,13 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-11-29T08:54:36Z",
                   "url": "https://github.com/openwrt/packages/commit/5ab7c340f62e7f49d431d483b4d276a96083180f"
-                },
-                {
-                  "sha": "9827d4c",
-                  "message": "proxychains-ng: update to version 4.18",
-                  "author": "Daniel Bermond",
-                  "date": "2026-11-29T08:52:59Z",
-                  "url": "https://github.com/openwrt/packages/commit/9827d4cb1a0e0359571a7c93a54aa272dd0733b4"
                 }
               ]
             },
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78400,
+            "stars": 78401,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-02T09:22:06Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "c367813",
-            "branch": "dj/adaptive-logs-include-dropped-logs-pass-rendered-range",
-            "date": "2026-11-30T15:54:16Z",
-            "url": "https://github.com/grafana/grafana/commit/c367813a9809a3c7d1c5d6e57ac42432fa61e21b"
+            "sha": "391e932",
+            "branch": "dataviz/field-color-v2-schema",
+            "date": "2026-12-01T19:04:12Z",
+            "url": "https://github.com/grafana/grafana/commit/391e9322428001f92e3ac4c9de41332e7f56e90f"
           }
         },
         {
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68095,
+            "stars": 68097,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-01T22:04:11Z",
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18277,
+            "stars": 18278,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-02T09:21:09Z",
