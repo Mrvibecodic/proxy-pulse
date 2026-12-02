@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:01:42.694635Z",
+  "generated_at": "2026-12-02T20:07:05.809542Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-02T17:12:31Z",
+            "pushed_at": "2026-12-02T20:05:23Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "725e430",
+                  "message": "adblock: add remote allowlists",
+                  "author": "Dirk Brenken",
+                  "date": "2026-12-02T20:04:16Z",
+                  "url": "https://github.com/openwrt/packages/commit/725e4305fe94d44bef23b1c68da6f48d85e8efa5"
+                },
+                {
                   "sha": "b8aaef4",
                   "message": "wifidog: build with GNU C17",
                   "author": "Hauke Mehrtens",
@@ -2046,13 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-11-30T07:18:17Z",
                   "url": "https://github.com/openwrt/packages/commit/c8698f57924b2824e43c2a9aaeaea0ec1faf0e08"
-                },
-                {
-                  "sha": "76e63f3",
-                  "message": "xinetd: specify GNU C17 for legacy callbacks",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-11-30T07:15:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/76e63f338e0c3ad59f72a86a06a841610e42025f"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "2ce662e",
+                  "message": "adblock: add remote allowlists",
+                  "author": "Dirk Brenken",
+                  "date": "2026-12-02T20:05:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/2ce662e60cec5980c78e084934d5753fd5e98522"
+                },
+                {
                   "sha": "a52886a",
                   "message": "ddns-scripts: fix ULA/deprecated IPv6 in interface mode, update to 2.8.7",
                   "author": "Andy Chiang",
@@ -3551,13 +3558,6 @@
                   "author": "Ray Wang",
                   "date": "2026-11-22T13:51:21Z",
                   "url": "https://github.com/openwrt/packages/commit/46bea15a54460661618d52f99e5f73e4388941fb"
-                },
-                {
-                  "sha": "fcf581f",
-                  "message": "fsh: update to 4.12.0",
-                  "author": "Ray Wang",
-                  "date": "2026-11-22T13:51:05Z",
-                  "url": "https://github.com/openwrt/packages/commit/fcf581f85db82570f493d8c1cc2c653344c50c9e"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78418,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-02T19:57:59Z",
+            "pushed_at": "2026-12-02T20:06:28Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "e7d2e17",
-            "branch": "main",
-            "date": "2026-12-01T17:31:55Z",
-            "url": "https://github.com/grafana/grafana/commit/e7d2e17deddeaee5496f824ae741dfa5cec53714"
+            "sha": "ea17113",
+            "branch": "ale/manifest-kind-registry",
+            "date": "2026-12-01T19:39:26Z",
+            "url": "https://github.com/grafana/grafana/commit/ea171139af18f63f59bd637532c466ea7d840dfc"
           }
         },
         {
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10784,
+            "stars": 10785,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-02T15:50:18Z",
