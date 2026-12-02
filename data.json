@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:25:43.937668Z",
+  "generated_at": "2026-12-02T01:31:05.542808Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40503,
+            "stars": 40504,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-01T11:46:53Z",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36279,
+            "stars": 36280,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-11-30T11:10:48Z",
@@ -706,12 +706,21 @@
             "stars": 1609,
             "url": "https://github.com/flclashx/FlClashX",
             "default_branch": "main",
-            "pushed_at": "2026-12-02T00:18:32Z",
+            "pushed_at": "2026-12-02T01:28:26Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/363740857?v=4",
             "owner": "flclashx"
           },
           "releases": [
+            {
+              "name": "v0.5.10",
+              "tag": "v0.5.10",
+              "url": "https://github.com/flclashx/FlClashX/releases/tag/v0.5.10",
+              "published_at": "2026-12-02T01:26:05Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "\u003c!-- flclash:changelog:begin --\u003e\n### Features\n- **proxies** The card of the proxy in use has a thin outline, so it stands out in a long list\n\n### Bug Fixes\n- **linux** After a deb upgrade from 0.4 the install directory belongs to root again, so the Helper installs and TUN turns on — thanks to Samriel\n- **linux** On Linux with the proprietary NVIDIA driver the window shows the whole interface again instead of a corner of it — thanks to Samriel\n\n\u003c!-- flclash:changelog:end --\u003e\n\n\u003c!-- flclash:changelog:json\n{\"schemaVersion\":2,\"versions\":[{\"version\":\"0.5.10\",\"tag\":\"v0.5.10\",\"date\":\"2026-12-02\",\"prerelease\":false,\"groups\":[{\"type\":\"feat\",\"entries\":[{\"id\":\"ae45845\",\"scope\":\"proxies\",\"text\":\"The card of the proxy in use has a thin outline, so it stands out in a long list\"}]},{\"type\":\"fix\",\"entries\":[{\"id\":\"1af2def\",\"scope\":\"linux\",\"text\":\"After a deb upgrade from 0.4 the install directory belongs to root again, so the Helper installs and TUN turns on — thanks to Samriel\"},{\"id\":\"b141b04\",\"scope\":\"linux\",\"text\":\"On Linux with the proprietary NVIDIA driver the window shows the whole interface again instead of a corner of it — thanks to Samriel\"}]}]}]}\n--\u003e\n\u003cdiv align=center\u003e\n\n[![Release Downloads](https://img.shields.io/github/downloads/flclashx/FlClashX/v0.5.10/total?style=flat-square\u0026logo=github)](https://img.shields.io/github/downloads/flclashx/FlClashX/v0.5.10/)\n\n\u003c/div\u003e\n\n**Download based on your OS:**\n\n\u003cdiv align=left\u003e\n\u003ctable\u003e\n    \u003cthead align=left\u003e\n        \u003ctr\u003e\n            \u003cth\u003eOS\u003c/th\u003e\n            \u003cth\u003eDownload\u003c/th\u003e\n        \u003c/tr\u003e\n    \u003c/thead\u003e\n    \u003ctbody align=left\u003e\n        \u003ctr\u003e\n        \u003ctd\u003eAndroid\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-android-universal.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-universal-96ed89.svg?logo=android\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-android-arm64-v8a.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-ARMv8-168039.svg?logo=android\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-android-armeabi-v7a.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-ARMv7-45bf55.svg?logo=android\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-android-x86_64.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-x64-96ed89.svg?logo=android\"\u003e\u003c/a\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n        \u003ctr\u003e\n            \u003ctd\u003eWindows\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-windows-amd64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/Setup-x64-2d7d9a.svg?logo=windows\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-windows-arm64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/Setup-arm-2d7d9a.svg?logo=windows\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-windows-amd64.zip\"\u003e\u003cimg src=\"https://img.shields.io/badge/Portable-x64-67b7d1.svg?logo=windows\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-windows-arm64.zip\"\u003e\u003cimg src=\"https://img.shields.io/badge/Portable-arm-67b7d1.svg?logo=windows\"\u003e\u003c/a\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n        \u003ctr\u003e\n            \u003ctd\u003emacOS\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-macos-arm64.dmg\"\u003e\u003cimg src=\"https://img.shields.io/badge/DMG-Apple%20Silicon-%23000000.svg?logo=apple\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-macos-amd64.dmg\"\u003e\u003cimg src=\"https://img.shields.io/badge/DMG-Intel%20X64-%2300A9E0.svg?logo=apple\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-macos-amd64-legacy.dmg\"\u003e\u003cimg src=\"https://img.shields.io/badge/DMG-Intel%20Legacy%20%28macOS%2011.3%2B%29-%23808080.svg?logo=apple\"\u003e\u003c/a\u003e\u003cbr\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n        \u003ctr\u003e\n            \u003ctd\u003eLinux\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-linux-amd64.AppImage\"\u003e\u003cimg src=\"https://img.shields.io/badge/AppImage-x64-f84e29.svg?logo=linux\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-linux-amd64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DebPackage-x64-FF9966.svg?logo=debian\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/flclashx/FlClashX/releases/download/v0.5.10/FlClashX-linux-amd64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RpmPackage-x64-F1B42F.svg?logo=redhat\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://aur.archlinux.org/packages/flclashx-bin\"\u003e\u003cimg src=\"https://img.shields.io/aur/version/flclashx-bin\"\u003e\u003c/a\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n    \u003c/tbody\u003e\n\u003c/table\u003e\n\n\n\u003c/div\u003e\n\n\u003cdiv dir=\"ltr\"\u003e\n\n**List of all changes:** [English](https://github.com/flclashx/FlClashX/blob/v0.5.10/CHANGELOG.md) · [Русский](https://github.com/flclashx/FlClashX/blob/v0.5.10/CHANGELOG_RU.md)\n\n\u003c/div\u003e\n"
+            },
             {
               "name": "v0.5.9",
               "tag": "v0.5.9",
@@ -747,15 +756,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "**FlClashX 0.5.9-pre.1** для Intel-маков на macOS 11.3+ (Big Sur), где обычная сборка (macOS 12+) не запускается.\n\nТестовая сборка. Обновления, которые предложит приложение, не ставить: обычная версия на macOS 11 не стартует.\n"
-            },
-            {
-              "name": "v0.5.7",
-              "tag": "v0.5.7",
-              "url": "https://github.com/flclashx/FlClashX/releases/tag/v0.5.7",
-              "published_at": "2026-11-16T01:18:45Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "\u003c!-- flclash:changelog:begin --\u003e\n### Features\n- **headers** Theme, proxies page look, dashboard cards, app switches and the hideip and novibrate specials from a subscription apply only while its profile is selected, and the user's own settings come back on a profile that does not set them\n- **update** An update that finished downloading is installed without downloading again after the dialog was closed, and the installer is removed from the cache once the update is in\n- **dashboard** The status card shows the exit IP's country flag; with Hide IP on the app makes no IP checks at all and the flag comes from the server's name\n\n### Bug Fixes\n- **proxies** With onegroup, Global mode shows the proxies page with its group headers instead of an empty page\n- **dashboard** A long announcement is shown in full on a wide window instead of spilling out of its card or losing lines\n- **dashboard** With providermode the dashboard stays a centered column on a wide window instead of stretching each card across a row\n- **core** A proxy name a provider shares with a declared proxy always tests the provider's node instead of either one at random after a restart\n- **macos** The macOS core is built with Go 1.26 again and runs on macOS 12 Monterey\n\n\u003c!-- flclash:changelog:end --\u003e\n\n\u003c!-- flclash:changelog:json\n{\"schemaVersion\":2,\"versions\":[{\"version\":\"0.5.7\",\"tag\":\"v0.5.7\",\"date\":\"2026-11-16\",\"prerelease\":false,\"groups\":[{\"type\":\"feat\",\"entries\":[{\"id\":\"7117ff4\",\"scope\":\"headers\",\"text\":\"Theme, proxies page look, dashboard cards, app switches and the hideip and novibrate specials from a subscription apply only while its profile is selected, and the user's own settings come back on a profile that does not set them\"},{\"id\":\"5a0ea2d\",\"scope\":\"update\",\"text\":\"An update that finished downloading is installed without downloading again after the dialog was closed, and the installer is removed from the cache once the update is in\"},{\"id\":\"a58aab1\",\"scope\":\"dashboard\",\"text\":\"The status card shows the exit IP's country flag; with Hide IP on the app makes no IP checks at all and the flag comes from the server's name\"}]},{\"type\":\"fix\",\"entries\":[{\"id\":\"11ae136\",\"scope\":\"proxies\",\"text\":\"With onegroup, Global mode shows the proxies page with its group headers instead of an empty page\"},{\"id\":\"61e099c\",\"scope\":\"dashboard\",\"text\":\"A long announcement is shown in full on a wide window instead of spilling out of its card or losing lines\"},{\"id\":\"1bc0f76\",\"scope\":\"dashboard\",\"text\":\"With providermode the dashboard stays a centered column on a wide window instead of stretching each card across a row\"},{\"id\":\"d221a9c\",\"scope\":\"core\",\"text\":\"A proxy name a provider shares with a declared proxy always tests the provider's node instead of either one at random after a restart\"},{\"id\":\"ae557e7\",\"scope\":\"macos\",\"text\":\"The macOS core is built with Go 1.26 again and runs on macOS 12 Monterey\"}]}]}]}\n--\u003e\n\u003cdiv align=center\u003e\n\n[![Release Downloads](https://img.shields.io/github/downloads/pluralplay/FlClashX/v0.5.7/total?style=flat-square\u0026logo=github)](https://img.shields.io/github/downloads/pluralplay/FlClashX/v0.5.7/)\n\n\u003c/div\u003e\n\n**Download based on your OS:**\n\n\u003cdiv align=left\u003e\n\u003ctable\u003e\n    \u003cthead align=left\u003e\n        \u003ctr\u003e\n            \u003cth\u003eOS\u003c/th\u003e\n            \u003cth\u003eDownload\u003c/th\u003e\n        \u003c/tr\u003e\n    \u003c/thead\u003e\n    \u003ctbody align=left\u003e\n        \u003ctr\u003e\n        \u003ctd\u003eAndroid\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-android-universal.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-universal-96ed89.svg?logo=android\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-android-arm64-v8a.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-ARMv8-168039.svg?logo=android\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-android-armeabi-v7a.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-ARMv7-45bf55.svg?logo=android\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-android-x86_64.apk\"\u003e\u003cimg src=\"https://img.shields.io/badge/APK-x64-96ed89.svg?logo=android\"\u003e\u003c/a\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n        \u003ctr\u003e\n            \u003ctd\u003eWindows\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-windows-amd64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/Setup-x64-2d7d9a.svg?logo=windows\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-windows-arm64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/Setup-arm-2d7d9a.svg?logo=windows\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-windows-amd64.zip\"\u003e\u003cimg src=\"https://img.shields.io/badge/Portable-x64-67b7d1.svg?logo=windows\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-windows-arm64.zip\"\u003e\u003cimg src=\"https://img.shields.io/badge/Portable-arm-67b7d1.svg?logo=windows\"\u003e\u003c/a\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n        \u003ctr\u003e\n            \u003ctd\u003emacOS\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-macos-arm64.dmg\"\u003e\u003cimg src=\"https://img.shields.io/badge/DMG-Apple%20Silicon-%23000000.svg?logo=apple\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-macos-amd64.dmg\"\u003e\u003cimg src=\"https://img.shields.io/badge/DMG-Intel%20X64-%2300A9E0.svg?logo=apple\"\u003e\u003c/a\u003e\u003cbr\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n        \u003ctr\u003e\n            \u003ctd\u003eLinux\u003c/td\u003e\n            \u003ctd\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-linux-amd64.AppImage\"\u003e\u003cimg src=\"https://img.shields.io/badge/AppImage-x64-f84e29.svg?logo=linux\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-linux-amd64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DebPackage-x64-FF9966.svg?logo=debian\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://github.com/pluralplay/FlClashX/releases/download/v0.5.7/FlClashX-linux-amd64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RpmPackage-x64-F1B42F.svg?logo=redhat\"\u003e\u003c/a\u003e\u003cbr\u003e\n                \u003ca href=\"https://aur.archlinux.org/packages/flclashx-bin\"\u003e\u003cimg src=\"https://img.shields.io/aur/version/flclashx-bin\"\u003e\u003c/a\u003e\n            \u003c/td\u003e\n        \u003c/tr\u003e\n    \u003c/tbody\u003e\n\u003c/table\u003e\n\n\n\u003c/div\u003e\n\n\u003cdiv dir=\"ltr\"\u003e\n\n**List of all changes:** [English](https://github.com/pluralplay/FlClashX/blob/v0.5.7/CHANGELOG.md) · [Русский](https://github.com/pluralplay/FlClashX/blob/v0.5.7/CHANGELOG_RU.md)\n\n\u003c/div\u003e\n"
             }
           ],
           "last_commit": {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "8bbb4ef",
-            "branch": "ale/provisioning-dynamic-kinds",
-            "date": "2026-12-01T15:06:31Z",
-            "url": "https://github.com/grafana/grafana/commit/8bbb4eff1f5d1dbc071d3d293907290e99e5571d"
+            "sha": "e23a7ed",
+            "branch": "dj/adaptive-logs-include-dropped-logs-pass-rendered-range",
+            "date": "2026-12-01T15:07:07Z",
+            "url": "https://github.com/grafana/grafana/commit/e23a7edce9e09c19fc59c20666057b1b9fefb63a"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "3b874d9",
-            "branch": "release-3.7.x",
-            "date": "2026-12-01T16:26:06Z",
-            "url": "https://github.com/grafana/loki/commit/3b874d9fdb81f4c485f3114ca1c10635feff3eb6"
+            "sha": "f0cd437",
+            "branch": "release-please--branches--release-4.0.0",
+            "date": "2026-12-01T16:54:15Z",
+            "url": "https://github.com/grafana/loki/commit/f0cd4370eee1393e6b65e37b73932dd4a48feea5"
           }
         }
       ]
@@ -5720,10 +5720,10 @@
             }
           ],
           "last_commit": {
-            "sha": "7f0b40f",
-            "branch": "dev",
-            "date": "2026-11-25T21:00:49Z",
-            "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware/commit/7f0b40fe589e7941bd86a79eb6c06d312cf2be20"
+            "sha": "6ed0f34",
+            "branch": "dependabot/docker/dev/php-8.6-fpm-bookworm",
+            "date": "2026-12-01T16:28:29Z",
+            "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware/commit/6ed0f34ed30b6598b6569bbad71b52968cc187ba"
           }
         },
         {
