@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:10:46.035540Z",
+  "generated_at": "2026-12-03T18:16:09.634794Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29458,
+            "stars": 29459,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-03T16:26:54Z",
@@ -1190,7 +1190,7 @@
             "stars": 4688,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-03T17:14:12Z",
+            "pushed_at": "2026-12-03T18:13:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "8302a24",
+                  "message": "frp: add UCI service enable switches",
+                  "author": "Roc Lai",
+                  "date": "2026-12-03T18:13:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/8302a240c312d9ba3803dbe9eb8e60a4d4b62224"
+                },
+                {
                   "sha": "10c2d5b",
                   "message": "alsa-utils: update to 1.2.16",
                   "author": "James Buren",
@@ -2046,13 +2053,6 @@
                   "author": "Remi Gacogne",
                   "date": "2026-11-30T16:15:56Z",
                   "url": "https://github.com/openwrt/packages/commit/cb5ea4b9aa92fe785fe5d3bbba5ed03756ec963f"
-                },
-                {
-                  "sha": "d667a2f",
-                  "message": "radicale3: bump to 3.9.2",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-11-30T16:15:32Z",
-                  "url": "https://github.com/openwrt/packages/commit/d667a2f342b840b927ad6a79b1fb2cbd094ad7c9"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78443,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-03T18:08:02Z",
+            "pushed_at": "2026-12-03T18:15:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18301,
+            "stars": 18302,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-03T17:32:35Z",
@@ -5447,7 +5447,7 @@
             "stars": 29340,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-03T18:06:11Z",
+            "pushed_at": "2026-12-03T18:11:39Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "2cdcb53",
-            "branch": "dataobj-selector-filter-names",
-            "date": "2026-12-02T16:20:46Z",
-            "url": "https://github.com/grafana/loki/commit/2cdcb532c50ff256e418eb65c22a659d6e774f87"
+            "sha": "04e28cd",
+            "branch": "worktree-dataobj-shared-interner",
+            "date": "2026-12-02T09:40:46Z",
+            "url": "https://github.com/grafana/loki/commit/04e28cd9f0cced2c593dfff34054a417ee9a9509"
           }
         }
       ]
