@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:11:28.723537Z",
+  "generated_at": "2026-12-03T17:16:51.551351Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4688,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-03T17:11:03Z",
+            "pushed_at": "2026-12-03T17:14:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "10c2d5b",
+                  "message": "alsa-utils: update to 1.2.16",
+                  "author": "James Buren",
+                  "date": "2026-12-03T17:14:11Z",
+                  "url": "https://github.com/openwrt/packages/commit/10c2d5bad9b1e02655c8a70d3d79e135908a603d"
+                },
+                {
+                  "sha": "16e2905",
+                  "message": "python-rtslib-fb: add a version check override for CI",
+                  "author": "Andreas Hirschauer",
+                  "date": "2026-12-03T17:13:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/16e29059b2f3c623d886c38cc035586127afb079"
+                },
+                {
+                  "sha": "a692f65",
+                  "message": "python-rtslib-fb: create the /etc/target directory",
+                  "author": "Andreas Hirschauer",
+                  "date": "2026-12-03T17:13:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/a692f6545f864d0151819e786ce190911aac64dd"
+                },
+                {
+                  "sha": "e59bf0f",
+                  "message": "python-rtslib-fb: fix mounting configfs",
+                  "author": "Andreas Hirschauer",
+                  "date": "2026-12-03T17:13:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/e59bf0f4d65c078b9b58ec271be5c915e51c4408"
+                },
+                {
+                  "sha": "cc215e7",
+                  "message": "python-pyudev: update to 0.24.5",
+                  "author": "Andreas Hirschauer",
+                  "date": "2026-12-03T17:13:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/cc215e72abd1f8d0a1676b482083996eb7971dea"
+                },
+                {
+                  "sha": "5c34a14",
+                  "message": "snort3: use TSC clock and bump rules snapshot",
+                  "author": "John Audia",
+                  "date": "2026-12-03T17:11:37Z",
+                  "url": "https://github.com/openwrt/packages/commit/5c34a1494545bcc1266ca82a612e5853b66d0ab0"
+                },
+                {
                   "sha": "ae8f3ee",
                   "message": "vectorscan: update to 5.4.14",
                   "author": "John Audia",
@@ -2011,48 +2053,6 @@
                   "author": "Daniel F. Dickinson",
                   "date": "2026-11-30T16:15:32Z",
                   "url": "https://github.com/openwrt/packages/commit/d667a2f342b840b927ad6a79b1fb2cbd094ad7c9"
-                },
-                {
-                  "sha": "ea3e1b6",
-                  "message": "ddns-scripts: add nomadns.net provider",
-                  "author": "Valère Morin",
-                  "date": "2026-11-30T12:12:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/ea3e1b65c2999cf748b1af4a8be72a8beb418c7b"
-                },
-                {
-                  "sha": "1105a16",
-                  "message": "net-snmp: bump PKG_RELEASE",
-                  "author": "Christian Korber",
-                  "date": "2026-11-30T12:11:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/1105a16c640c489e1f62b2b12810df80004cf7d8"
-                },
-                {
-                  "sha": "cd1270d",
-                  "message": "net-snmp: add security_level option to snmpv3 config",
-                  "author": "Christian Korber",
-                  "date": "2026-11-30T12:11:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/cd1270d96bfafa5606660b935367fdf9c174fd88"
-                },
-                {
-                  "sha": "990cea4",
-                  "message": "net-snmp: add security_level for mode setting",
-                  "author": "Christian Korber",
-                  "date": "2026-11-30T12:11:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/990cea4c850d5e556a469819223f4985f18b4648"
-                },
-                {
-                  "sha": "7767a90",
-                  "message": "net-snmp: move variables auth_type, privacy_type and privacy_pass to top",
-                  "author": "Christian Korber",
-                  "date": "2026-11-30T12:11:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/7767a901579b6474be985c184955d2f1a63b5a85"
-                },
-                {
-                  "sha": "7803fa0",
-                  "message": "nginx: install the lua-resty modules where luajit2 finds them",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-30T10:56:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/7803fa0744076d5d656806629faa980b36f5fa20"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78442,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-03T17:01:12Z",
+            "pushed_at": "2026-12-03T17:14:34Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5379,7 +5379,7 @@
             "stars": 18301,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-12-03T17:07:06Z",
+            "pushed_at": "2026-12-03T17:17:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
@@ -5432,10 +5432,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9d5f917",
+            "sha": "79ee67f",
             "branch": "vmalert-rw-client-close-order",
-            "date": "2026-12-02T10:36:57Z",
-            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/9d5f9176cbae1614d216ef65fb1d9248b1813e70"
+            "date": "2026-12-02T10:46:26Z",
+            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/79ee67fe0072df15d37925581e818de106681ad5"
           }
         },
         {
