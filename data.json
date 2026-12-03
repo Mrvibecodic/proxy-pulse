@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:49:20.327277Z",
+  "generated_at": "2026-12-03T09:54:42.700488Z",
   "groups": [
     {
       "id": "cores",
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78435,
+            "stars": 78436,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-03T09:48:41Z",
+            "pushed_at": "2026-12-03T09:54:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68130,
+            "stars": 68129,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-03T09:34:06Z",
@@ -5249,6 +5249,15 @@
             "owner": "prometheus"
           },
           "releases": [
+            {
+              "name": "3.13.6 / 2026-12-02",
+              "tag": "v3.13.6",
+              "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
+              "published_at": "2026-12-03T09:50:22Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "- [SECURITY] Build with Go 1.26.11 to fix a vulnerability in `net/http` (GO-2026-6859).\r\n- [SECURITY] Bump golang.org/x/net to v0.62.0 to fix HTML parsing vulnerabilities (GO-2026-6860, GO-2026-6866).\r\n- [SECURITY] Bump OpenTelemetry to v1.47.0 to fix an AttributeValueLengthLimit bypass and W3C baggage parsing memory amplification (GO-2026-6974, GO-2026-6975).\r\n- [SECURITY] Bump github.com/klauspost/compress to v1.20.2 to fix a panic on two-block frames (GO-2026-6865).\r\n- [SECURITY] Bump google.golang.org/grpc to v1.83.2 to fix a server panic on missing authority or Host headers (GO-2026-6443).\r\n- [SECURITY] UI: Fix open redirect in the `/graph` compatibility redirect, where `..` segments in the query string were resolved into the redirect target. #20055\r\n- [BUGFIX] PromQL: Fix regex matchers returning false-positive matches when a capturing group is directly adjacent to a literal, e.g. `.*\\|(foo)\\|.*`. #19516\r\n- [BUGFIX] TSDB: Fix loss of out-of-order samples when a WAL checkpoint drops a series record that the out-of-order write-behind log still needs. #19737\r\n- [BUGFIX] TSDB: Keep head chunk file numbering monotonic across truncation, so out-of-order samples are not lost after a restart on a low-volume server. #20149\r\n- [BUGFIX] TSDB: Preserve mapped chunks when WAL replay merges multiple references for the same series, preventing missing out-of-order samples and duplicate in-order chunks after restart. #19805\r\n- [BUGFIX] TSDB: Fix queries that seek within a head chunk returning samples committed after the query started. #19854\r\n- [BUGFIX] Remote write: Fix a panic on config reload after an earlier reload failed. #20106\r\n- [BUGFIX] HTTP: Avoid truncating compressed responses when handlers set Content-Length. #19661\r\n"
+            },
             {
               "name": "3.17.0-rc.0 / 2026-11-30",
               "tag": "v3.17.0-rc.0",
@@ -5284,15 +5293,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "- [CHANGE] API: The experimental search endpoints now clamp `batch_size` to 1000. (#19731, @roidelapluie)\r\n- [CHANGE] Configuration: Default --web.external-url to https when --web.config.file enables TLS. (#19241, @hexonal)\r\n- [CHANGE] PromQL: Subquery samples are now included in the query TotalSamples and TotalSamplesPerStep statistics, and SamplesRead now counts reads from subqueries with an @ modifier in range queries. (#19165, @DanCech)\r\n- [CHANGE] Remote write: Stop exposing the deprecated `prometheus_remote_storage_metadata_total`, `prometheus_remote_storage_metadata_failed_total`, `prometheus_remote_storage_metadata_retried_total`, and `prometheus_remote_storage_metadata_bytes_total` metrics for Remote Write 2.0 queues. (#20080, @shilohlee98)\r\n- [CHANGE] Remote write receiver: Count Remote Write 2.x samples and histograms ingested without metadata in `prometheus_api_remote_write_without_metadata_appended_samples_total` even when `metadata-wal-records` is disabled. (#19812, @bwplotka)\r\n- [CHANGE] TSDB: Reject exemplars whose label names are not unique, instead of storing them and serving a duplicate JSON key from `/api/v1/query_exemplars`. (#19896, @Ramya-9353)\r\n- [FEATURE] API: Allow overriding PromQL Start Timestamp processing on a per-query basis using the `X-Prometheus-Use-Start-Timestamps` HTTP header. (#19066, @69iqqq)\r\n- [FEATURE] Agent: Support metadata-wal-records in Prometheus Agent mode. (#19684, @bwplotka)\r\n- [FEATURE] PromQL: Add experimental `integral()` function for computing integral-over-time of range vectors behind the `--enable-feature=promql-experimental-functions` flag. (#14440, @jjo)\r\n- [FEATURE] PromQL: Add experimental query cost estimation, actual cost reporting, and configurable execution limits, enabled with `--enable-feature=query-cost`. (#20028, @roidelapluie)\r\n- [FEATURE] PromQL: Smoothed and Anchored vector selectors are now stable and always-on. (#19697, @roidelapluie)\r\n- [FEATURE] PromQL: Use start timestamps to detect counter resets when float timeseries are queried using extended range selector modifiers (`anchored`, `smoothed`). This feature is hidden behind `use-start-timestamps` feature flag. (#18966, @vpranckaitis)\r\n- [FEATURE] Promtool: print test filename during promtool tests (#18271, @dnwe)\r\n- [FEATURE] PromQL: Allow unquoted Unicode letters and dots behind a feature flag (#20162, @roidelapluie)\r\n- [ENHANCEMENT] Search API: Warn when participating remote-read storage does not support search. (#19992, @aknuds1)\r\n- [ENHANCEMENT] Remote Read: Add native histogram prometheus_remote_read_handler_gate_wait_duration_seconds to measure concurrency-gate wait duration, including requests canceled while waiting. (#18355, @ogulcanaydogan)\r\n- [ENHANCEMENT] Remote Write: Add experimental flag `convert_nhcb_to_classic` to convert NHCB to classic histograms for external systems that dont support NHCBs. (#17205, @Naman-B-Parlecha)\r\n- [ENHANCEMENT] promtool: Add `--allow-incompatible-block-duration` so users can specify any max-block-duration instead of being restricted to the default Prometheus block durations. (#19363, @sarthaksarthak9)\r\n- [PERF] Remote write: Cache repeated OTLP histogram metric names. (#19717, @perfloop-agent)\r\n- [PERF] OpenMetrics 2.0 parser: Reuse classic histogram and summary expansion buffers across scrapes. (#19907, @bwplotka)\r\n- [PERF] PromQL: Decode only histogram sum/count (not buckets) for timestamp(), start_timestamp() and absent(). (#19738, @linasm)\r\n- [PERF] PromQL: Only select the fixed window for subqueries with an `@` modifier. (#19863, @roidelapluie)\r\n- [PERF] Remote write / TSDB: Deduplicate per-series metadata structs in memory with `unique.Handle`. (#20040, @bwplotka)\r\n- [PERF] Scrape: Avoid some copies of scrape response bodies. (#19394, @shubhgupta2104)\r\n- [PERF] TSDB: Improve XOR2 compression and append performance by selecting value windows based on encoding cost. (#19962, @roidelapluie)\r\n- [PERF] TSDB: Reduce memory used writing and reading checkpoint metadata records. (#19712, @kgeckhart)\r\n- [PERF] Scrape: Convert classic histograms to NHCB directly in the OpenMetrics 2.0 parser without wrapping in `NHCBParser`. (#19880, @bwplotka)\r\n- [PERF] Scrape: Reduce OpenMetrics 2.0 parser allocations and CPU overhead by lazily constructing composite series and exemplar labels. (#19895, @bwplotka)\r\n- [BUGFIX] Remote read: Abort failed streaming responses without writing duplicate headers or appending plain-text errors to the protobuf stream (#19749, @aknuds1)\r\n- [BUGFIX] TSDB: Fix loss of out-of-order samples when a WAL checkpoint drops a series record that the out-of-order write-behind log still needs (#19737, @replay)\r\n- [BUGFIX] TSDB: Fix queries that seek within a head chunk returning samples committed after the query started (#19854, @aknuds1)\r\n- [BUGFIX] TSDB: Preserve mapped chunks when WAL replay merges multiple references for the same series, preventing missing out-of-order samples and duplicate in-order chunks after restart (#19805, @dmatth1)\r\n- [BUGFIX] Fix auto-reload logic to reload after reverting a failed configuration change (#19838, @eholzbach)\r\n- [BUGFIX] API: Do not match metric family metadata for doubled _total and _info suffixes in experimental search API. (#19910, @tcp13equals2)\r\n- [BUGFIX] API: Reject `timeout` and `lookback_delta` values that overflow int64 instead of turning them into a negative duration (#19658, @youdie006)\r\n- [BUGFIX] API: Resolve metric family metadata for suffixed metric names in search results, in experimental search API. (#19824, @roidelapluie)\r\n- [BUGFIX] AWS SD: Describe each ElastiCache cluster once instead of twice for clusters that are not replication group members. (#19434, @ekalinin)\r\n- [BUGFIX] Build: Allow installing promtool with version-suffixed go install commands (#19754, @aknuds1)\r\n- [BUGFIX] Discovery: Fix a panic in Azure service discovery when a VM tag has a null value. (#19755, @shoemoney)\r\n- [BUGFIX] Federation: fix corruption of float native histograms. (#19679, @MichaHoffmann)\r\n- [BUGFIX] Fix ts_of_last_over_time for samples before the Unix epoch. (#19828, @fallintoplace)\r\n- [BUGFIX] Histograms: Fix ConvertNHCBToClassic inflating classic bucket counts for integer native histograms whose spans have gaps. (#19659, @youdie006)\r\n- [BUGFIX] Logging: Preserve rule and TSDB block values in JSON logs. (#19572, @shilohlee98)\r\n- [BUGFIX] OTLP receiver: Drop exemplars with timestamps more than 10 minutes in the future instead of storing them and blocking subsequent exemplars for that series. (#19812, @bwplotka)\r\n- [BUGFIX] OTLP: Count only out-of-order exemplars in `prometheus_api_otlp_out_of_order_exemplars_total`, not every rejected exemplar. (#20030, @aknuds1)\r\n- [BUGFIX] OTLP: Do not drop exemplars that have a `trace_id` or `span_id` filtered attribute in addition to a trace or span ID. The trace context now takes precedence over the colliding attribute, as required by the OpenTelemetry specification. (#20004, @krajorama)\r\n- [BUGFIX] OTLP: Do not emit `le=\"+Inf\"` twice when a histogram's explicit bounds end at `+Inf`, and warn about the bound. (#19425, @serhiy-bzhezytskyy)\r\n- [BUGFIX] OTLP: Stop dropping exemplars that arrive out of timestamp order within a data point. (#20029, @aknuds1)\r\n- [BUGFIX] OpenMetrics 2.0: Attach histogram exemplars to matching classic `_bucket` series and preserve them when scraping both native and classic histograms. (#20020, @dashpole)\r\n- [BUGFIX] PromQL: Avoid intermediate overflow in `rad()` and `deg()` conversions. (#19901, @fallintoplace)\r\n- [BUGFIX] PromQL: Consistently ignore and drop `__type__` and `__unit__` labels in `without` aggregations, `absent()`, `info()`, and binary operator fill matching. (#19986, @dashpole)\r\n- [BUGFIX] PromQL: Do not panic when printing the partial AST returned alongside a parse error. (#19797, @zenador)\r\n- [BUGFIX] PromQL: Drop __type__ and __unit__ in binary operations so they are transparent to users, similar to how __name__ is handled. (#18680, @iam-pran"
-            },
-            {
-              "name": "3.15.1 / 2026-10-21",
-              "tag": "v3.15.1",
-              "url": "https://github.com/prometheus/prometheus/releases/tag/v3.15.1",
-              "published_at": "2026-10-21T16:15:57Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "- [SECURITY] Container images: Update CA certificates to distrust \"emSign ECC Root CA - G3\" and \"Comodo AAA Services root\" following the compromise of eMudhra intermediate CA private keys.\r\n- [SECURITY] Build with Go 1.27.3 to fix vulnerabilities in `net/http`, `net/textproto`, `crypto/tls` and `html/template`.\r\n- [SECURITY] Bump golang.org/x/net to v0.60.0 to fix HTTP/2 vulnerabilities (GO-2026-6603, GO-2026-6610, GO-2026-6611, GO-2026-6612, GO-2026-6617).\r\n"
             }
           ],
           "last_commit": {
@@ -5447,7 +5447,7 @@
             "stars": 29330,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-03T09:48:00Z",
+            "pushed_at": "2026-12-03T09:51:17Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
