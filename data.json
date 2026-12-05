@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:37:07.639244Z",
+  "generated_at": "2026-12-05T20:42:27.197570Z",
   "groups": [
     {
       "id": "cores",
@@ -4336,7 +4336,7 @@
             "stars": 153,
             "url": "https://github.com/Medium1992/mihomo-proxy-ros",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T20:33:13Z",
+            "pushed_at": "2026-12-05T20:41:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/122653016?v=4",
             "owner": "Medium1992"
@@ -4863,12 +4863,21 @@
             "stars": 177,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T15:54:59Z",
+            "pushed_at": "2026-12-05T20:41:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.0.2",
+              "tag": "v8.0.2",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.0.2",
+              "published_at": "2026-12-05T20:42:00Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.0.2\r\n\r\nfix(dashboard): use the aligned smart strip table on phones too\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v8.0.1",
               "tag": "v8.0.1",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v7.9.2\r\n\r\nfeat(geo): lists from ipcidr rule-providers, exceptions and own settings block for external subnet lists.\r\n- Exceptions negate the bypass at firewall level (nft geo_except / ipset clash_reserved_geo_exc); sources in parity: inline CIDRs, URL lists, selected ipcidr rule-providers.\r\n\r\nfix(geo): clean converter errors instead of raw core panics.\r\n- Classify convert-ruleset output; skip doomed conversion retries.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v7.9.1",
-              "tag": "v7.9.1",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.9.1",
-              "published_at": "2026-11-29T22:30:15Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v7.9.1\r\n\r\nfix(geo): the \"updated X ago\" status and the merged-list log line moved on every maintenance pass even when nothing was downloaded. They now move only on a real fetch cycle (a download or a confirmed-unchanged 304), so cache-only passes are fully silent — the same behavior as the dibdot list.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78464,
+            "stars": 78465,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-05T19:52:26Z",
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68192,
+            "stars": 68193,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-04T16:43:57Z",
@@ -5311,7 +5311,7 @@
             "stars": 81785,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-05T20:19:36Z",
+            "pushed_at": "2026-12-05T20:41:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
