@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:49:57.118915Z",
+  "generated_at": "2026-12-05T15:55:15.351730Z",
   "groups": [
     {
       "id": "cores",
@@ -4745,7 +4745,7 @@
             "stars": 2373,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T09:40:43Z",
+            "pushed_at": "2026-12-05T15:55:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/131419324?v=4",
             "owner": "StressOzz"
@@ -4863,12 +4863,21 @@
             "stars": 177,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T15:00:46Z",
+            "pushed_at": "2026-12-05T15:54:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.0.1",
+              "tag": "v8.0.1",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.0.1",
+              "published_at": "2026-12-05T15:55:00Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.0.1\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.0.1).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+            },
             {
               "name": "v8.0.0",
               "tag": "v8.0.0",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v7.9.1\r\n\r\nfix(geo): the \"updated X ago\" status and the merged-list log line moved on every maintenance pass even when nothing was downloaded. They now move only on a real fetch cycle (a download or a confirmed-unchanged 304), so cache-only passes are fully silent — the same behavior as the dibdot list.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v7.9.0",
-              "tag": "v7.9.0",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.9.0",
-              "published_at": "2026-11-29T21:45:19Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v7.9.0\r\n\r\nfeat(geo): external CIDR lists bypass (issue #57).\r\n- Settings → Options → Reserved networks: external subnet lists (plain text or Mihomo `.mrs`) are downloaded daily into the same firewall bypass set — traffic to those subnets never reaches Mihomo, regardless of core restarts and reloads.\r\n- Presets RU/BY/UA/KZ/CN/IR, or any country by its two-letter code (checked against the catalog). Per-list status: CIDR count, last update, errors; one-click refresh; auto-refresh every 24 h.\r\n- Fails safe: a broken list keeps its previous copy, and on the iptables backend the `ipset` package is required — without it external lists are skipped while the built-in RFC ranges keep working.\r\n\r\nfix(install): failed downloads now say why — no HTTPS in the stock wget, timeout, DNS, or an HTTP status — instead of a bare connection error. The README also gains the OpenWrt `wget-ssl` preamble.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "b824e54",
-            "branch": "cursor/provisioning-change-set-authz-flag-a3d2",
-            "date": "2026-12-05T15:27:19Z",
-            "url": "https://github.com/grafana/grafana/commit/b824e5485051bb4c8980e0ce208f419d44b0311d"
+            "sha": "d30d10d",
+            "branch": "main",
+            "date": "2026-12-03T20:46:14Z",
+            "url": "https://github.com/grafana/grafana/commit/d30d10d304d45885831cc238d48de5cd45760ec7"
           }
         },
         {
@@ -5871,7 +5871,7 @@
             "stars": 10855,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T14:58:56Z",
+            "pushed_at": "2026-12-05T15:51:06Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "5a8850c",
+            "sha": "cac33ff",
             "branch": "main",
-            "date": "2026-12-05T14:52:24Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/5a8850c5469089fbd5390efb83a759aca5b715df"
+            "date": "2026-12-05T15:51:05Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/cac33ff3f00225d210527f6dde67db3e6726c389"
           }
         },
         {
