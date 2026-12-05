@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:53:45.063421Z",
+  "generated_at": "2026-12-05T16:59:04.281735Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40603,
+            "stars": 40604,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-04T05:43:41Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-05T16:52:17Z",
+            "pushed_at": "2026-12-05T16:58:22Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,76 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "10c444d",
+                  "message": "haproxy: update to v3.4.9",
+                  "author": "Michael Jeanson",
+                  "date": "2026-12-05T16:58:21Z",
+                  "url": "https://github.com/openwrt/packages/commit/10c444deb64dec222fd4c6c3ca27ddce18891566"
+                },
+                {
+                  "sha": "31824dd",
+                  "message": "mac-telnet: test package versions without discovery",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:57:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/31824ddc132c29689c6c3958dc02465972239e9f"
+                },
+                {
+                  "sha": "b7c51f2",
+                  "message": "mac-telnet: use explicit socket and signal prototypes",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:57:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/b7c51f2dc5aad0feb5b00c3eff6ba00990f676f3"
+                },
+                {
+                  "sha": "28455dc",
+                  "message": "vsftpd: fix the TLS callback setup prototype for GCC 15",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:57:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/28455dc660baad2131431665fdc6d0b8056bc394"
+                },
+                {
+                  "sha": "83c0833",
+                  "message": "beanstalkd: fix SIGTERM handler prototype for GCC 15",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:56:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/83c0833bd91a1fd37e04d9bbe1224da469eeadbb"
+                },
+                {
+                  "sha": "5626025",
+                  "message": "minisatip: report the release version in tarball builds",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:56:12Z",
+                  "url": "https://github.com/openwrt/packages/commit/5626025ef036a87910a6c2f0cc73c5c8acb5e051"
+                },
+                {
+                  "sha": "5475e8f",
+                  "message": "minisatip: fix CA close callbacks for GCC 15",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:56:12Z",
+                  "url": "https://github.com/openwrt/packages/commit/5475e8ffe40ac8a2746d11629eedb7ea8884f771"
+                },
+                {
+                  "sha": "7d55d7a",
+                  "message": "m4: fix gnulib nodiscard declarations for GCC 15",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:54:51Z",
+                  "url": "https://github.com/openwrt/packages/commit/7d55d7a87ca3a44b4ddde1473b28d7a5255f0dfa"
+                },
+                {
+                  "sha": "c9a9737",
+                  "message": "gatling: check the HTTP version in package CI",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:53:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/c9a973708882827a22a5ed82dc17a1c0ec33e2db"
+                },
+                {
+                  "sha": "1d2d681",
+                  "message": "gatling: build against libowfat using GNU C17",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:53:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/1d2d6812857f447f2c302e4fe52920f851cdce8f"
+                },
+                {
                   "sha": "b32628f",
                   "message": "open-plc-utils: update to latest upstream version",
                   "author": "Michael Heimpold",
@@ -1983,76 +2053,6 @@
                   "author": "Dirk Brenken",
                   "date": "2026-12-04T16:20:31Z",
                   "url": "https://github.com/openwrt/packages/commit/3a4ff5d81ae2e26aede986851953f48031b6a65f"
-                },
-                {
-                  "sha": "ec6a771",
-                  "message": "shunt: learn only from answers the router sends out",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-03T20:09:59Z",
-                  "url": "https://github.com/openwrt/packages/commit/ec6a771309d36ce0b7f18f57aa780161a0a46b76"
-                },
-                {
-                  "sha": "a34c43d",
-                  "message": "i2pd: update to version 3.0.0.1",
-                  "author": "Daniel Bermond",
-                  "date": "2026-12-03T18:18:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/a34c43d9caa62367cb87878de594e669ed4430d7"
-                },
-                {
-                  "sha": "8302a24",
-                  "message": "frp: add UCI service enable switches",
-                  "author": "Roc Lai",
-                  "date": "2026-12-03T18:13:32Z",
-                  "url": "https://github.com/openwrt/packages/commit/8302a240c312d9ba3803dbe9eb8e60a4d4b62224"
-                },
-                {
-                  "sha": "10c2d5b",
-                  "message": "alsa-utils: update to 1.2.16",
-                  "author": "James Buren",
-                  "date": "2026-12-03T17:14:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/10c2d5bad9b1e02655c8a70d3d79e135908a603d"
-                },
-                {
-                  "sha": "16e2905",
-                  "message": "python-rtslib-fb: add a version check override for CI",
-                  "author": "Andreas Hirschauer",
-                  "date": "2026-12-03T17:13:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/16e29059b2f3c623d886c38cc035586127afb079"
-                },
-                {
-                  "sha": "a692f65",
-                  "message": "python-rtslib-fb: create the /etc/target directory",
-                  "author": "Andreas Hirschauer",
-                  "date": "2026-12-03T17:13:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/a692f6545f864d0151819e786ce190911aac64dd"
-                },
-                {
-                  "sha": "e59bf0f",
-                  "message": "python-rtslib-fb: fix mounting configfs",
-                  "author": "Andreas Hirschauer",
-                  "date": "2026-12-03T17:13:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/e59bf0f4d65c078b9b58ec271be5c915e51c4408"
-                },
-                {
-                  "sha": "cc215e7",
-                  "message": "python-pyudev: update to 0.24.5",
-                  "author": "Andreas Hirschauer",
-                  "date": "2026-12-03T17:13:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/cc215e72abd1f8d0a1676b482083996eb7971dea"
-                },
-                {
-                  "sha": "5c34a14",
-                  "message": "snort3: use TSC clock and bump rules snapshot",
-                  "author": "John Audia",
-                  "date": "2026-12-03T17:11:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/5c34a1494545bcc1266ca82a612e5853b66d0ab0"
-                },
-                {
-                  "sha": "ae8f3ee",
-                  "message": "vectorscan: update to 5.4.14",
-                  "author": "John Audia",
-                  "date": "2026-12-03T17:11:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/ae8f3ee28f313fc3a1c5e1a5198d7345d75879ab"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "d6eaca6",
-            "branch": "kap/banner-variants",
-            "date": "2026-12-03T17:43:32Z",
-            "url": "https://github.com/grafana/grafana/commit/d6eaca68ef79be4de25777d910e776fb19905f61"
+            "sha": "a2eb830",
+            "branch": "navigation/megamenu-resizable",
+            "date": "2026-12-03T17:55:02Z",
+            "url": "https://github.com/grafana/grafana/commit/a2eb8308fee87294a1932523a63347dfcce6fe07"
           }
         },
         {
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "97c551f",
+            "sha": "a4cfb25",
             "branch": "master",
-            "date": "2026-12-05T16:08:49Z",
-            "url": "https://github.com/netdata/netdata/commit/97c551f829364f460da01966737ecdc08ce8cf05"
+            "date": "2026-12-04T10:31:12Z",
+            "url": "https://github.com/netdata/netdata/commit/a4cfb25f2926cbc9659a15edb673f115cc7a80e3"
           }
         },
         {
@@ -5871,7 +5871,7 @@
             "stars": 10856,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T16:43:29Z",
+            "pushed_at": "2026-12-05T16:57:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
