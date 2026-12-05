@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:59:04.281735Z",
+  "generated_at": "2026-12-05T17:04:23.236546Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40604,
+            "stars": 40605,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-04T05:43:41Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-05T16:58:22Z",
+            "pushed_at": "2026-12-05T17:03:42Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "163a4fc",
+                  "message": "frr: add pim6d to the daemons file",
+                  "author": "Alexander Wilhelm",
+                  "date": "2026-12-05T17:02:53Z",
+                  "url": "https://github.com/openwrt/packages/commit/163a4fcaf6e240afd048e8adae3381e96e3ab577"
+                },
+                {
+                  "sha": "33e4892",
+                  "message": "openvpn: update to 2.7.10",
+                  "author": "Sander van Deijck",
+                  "date": "2026-12-05T17:01:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/33e4892205b3fa1b6a17042bd242a9b94bde4b10"
+                },
+                {
+                  "sha": "97e0993",
+                  "message": "ovpn-dco: update to 7.3.0.2026111400",
+                  "author": "Sander van Deijck",
+                  "date": "2026-12-05T17:01:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/97e0993cda513c366f36bb96e8742f123d7d0d7f"
+                },
+                {
                   "sha": "10c444d",
                   "message": "haproxy: update to v3.4.9",
                   "author": "Michael Jeanson",
@@ -2032,27 +2053,6 @@
                   "author": "Dirk Brenken",
                   "date": "2026-12-04T16:49:23Z",
                   "url": "https://github.com/openwrt/packages/commit/ce2fcbf76fae056198ac7995849f2e74a1c63bd2"
-                },
-                {
-                  "sha": "249c358",
-                  "message": "adblock: init optimizations",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-04T16:42:31Z",
-                  "url": "https://github.com/openwrt/packages/commit/249c35827466f57daf5381e7037e363afb040ccc"
-                },
-                {
-                  "sha": "8888b57",
-                  "message": "banip: init optimizations",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-04T16:35:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/8888b5718a889873268fc02049173b824a4265b4"
-                },
-                {
-                  "sha": "3a4ff5d",
-                  "message": "shunt: init optimizations",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-04T16:20:31Z",
-                  "url": "https://github.com/openwrt/packages/commit/3a4ff5d81ae2e26aede986851953f48031b6a65f"
                 }
               ]
             },
@@ -3350,6 +3350,27 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "d421817",
+                  "message": "smartdns: update to version 48.5",
+                  "author": "Rick Kirsti",
+                  "date": "2026-12-05T17:03:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/d4218171e53a4b3d67fd6f54e8083ac35dcc75b4"
+                },
+                {
+                  "sha": "f29bea1",
+                  "message": "csshnpd: bump to c1.2.1 release",
+                  "author": "Chris Swan",
+                  "date": "2026-12-05T17:00:53Z",
+                  "url": "https://github.com/openwrt/packages/commit/f29bea133a0a9f9c5b7a3dee077d7fc97a0aa393"
+                },
+                {
+                  "sha": "0ab6ede",
+                  "message": "haproxy: update to v3.2.28",
+                  "author": "Michael Jeanson",
+                  "date": "2026-12-05T16:59:39Z",
+                  "url": "https://github.com/openwrt/packages/commit/0ab6ede35ed3db5244957b001ef47b134195c0f4"
+                },
+                {
                   "sha": "05a233c",
                   "message": "pdns: update to 4.9.20",
                   "author": "Remi Gacogne",
@@ -3537,27 +3558,6 @@
                   "author": "Andy Chiang",
                   "date": "2026-11-29T09:13:07Z",
                   "url": "https://github.com/openwrt/packages/commit/dd9747e191c793730fa7616de1b4237252b2ad2e"
-                },
-                {
-                  "sha": "0e3605e",
-                  "message": "ddns-scripts: use retry interval on error 127",
-                  "author": "Andy Chiang",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/0e3605ed2337633810da0a08f8bd2e8ca5b097dd"
-                },
-                {
-                  "sha": "896c944",
-                  "message": "ddns-scripts: fix debug log for interface IP",
-                  "author": "Andy Chiang",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/896c944ca04899978b7dbeaa2dbbb53c8c612166"
-                },
-                {
-                  "sha": "a9067e0",
-                  "message": "ddns-scripts: add netcup.com-v2 service",
-                  "author": "Dieter Softwaresonnenschein",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/a9067e04c7ebc44b8c804127d7cb75a7602713ae"
                 }
               ]
             },
