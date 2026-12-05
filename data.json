@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:07:51.079592Z",
+  "generated_at": "2026-12-05T11:13:09.346819Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40594,
+            "stars": 40595,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-04T05:43:41Z",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36366,
+            "stars": 36367,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-05T00:22:12Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8553,
+            "stars": 8554,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-04T21:35:01Z",
@@ -1122,7 +1122,7 @@
             "stars": 29484,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T11:03:59Z",
+            "pushed_at": "2026-12-05T11:09:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4688,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-05T08:26:48Z",
+            "pushed_at": "2026-12-05T11:13:03Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,48 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "3a12442",
+                  "message": "openthread-br: use OpenThread's internal mDNS",
+                  "author": "Christian Glombek",
+                  "date": "2026-12-05T11:13:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/3a1244288c370e3a701c764beaceccae1e945eda"
+                },
+                {
+                  "sha": "1e06146",
+                  "message": "openthread-br: make the REST API listen address configurable",
+                  "author": "Christian Glombek",
+                  "date": "2026-12-05T11:13:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/1e06146902eaf99416b46caae45569d2a3d6614b"
+                },
+                {
+                  "sha": "665b871",
+                  "message": "openthread-br: update to 2026.10.0",
+                  "author": "Christian Glombek",
+                  "date": "2026-12-05T11:13:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/665b871d41dfc406793757beab595e76fded25c6"
+                },
+                {
+                  "sha": "2aae3f6",
+                  "message": "openthread-br: create state dir before starting",
+                  "author": "Stijn Tintel",
+                  "date": "2026-12-05T11:13:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/2aae3f68bef3dde62852f299fc7a08eb9c95a7d3"
+                },
+                {
+                  "sha": "62bb131",
+                  "message": "openthread-br: fix luci-app-openthread",
+                  "author": "Stijn Tintel",
+                  "date": "2026-12-05T11:13:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/62bb1315c33ee7452c5681c54ce7168d538e8ca9"
+                },
+                {
+                  "sha": "1727e36",
+                  "message": "openthread-br: fix LuCI icons",
+                  "author": "Stijn Tintel",
+                  "date": "2026-12-05T11:13:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/1727e36d19e2acb89875b1cde28bb7acae5eb59f"
+                },
+                {
                   "sha": "34836eb",
                   "message": "tree: update to 2.3.1",
                   "author": "John Audia",
@@ -3516,48 +3558,6 @@
                   "author": "Chris Swan",
                   "date": "2026-11-29T08:49:47Z",
                   "url": "https://github.com/openwrt/packages/commit/51050edfe6188c3ab95fc9ac65d3e37101eace84"
-                },
-                {
-                  "sha": "295c3d0",
-                  "message": "telegraf: update to 1.40.4",
-                  "author": "Niklas Thorild",
-                  "date": "2026-11-29T08:47:05Z",
-                  "url": "https://github.com/openwrt/packages/commit/295c3d0df0fd830be6dcf585efb0f42d99633c45"
-                },
-                {
-                  "sha": "19706cb",
-                  "message": "banip: update 1.9.2-2",
-                  "author": "Dirk Brenken",
-                  "date": "2026-11-27T20:51:27Z",
-                  "url": "https://github.com/openwrt/packages/commit/19706cbc14e041fc62195419278e2674e1270a00"
-                },
-                {
-                  "sha": "59b79c5",
-                  "message": "yt-dlp: bump to 2026.11.23",
-                  "author": "George Sapkin",
-                  "date": "2026-11-25T00:51:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/59b79c524e81159aa13fe5bfb12edb97d2002268"
-                },
-                {
-                  "sha": "56d8e76",
-                  "message": "zerotier: build without MIPS16",
-                  "author": "Kirpal Singh",
-                  "date": "2026-11-24T16:14:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/56d8e76e2be0f504ea753077932775f994c407ec"
-                },
-                {
-                  "sha": "53c6ace",
-                  "message": "adguardhome: bump to 1.0.0",
-                  "author": "George Sapkin",
-                  "date": "2026-11-22T21:26:28Z",
-                  "url": "https://github.com/openwrt/packages/commit/53c6ace878eb6694e4f541525e8a72acc7c5efbf"
-                },
-                {
-                  "sha": "bc6d9fd",
-                  "message": "adguardhome: normalize Makefile",
-                  "author": "George Sapkin",
-                  "date": "2026-11-22T21:26:28Z",
-                  "url": "https://github.com/openwrt/packages/commit/bc6d9fddce3e73d58da901afed8c95453a93d1e6"
                 }
               ]
             },
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 27885,
+            "stars": 27886,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-01T20:44:32Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "7f22394",
-            "branch": "cb/gma-api-converters-2462",
-            "date": "2026-12-03T12:54:06Z",
-            "url": "https://github.com/grafana/grafana/commit/7f22394060517d8e92cee4b69bf41fa22cb6a841"
+            "sha": "0bc74b9",
+            "branch": "duologic/user-teams-permissions",
+            "date": "2026-12-03T13:00:35Z",
+            "url": "https://github.com/grafana/grafana/commit/0bc74b91cdc64efc4f5d4e080bc5084e696c17dd"
           }
         },
         {
@@ -5296,10 +5296,10 @@
             }
           ],
           "last_commit": {
-            "sha": "67ecf65",
-            "branch": "main",
-            "date": "2026-12-03T13:20:20Z",
-            "url": "https://github.com/prometheus/prometheus/commit/67ecf6531c3e9f8f8a7403eaaa0f33cd16be475a"
+            "sha": "bc575ef",
+            "branch": "bwplotka/remote-write-shard-labels",
+            "date": "2026-12-03T13:38:38Z",
+            "url": "https://github.com/prometheus/prometheus/commit/bc575ef92a8b4a0f2ecc0dd5963a8b37d1edc415"
           }
         },
         {
