@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:48:26.320927Z",
+  "generated_at": "2026-12-05T16:53:45.063421Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36370,
+            "stars": 36371,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-05T00:22:12Z",
@@ -1187,10 +1187,10 @@
           "track": "commits",
           "meta": {
             "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
-            "stars": 4688,
+            "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-05T16:43:44Z",
+            "pushed_at": "2026-12-05T16:52:17Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "b32628f",
+                  "message": "open-plc-utils: update to latest upstream version",
+                  "author": "Michael Heimpold",
+                  "date": "2026-12-05T16:52:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/b32628fec80642c384b8b68e8eff7f0fc9bdc471"
+                },
+                {
+                  "sha": "3dbcf0e",
+                  "message": "httptunnel: fix C23 prototypes on musl",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:50:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/3dbcf0e4c191647211edcb52370e29d6f0e7c200"
+                },
+                {
+                  "sha": "667334a",
+                  "message": "uspot: update to Git HEAD (2026-11-29)",
+                  "author": "Thibaut VARÈNE",
+                  "date": "2026-12-05T16:50:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/667334a9b9e4ba87e3ae1373e313dbdbaf925ae1"
+                },
+                {
+                  "sha": "f1dd2a5",
+                  "message": "netdiscover: declare the usage argument for GCC 15",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-05T16:50:00Z",
+                  "url": "https://github.com/openwrt/packages/commit/f1dd2a56b4391866e038ad03d500df0378836bdd"
+                },
+                {
+                  "sha": "f123926",
+                  "message": "openfortivpn: update to 1.24.2",
+                  "author": "Xing-Kai Wang",
+                  "date": "2026-12-05T16:49:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/f1239260d266b44192e4d8a2a95b6d10c91c8cc9"
+                },
+                {
+                  "sha": "cfea240",
+                  "message": "netbird: update to 0.84.0",
+                  "author": "Sami Salonen",
+                  "date": "2026-12-05T16:48:42Z",
+                  "url": "https://github.com/openwrt/packages/commit/cfea240dfc3d294a531707b06606da3cc55dbcc4"
+                },
+                {
                   "sha": "3020ccd",
                   "message": "memtest86plus: update to 9.10",
                   "author": "John Audia",
@@ -2011,48 +2053,6 @@
                   "author": "John Audia",
                   "date": "2026-12-03T17:11:03Z",
                   "url": "https://github.com/openwrt/packages/commit/ae8f3ee28f313fc3a1c5e1a5198d7345d75879ab"
-                },
-                {
-                  "sha": "142fe94",
-                  "message": "qbee-agent: bump version to 2026.49",
-                  "author": "Jon Henrik Bjørnstad",
-                  "date": "2026-12-03T17:08:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/142fe946245cb1f9867312f2217388f99a9559bf"
-                },
-                {
-                  "sha": "1f450cb",
-                  "message": "strongswan: preserve both IKE versions for keyexchange ike",
-                  "author": "Stijn Tintel",
-                  "date": "2026-12-03T13:55:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/1f450cbdc6ab500c50f2e9a66be0ac24e2deb4f0"
-                },
-                {
-                  "sha": "d31865d",
-                  "message": "strongswan: remove stroke backend",
-                  "author": "Tianchen Tang",
-                  "date": "2026-12-03T13:55:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/d31865dcad108f970ec78f9fc8d3c833cb0eaa82"
-                },
-                {
-                  "sha": "7f4b462",
-                  "message": "strongswan: update to 6.1.0",
-                  "author": "Tianchen Tang",
-                  "date": "2026-12-03T13:55:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/7f4b46261dec98322345519149b1ae4eea49f6b5"
-                },
-                {
-                  "sha": "614f5a8",
-                  "message": "strongswan: remove obsolete plugins",
-                  "author": "Tianchen Tang",
-                  "date": "2026-12-03T13:55:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/614f5a816a88e00d6a6725d33fc3da8122b236c9"
-                },
-                {
-                  "sha": "0173baa",
-                  "message": "banip: back up only the remote allowlist part",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-02T20:52:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/0173baa15f9e3c38170590dd6a6ce15d25da8926"
                 }
               ]
             },
@@ -4742,7 +4742,7 @@
           "track": "releases",
           "meta": {
             "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-            "stars": 2373,
+            "stars": 2374,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
             "pushed_at": "2026-12-05T15:55:07Z",
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18330,
+            "stars": 18331,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-05T06:45:31Z",
