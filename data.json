@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:56:53.181548Z",
+  "generated_at": "2026-12-05T15:02:10.785816Z",
   "groups": [
     {
       "id": "cores",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ea42d87",
-            "branch": "main",
-            "date": "2026-12-05T14:36:48Z",
-            "url": "https://github.com/openwrt/openwrt/commit/ea42d87528432eabb9bb6aa28634a8de3a748a97"
+            "sha": "78ad54e",
+            "branch": "openwrt-25.12",
+            "date": "2026-12-03T20:08:29Z",
+            "url": "https://github.com/openwrt/openwrt/commit/78ad54e1515d0a27fa12fa7181f57d945bf1302d"
           }
         },
         {
@@ -4863,12 +4863,21 @@
             "stars": 177,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T14:42:29Z",
+            "pushed_at": "2026-12-05T15:00:46Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.0.0",
+              "tag": "v8.0.0",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.0.0",
+              "published_at": "2026-12-05T15:00:46Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.0.0\r\n\r\n**New**\r\n\r\nfeat(config): show the active remote source status\r\n- The Configuration page shows a status block for the profile remote source: the outcome of the last fetch — success or error text with a timestamp. The state persists in `remote-state.json` across restarts, errors are deduplicated, and the URL is masked by default. Served by a new `GET /api/config/remote` endpoint, polled by the page once a minute.\r\n\r\n**Fixed**\r\n\r\nfix(selfupdate): send the whole update response before the restart handoff\r\n- The handoff exited the process straight from the HTTP handler, cutting the chunked response short: after a successfully applied update the UI reported a failed download. The handoff now runs after the handler returns and is contained so a panic in it cannot kill the daemon (nothing respawns it on Entware).\r\n\r\nfix(ui): treat a lost update response as a restart in progress\r\n- When the update response is lost (connection dropped during the restart), the UI now reports a restart in progress instead of a false failure. Both fixes address issue #66.\r\n\r\nfix(core): start mihomo under the manager lock\r\n- Race on child process start: the pid was written outside the manager lock while ChildPID, ForeignProcess and Stop read it under the lock. The child pid is now tracked by the manager itself.\r\n\r\nfix(platform): strip ANSI escapes from ndmc output\r\n- KeeneticOS 5.x: ndmc leaks ANSI escape sequences (`ESC[K`) into non-interactive output, and the garbage landed in the HWID as the device model (issue #68).\r\n\r\nfix(platform): parse HWID model and version from show version\r\n- The operating mode was mistaken for the device model. Model and version are now extracted explicitly from the `model:`/`description:`/`device:` and `release:`/`version:`/`title:` keys of the `show version` output (issue #68).\r\n\r\nfix(platform): publish the ndm hook gate with its pid\r\n- The window between creating the gate directory and writing the pid let a sibling hook of a burst declare the gate stale, steal it and start `fw ndm-reload` a second time. The pid is now published together with the gate in one atomic step.\r\n\r\nfix(platform): publish the ndm gate by atomic rename\r\n- The gate is a staging directory that already holds the holder pid, renamed onto the gate name: rename(2) does not replace a non-empty directory, so exactly one hook of a burst wins and a gate without its pid cannot exist. Drops the ln/readlink dependency of the symlink gate and its unbounded retry; the daemon's flock carries the exclusivity.\r\n\r\nfix(service): serialize fw repair-policy with the ndm lock\r\n- repair-policy had no lock of its own: two hooks clearing one stale gate could repair `ip rule` at once. It now takes the same non-blocking flock as ndm-reload; the loser returns without touching anything.\r\n\r\nfix(dashboard): chain separators and measured heights in connection cards\r\n- Connection cards reuse the desktop table chain cell; the list places cards by measured heights so phones stop jumping.\r\n\r\nfix(dashboard): lay out the smart stats strip as an aligned table\r\n- On wide screens the smart stats strip is column-aligned; the phone flow gets wider gaps. The order follows the group node order, and clipped names keep their tooltip.\r\n\r\nfix(ui): sort exception subnet chips numerically\r\n- Exception subnet chips sort numerically (by address and prefix length) instead of lexicographically.\r\n\r\nfix(locale): describe the mips tun stack without the MIPS CPU claim\r\n- \"mips\" in the tun stack description now stands for Mihomo IP Stack, not the MIPS processor.\r\n\r\n**Internal**\r\n\r\nci: run the test suite with -race\r\n- CI runs the test suite with the race detector.\r\n\r\ntest(dohcustom): count lookups atomically\r\n- The stub lookup counter in the DNS tests is now atomic (caught by -race).\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v7.9.3",
               "tag": "v7.9.3",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v7.9.0\r\n\r\nfeat(geo): external CIDR lists bypass (issue #57).\r\n- Settings → Options → Reserved networks: external subnet lists (plain text or Mihomo `.mrs`) are downloaded daily into the same firewall bypass set — traffic to those subnets never reaches Mihomo, regardless of core restarts and reloads.\r\n- Presets RU/BY/UA/KZ/CN/IR, or any country by its two-letter code (checked against the catalog). Per-list status: CIDR count, last update, errors; one-click refresh; auto-refresh every 24 h.\r\n- Fails safe: a broken list keeps its previous copy, and on the iptables backend the `ipset` package is required — without it external lists are skipped while the built-in RFC ranges keep working.\r\n\r\nfix(install): failed downloads now say why — no HTTPS in the stock wget, timeout, DNS, or an HTTP status — instead of a bare connection error. The README also gains the OpenWrt `wget-ssl` preamble.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v7.8.4",
-              "tag": "v7.8.4",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.8.4",
-              "published_at": "2026-11-28T01:40:24Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v7.8.4\r\n\r\nfix(dashboard): render the smart chain lock right after pinning.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5868,10 +5868,10 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10854,
+            "stars": 10853,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-05T14:53:12Z",
+            "pushed_at": "2026-12-05T14:58:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
