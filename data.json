@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:10:22.048751Z",
+  "generated_at": "2026-12-06T07:15:41.039905Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T07:10:01Z",
+            "pushed_at": "2026-12-06T07:15:35Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "bf7150b",
+                  "message": "krb5: keep the KDC database on sysupgrade",
+                  "author": "David Härdeman",
+                  "date": "2026-12-06T07:15:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/bf7150b6a7070ff8325878ef7efc31272311544a"
+                },
+                {
+                  "sha": "6c973a7",
+                  "message": "krb5: keep krb5.conf and the keytab on sysupgrade",
+                  "author": "David Härdeman",
+                  "date": "2026-12-06T07:15:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/6c973a72c5100095c6785410f1992971b8703898"
+                },
+                {
+                  "sha": "b0c32b6",
+                  "message": "python-selinux: backport SWIG 4.5 Python API compatibility",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-06T07:13:52Z",
+                  "url": "https://github.com/openwrt/packages/commit/b0c32b6e02f8c6cb6e373ed62c475af51ce5ecc0"
+                },
+                {
+                  "sha": "f2af395",
+                  "message": "freeradius3: update to 3.2.11",
+                  "author": "Joshua Covington",
+                  "date": "2026-12-06T07:12:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/f2af395a14419c832c6b6fb401b211c0dfa66ce0"
+                },
+                {
                   "sha": "eb3feb6",
                   "message": "utils/rrdtool1: add PKG_CPE_ID",
                   "author": "YAMAMOTO Takashi",
@@ -2025,34 +2053,6 @@
                   "author": "James Buren",
                   "date": "2026-12-05T16:39:27Z",
                   "url": "https://github.com/openwrt/packages/commit/9e66e92613e042790dbe98044fd92837d97a456e"
-                },
-                {
-                  "sha": "eca1ef7",
-                  "message": "udpspeeder: update to 20261202.0",
-                  "author": "Nishant Sharma",
-                  "date": "2026-12-05T16:36:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/eca1ef77aa3ede31929ae25d1544a0bc6da673c6"
-                },
-                {
-                  "sha": "b6a5e52",
-                  "message": "tayga: update to Git HEAD (2026-11-28)",
-                  "author": "Goetz Goerisch",
-                  "date": "2026-12-05T16:31:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/b6a5e5212bd1c5dbd9bd484dcf4ecffd93b2aedf"
-                },
-                {
-                  "sha": "72608f2",
-                  "message": "tor: update to 0.4.9.18 stable",
-                  "author": "Andreas Redmer",
-                  "date": "2026-12-05T15:35:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/72608f2f3b8e3c4fcd78a507e3f993c208ebfcd2"
-                },
-                {
-                  "sha": "fc8a036",
-                  "message": "unbound: read the odhcpd leases by interface",
-                  "author": "David Härdeman",
-                  "date": "2026-12-05T14:37:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/fc8a036aab7c227581d60fd92db99d31f82f483e"
                 }
               ]
             },
@@ -4792,7 +4792,7 @@
           "track": "releases",
           "meta": {
             "description": "OpenWrt packages of https://github.com/bol-van/zapret",
-            "stars": 1416,
+            "stars": 1417,
             "url": "https://github.com/remittor/zapret-openwrt",
             "default_branch": "zap1",
             "pushed_at": "2026-08-06T18:17:36Z",
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68204,
+            "stars": 68205,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-04T16:43:57Z",
@@ -5296,10 +5296,10 @@
             }
           ],
           "last_commit": {
-            "sha": "683552c",
-            "branch": "main",
-            "date": "2026-12-04T16:12:18Z",
-            "url": "https://github.com/prometheus/prometheus/commit/683552c05eb17c9838b1bdd7b2cd9adfe31ee9d3"
+            "sha": "82bf52a",
+            "branch": "deps-update/react-infinite-scroll-component-7.x",
+            "date": "2026-12-04T04:14:47Z",
+            "url": "https://github.com/prometheus/prometheus/commit/82bf52a0d3726f0e5817931a42edbdc9304012b0"
           }
         },
         {
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29362,
+            "stars": 29363,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-06T03:04:49Z",
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10870,
+            "stars": 10871,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-06T03:20:52Z",
