@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:01:40.691504Z",
+  "generated_at": "2026-12-06T13:07:00.483014Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43353,
+            "stars": 43354,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-06T12:46:07Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T08:18:22Z",
+            "pushed_at": "2026-12-06T13:04:34Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "fb1f74b",
+                  "message": "treewide: allow the openssh GSSAPI variants",
+                  "author": "David Härdeman",
+                  "date": "2026-12-06T13:03:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/fb1f74bbfdad49e349ecda645b29d010fd0504af"
+                },
+                {
+                  "sha": "7c0e271",
+                  "message": "openssh: add GSSAPI variants",
+                  "author": "David Härdeman",
+                  "date": "2026-12-06T13:02:13Z",
+                  "url": "https://github.com/openwrt/packages/commit/7c0e271ff2c80fd0d10e0ffd56212842a43c9230"
+                },
+                {
+                  "sha": "f1ba42e",
+                  "message": "openssh: indent the package descriptions",
+                  "author": "David Härdeman",
+                  "date": "2026-12-06T13:01:49Z",
+                  "url": "https://github.com/openwrt/packages/commit/f1ba42edb07e141b864bc2eeb451adf95b9959b4"
+                },
+                {
                   "sha": "8d23603",
                   "message": "memtest86plus: drop unneeded insmod lines from EFI entry",
                   "author": "John Audia",
@@ -2032,27 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-12-05T16:54:51Z",
                   "url": "https://github.com/openwrt/packages/commit/7d55d7a87ca3a44b4ddde1473b28d7a5255f0dfa"
-                },
-                {
-                  "sha": "c9a9737",
-                  "message": "gatling: check the HTTP version in package CI",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:53:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/c9a973708882827a22a5ed82dc17a1c0ec33e2db"
-                },
-                {
-                  "sha": "1d2d681",
-                  "message": "gatling: build against libowfat using GNU C17",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:53:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/1d2d6812857f447f2c302e4fe52920f851cdce8f"
-                },
-                {
-                  "sha": "b32628f",
-                  "message": "open-plc-utils: update to latest upstream version",
-                  "author": "Michael Heimpold",
-                  "date": "2026-12-05T16:52:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/b32628fec80642c384b8b68e8eff7f0fc9bdc471"
                 }
               ]
             },
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29364,
+            "stars": 29365,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-06T09:05:29Z",
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10871,
+            "stars": 10872,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-06T03:20:52Z",
