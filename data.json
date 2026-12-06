@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:14:10.848290Z",
+  "generated_at": "2026-12-06T08:19:28.818767Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29496,
+            "stars": 29497,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-05T20:17:43Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T08:05:55Z",
+            "pushed_at": "2026-12-06T08:18:22Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "8d23603",
+                  "message": "memtest86plus: drop unneeded insmod lines from EFI entry",
+                  "author": "John Audia",
+                  "date": "2026-12-06T08:18:21Z",
+                  "url": "https://github.com/openwrt/packages/commit/8d23603203515ed3d1dd118ce4c2fa30eaa3da6a"
+                },
+                {
+                  "sha": "2f38fd5",
+                  "message": "vpnc-scripts: fix MTU setting after openconnect 9.00 update",
+                  "author": "Jimmy Qin",
+                  "date": "2026-12-06T08:16:54Z",
+                  "url": "https://github.com/openwrt/packages/commit/2f38fd5c9f039ccbabf7356e5d6dc2f3cd3a64ae"
+                },
+                {
                   "sha": "0262688",
                   "message": "v4l2loopback: build through KERNEL_MAKE",
                   "author": "Paul Spooren",
@@ -2039,20 +2053,6 @@
                   "author": "Michael Heimpold",
                   "date": "2026-12-05T16:52:17Z",
                   "url": "https://github.com/openwrt/packages/commit/b32628fec80642c384b8b68e8eff7f0fc9bdc471"
-                },
-                {
-                  "sha": "3dbcf0e",
-                  "message": "httptunnel: fix C23 prototypes on musl",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:50:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/3dbcf0e4c191647211edcb52370e29d6f0e7c200"
-                },
-                {
-                  "sha": "667334a",
-                  "message": "uspot: update to Git HEAD (2026-11-29)",
-                  "author": "Thibaut VARÈNE",
-                  "date": "2026-12-05T16:50:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/667334a9b9e4ba87e3ae1373e313dbdbaf925ae1"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "dc70000",
-            "branch": "juanicabanas/notebook-comment-rail",
-            "date": "2026-12-04T19:09:17Z",
-            "url": "https://github.com/grafana/grafana/commit/dc700000dc27819a7c450aa0a12b5d611a66d2a6"
+            "sha": "758cd72",
+            "branch": "ryan/custom-api-plugin-hooks",
+            "date": "2026-12-04T08:15:22Z",
+            "url": "https://github.com/grafana/grafana/commit/758cd72cef511f2db8446b58ca009857bcfc5545"
           }
         },
         {
