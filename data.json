@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:46:49.549799Z",
+  "generated_at": "2026-12-06T15:52:09.349496Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8661,
+            "stars": 8663,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-06T13:12:10Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T13:04:34Z",
+            "pushed_at": "2026-12-06T15:51:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "ef0d63a",
+                  "message": "banip: flush conntrack entries of IPs blocked by the log monitor",
+                  "author": "Dirk Brenken",
+                  "date": "2026-12-06T15:50:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/ef0d63a108d28bd57c2c00341d17829052d9f970"
+                },
+                {
                   "sha": "fb1f74b",
                   "message": "treewide: allow the openssh GSSAPI variants",
                   "author": "David Härdeman",
@@ -2046,13 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-12-05T16:56:12Z",
                   "url": "https://github.com/openwrt/packages/commit/5475e8ffe40ac8a2746d11629eedb7ea8884f771"
-                },
-                {
-                  "sha": "7d55d7a",
-                  "message": "m4: fix gnulib nodiscard declarations for GCC 15",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:54:51Z",
-                  "url": "https://github.com/openwrt/packages/commit/7d55d7a87ca3a44b4ddde1473b28d7a5255f0dfa"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "cc66d96",
+                  "message": "banip: flush conntrack entries of IPs blocked by the log monitor",
+                  "author": "Dirk Brenken",
+                  "date": "2026-12-06T15:50:58Z",
+                  "url": "https://github.com/openwrt/packages/commit/cc66d967323d021e246f09ca769981f6d0980733"
+                },
+                {
                   "sha": "e3de1a4",
                   "message": "dnsdist: update to 2.0.12",
                   "author": "Remi Gacogne",
@@ -3551,13 +3558,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-29T09:13:07Z",
                   "url": "https://github.com/openwrt/packages/commit/b170bb6e71e8d6777328a44f57fb2408d9f2bf91"
-                },
-                {
-                  "sha": "97393bb",
-                  "message": "ddns-scripts: use HTTPS for providers that support it",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/97393bb10d233a1070975eb38359a8428db06dba"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95258,
+            "stars": 95259,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-06T00:04:49Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "5d90519",
-            "branch": "main",
-            "date": "2026-12-04T12:06:36Z",
-            "url": "https://github.com/grafana/grafana/commit/5d905199c25b099f52adf0eefaeb9ecac2f4ff89"
+            "sha": "924fee3",
+            "branch": "moustafab/1797-state-by-rule-uid",
+            "date": "2026-12-05T00:18:08Z",
+            "url": "https://github.com/grafana/grafana/commit/924fee30fd32630c1d02f7e89825e377841b5ac7"
           }
         },
         {
