@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:28:02.747500Z",
+  "generated_at": "2026-12-06T17:38:44.834954Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T16:57:04Z",
+            "pushed_at": "2026-12-06T17:36:16Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "a22f941",
+                  "message": "unbound: fix duplicate local-zone with extra DNS",
+                  "author": "Josef Krinzinger",
+                  "date": "2026-12-06T17:36:16Z",
+                  "url": "https://github.com/openwrt/packages/commit/a22f9412a6cba9b06414666a04c7fae0bf2f87b6"
+                },
+                {
                   "sha": "28bd285",
                   "message": "ci: make the grep -q rule machine-readable",
                   "author": "Josef Schlehofer",
@@ -2046,13 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-12-05T16:57:55Z",
                   "url": "https://github.com/openwrt/packages/commit/b7c51f2dc5aad0feb5b00c3eff6ba00990f676f3"
-                },
-                {
-                  "sha": "28455dc",
-                  "message": "vsftpd: fix the TLS callback setup prototype for GCC 15",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:57:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/28455dc660baad2131431665fdc6d0b8056bc394"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95263,
+            "stars": 95264,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-06T00:04:49Z",
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78478,
+            "stars": 78477,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-06T15:19:15Z",
@@ -5311,7 +5311,7 @@
             "stars": 81800,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T17:24:00Z",
+            "pushed_at": "2026-12-06T17:38:47Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
