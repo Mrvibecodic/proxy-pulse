@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:45:24.990191Z",
+  "generated_at": "2026-12-06T16:50:44.530561Z",
   "groups": [
     {
       "id": "cores",
@@ -3135,6 +3135,20 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "40fc658",
+                  "message": "c-ares: bump to 1.34.9",
+                  "author": "Hirokazu MORIKAWA",
+                  "date": "2026-12-06T16:50:54Z",
+                  "url": "https://github.com/openwrt/packages/commit/40fc658635f4b602e273f39d4a4cc0a0d3e591b0"
+                },
+                {
+                  "sha": "8173e5f",
+                  "message": "c-ares: bump to 1.34.8",
+                  "author": "Karen Khachatryan",
+                  "date": "2026-12-06T16:50:54Z",
+                  "url": "https://github.com/openwrt/packages/commit/8173e5f6b5e3ae25dae0278d6059a1133590ced6"
+                },
+                {
                   "sha": "079b881",
                   "message": "weechat: update to 4.10.5",
                   "author": "Josef Schlehofer",
@@ -3329,20 +3343,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-18T07:31:57Z",
                   "url": "https://github.com/openwrt/packages/commit/b9904164c0e54067eaf02da81c2ec520d0c8923b"
-                },
-                {
-                  "sha": "0c520c8",
-                  "message": "netdata: drop the unused libmnl dependency",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-18T07:31:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/0c520c8b222a75b3a65e310e5a3c20b414a4f92b"
-                },
-                {
-                  "sha": "fb78d96",
-                  "message": "netdata: do not install the dashboard source maps",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-18T07:31:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/fb78d9691dd29825f9f5a91510220d4548e32875"
                 }
               ]
             },
@@ -3999,7 +3999,7 @@
           "track": "releases",
           "meta": {
             "description": "Dev podkop",
-            "stars": 2286,
+            "stars": 2287,
             "url": "https://github.com/itdoginfo/podkop",
             "default_branch": "main",
             "pushed_at": "2026-10-24T14:19:34Z",
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29373,
+            "stars": 29374,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-06T09:05:29Z",
