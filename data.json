@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:56:03.492308Z",
+  "generated_at": "2026-12-06T17:01:23.075352Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T16:55:45Z",
+            "pushed_at": "2026-12-06T16:57:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "28bd285",
+                  "message": "ci: make the grep -q rule machine-readable",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-06T16:57:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/28bd2850a975d915402ace39b4b52d2c99003f98"
+                },
+                {
+                  "sha": "4320cd9",
+                  "message": "librespeed-common: cut a history reply that ubus cannot carry",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-06T16:56:31Z",
+                  "url": "https://github.com/openwrt/packages/commit/4320cd9fb89f3f68664b99dc31f4596be98338c0"
+                },
+                {
+                  "sha": "55d8337",
+                  "message": "librespeed-common: free the lock before the server list is fetched",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-06T16:56:31Z",
+                  "url": "https://github.com/openwrt/packages/commit/55d8337ed5960bbe83d60ebc42e7eae75027ef02"
+                },
+                {
                   "sha": "ef0d63a",
                   "message": "banip: flush conntrack entries of IPs blocked by the log monitor",
                   "author": "Dirk Brenken",
@@ -2032,27 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-12-05T16:57:09Z",
                   "url": "https://github.com/openwrt/packages/commit/28455dc660baad2131431665fdc6d0b8056bc394"
-                },
-                {
-                  "sha": "83c0833",
-                  "message": "beanstalkd: fix SIGTERM handler prototype for GCC 15",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:56:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/83c0833bd91a1fd37e04d9bbe1224da469eeadbb"
-                },
-                {
-                  "sha": "5626025",
-                  "message": "minisatip: report the release version in tarball builds",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:56:12Z",
-                  "url": "https://github.com/openwrt/packages/commit/5626025ef036a87910a6c2f0cc73c5c8acb5e051"
-                },
-                {
-                  "sha": "5475e8f",
-                  "message": "minisatip: fix CA close callbacks for GCC 15",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-05T16:56:12Z",
-                  "url": "https://github.com/openwrt/packages/commit/5475e8ffe40ac8a2746d11629eedb7ea8884f771"
                 }
               ]
             },
@@ -4742,7 +4742,7 @@
           "track": "releases",
           "meta": {
             "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-            "stars": 2383,
+            "stars": 2384,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
             "pushed_at": "2026-12-06T16:30:31Z",
