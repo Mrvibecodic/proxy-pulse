@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:50:44.530561Z",
+  "generated_at": "2026-12-06T16:56:03.492308Z",
   "groups": [
     {
       "id": "cores",
@@ -16,7 +16,7 @@
             "stars": 43357,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
-            "pushed_at": "2026-12-06T12:46:07Z",
+            "pushed_at": "2026-12-06T16:53:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71564206?v=4",
             "owner": "XTLS"
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8665,
+            "stars": 8666,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-06T13:12:10Z",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29501,
+            "stars": 29502,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-06T16:35:37Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T15:51:07Z",
+            "pushed_at": "2026-12-06T16:55:45Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,41 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "f502c7f",
+                  "message": "wget: update to 1.25.0",
+                  "author": "Chad Monroe",
+                  "date": "2026-12-06T16:55:45Z",
+                  "url": "https://github.com/openwrt/packages/commit/f502c7fc6c31aa69e5c5c830ea273284840fc2e2"
+                },
+                {
+                  "sha": "de8cdc5",
+                  "message": "nghttp2: bump to 1.70.0",
+                  "author": "Hirokazu MORIKAWA",
+                  "date": "2026-12-06T16:53:00Z",
+                  "url": "https://github.com/openwrt/packages/commit/de8cdc5b28191b872b9e28975f754340421b1a44"
+                },
+                {
+                  "sha": "728f8df",
+                  "message": "nghttp2: update to 1.66.0",
+                  "author": "Aleksey Vasilenko",
+                  "date": "2026-12-06T16:53:00Z",
+                  "url": "https://github.com/openwrt/packages/commit/728f8df3748d7e62cdbbf632f8bf649f0c4b5978"
+                },
+                {
+                  "sha": "be9efbc",
+                  "message": "xz: update to 5.8.5",
+                  "author": "Ivan Pavlov",
+                  "date": "2026-12-06T16:51:10Z",
+                  "url": "https://github.com/openwrt/packages/commit/be9efbcd3820968137f977f84df5274ae2bc74dd"
+                },
+                {
+                  "sha": "9ce001c",
+                  "message": "xz: update to 5.8.4",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-06T16:51:10Z",
+                  "url": "https://github.com/openwrt/packages/commit/9ce001c75f3bcefb143a9193dc1cc3604f8b31c1"
+                },
+                {
                   "sha": "40fc658",
                   "message": "c-ares: bump to 1.34.9",
                   "author": "Hirokazu MORIKAWA",
@@ -3308,47 +3343,40 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-19T11:20:37Z",
                   "url": "https://github.com/openwrt/packages/commit/028e5219f16c6da5d8dfaedbc713af0a329f975d"
-                },
-                {
-                  "sha": "055fd0a",
-                  "message": "dovecot: update to 2.3.21.1",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/055fd0a5b5504b6ecf6130833c4075a500734c1e"
-                },
-                {
-                  "sha": "0bc765a",
-                  "message": "nginx: backport security fixes from Debian",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:22Z",
-                  "url": "https://github.com/openwrt/packages/commit/0bc765a58be57e9a20bcdf41cc1dc6f9a6719602"
-                },
-                {
-                  "sha": "f4e87c7",
-                  "message": "luajit: do not build on riscv64",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-18T22:46:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/f4e87c7898e3971cdd717da7ff94de592a1e6bc9"
-                },
-                {
-                  "sha": "98ea42a",
-                  "message": "luajit: indent the package metadata with two spaces",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-18T22:46:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/98ea42ac1be5d4e5d7839df2c20436bf26645bb1"
-                },
-                {
-                  "sha": "b990416",
-                  "message": "netdata: use the system SQLite",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-18T07:31:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/b9904164c0e54067eaf02da81c2ec520d0c8923b"
                 }
               ]
             },
             {
               "name": "openwrt-25.12",
               "commits": [
+                {
+                  "sha": "c0b9fa4",
+                  "message": "postgresql: update to 17.12",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-06T16:55:12Z",
+                  "url": "https://github.com/openwrt/packages/commit/c0b9fa485736fcf9786ddf41a27ff484708024ce"
+                },
+                {
+                  "sha": "1284362",
+                  "message": "xz: update to 5.8.5",
+                  "author": "Ivan Pavlov",
+                  "date": "2026-12-06T16:53:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/1284362de8b4e7ef8f8e30e10b5dfdbae8fe8ba0"
+                },
+                {
+                  "sha": "063d213",
+                  "message": "xz: update to 5.8.4",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-06T16:53:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/063d21391ff484fd03c2041ee504cf0dbd8e2be0"
+                },
+                {
+                  "sha": "db6ef8a",
+                  "message": "perl: update to 5.40.5",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-06T16:51:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/db6ef8af8628958c6575263cdc0cd32db06030e8"
+                },
                 {
                   "sha": "cc66d96",
                   "message": "banip: flush conntrack entries of IPs blocked by the log monitor",
@@ -3530,34 +3558,6 @@
                   "author": "Jorge Gallegos",
                   "date": "2026-11-29T20:31:52Z",
                   "url": "https://github.com/openwrt/packages/commit/37b72e5f2f6c1dea6008222579dea1235f324d7f"
-                },
-                {
-                  "sha": "d5a69cd",
-                  "message": "ddns-scripts: add DNSimple DNS provider and bump to v2.8.6",
-                  "author": "Jorge Gallegos",
-                  "date": "2026-11-29T20:31:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/d5a69cde35330fd801944d35df4e9728a791cb54"
-                },
-                {
-                  "sha": "6735879",
-                  "message": "owut: update to 2026.11.26",
-                  "author": "Eric Fahlgren",
-                  "date": "2026-11-29T10:15:15Z",
-                  "url": "https://github.com/openwrt/packages/commit/6735879bcd8820f002ea9a8e38a4c1324a67fb01"
-                },
-                {
-                  "sha": "9b4a086",
-                  "message": "ddns-scripts: switch simply.com to ddns.simply.com",
-                  "author": "Tom Sommer",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/9b4a08616828a75c50f9a6b53b6c4d4d1544f891"
-                },
-                {
-                  "sha": "b170bb6",
-                  "message": "ddns-scripts: apply HTTPS settings to https:// URLs",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/b170bb6e71e8d6777328a44f57fb2408d9f2bf91"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95261,
+            "stars": 95262,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-06T00:04:49Z",
