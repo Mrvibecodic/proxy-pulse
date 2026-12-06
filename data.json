@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:05:01.481132Z",
+  "generated_at": "2026-12-06T07:10:22.048751Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8640,
+            "stars": 8641,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-06T00:03:53Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-05T17:04:49Z",
+            "pushed_at": "2026-12-06T07:10:01Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "eb3feb6",
+                  "message": "utils/rrdtool1: add PKG_CPE_ID",
+                  "author": "YAMAMOTO Takashi",
+                  "date": "2026-12-06T07:10:01Z",
+                  "url": "https://github.com/openwrt/packages/commit/eb3feb6cb44a3787df5529341d0e90487e373c04"
+                },
+                {
+                  "sha": "30c6e7e",
+                  "message": "utils/gawk: add PKG_CPE_ID",
+                  "author": "YAMAMOTO Takashi",
+                  "date": "2026-12-06T07:10:01Z",
+                  "url": "https://github.com/openwrt/packages/commit/30c6e7e8c2e64269d3ec9ecaa08e94cd3d49a96c"
+                },
+                {
+                  "sha": "e41cf29",
+                  "message": "net/acme-acmesh: add PKG_CPE_ID",
+                  "author": "YAMAMOTO Takashi",
+                  "date": "2026-12-06T07:10:01Z",
+                  "url": "https://github.com/openwrt/packages/commit/e41cf29632d4864a7f424139cc5ee6d595821d0c"
+                },
+                {
                   "sha": "368503d",
                   "message": "netsniff-ng: update to 0.6.9",
                   "author": "David Yang",
@@ -2032,27 +2053,6 @@
                   "author": "David Härdeman",
                   "date": "2026-12-05T14:37:06Z",
                   "url": "https://github.com/openwrt/packages/commit/fc8a036aab7c227581d60fd92db99d31f82f483e"
-                },
-                {
-                  "sha": "8589673",
-                  "message": "xz: update to 5.8.5",
-                  "author": "Ivan Pavlov",
-                  "date": "2026-12-05T14:13:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/85896737dea058f412bd0aa9e53bf1dcecebfd0b"
-                },
-                {
-                  "sha": "f035d03",
-                  "message": "django: update to 6.1.4",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-04T19:01:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/f035d031fdb99a172d1975ad18f839ea3afa494f"
-                },
-                {
-                  "sha": "854e391",
-                  "message": "ci: let a neutral FormalityCheck start the build",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-04T18:12:50Z",
-                  "url": "https://github.com/openwrt/packages/commit/854e3911a4749b664b34c8aa1376ab894fa3d782"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "b899cbb",
+                  "message": "udpspeeder: fix remote buffer overflow",
+                  "author": "Nishant Sharma",
+                  "date": "2026-12-06T07:07:00Z",
+                  "url": "https://github.com/openwrt/packages/commit/b899cbb7661d9f23e225a16e70e3818854a6f9bf"
+                },
+                {
                   "sha": "d421817",
                   "message": "smartdns: update to version 48.5",
                   "author": "Rick Kirsti",
@@ -3551,13 +3558,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-29T09:13:07Z",
                   "url": "https://github.com/openwrt/packages/commit/4e5e663d12f00c68fff75b932a5ec774c7fb0849"
-                },
-                {
-                  "sha": "dd9747e",
-                  "message": "ddns-scripts: update to 2.8.5",
-                  "author": "Andy Chiang",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/dd9747e191c793730fa7616de1b4237252b2ad2e"
                 }
               ]
             },
