@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:47:35.066740Z",
+  "generated_at": "2026-12-06T07:52:54.935299Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36380,
+            "stars": 36379,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-05T00:22:12Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T07:15:35Z",
+            "pushed_at": "2026-12-06T07:52:29Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "1eedf12",
+                  "message": "jool: drop obsolete patch",
+                  "author": "Goetz Goerisch",
+                  "date": "2026-12-06T07:50:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/1eedf1238324397124953654e35317b14d264c51"
+                },
+                {
+                  "sha": "abbfad3",
+                  "message": "jool: 4to6: compute zero UDP checksums over all fragments",
+                  "author": "Goetz Goerisch",
+                  "date": "2026-12-06T07:50:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/abbfad3c6830917d9848f117a7742f5b4dc42f07"
+                },
+                {
+                  "sha": "576553e",
+                  "message": "jool: update to Git HEAD (2026-11-11)",
+                  "author": "Goetz Goerisch",
+                  "date": "2026-12-06T07:50:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/576553e8371f857d337b3bcc06979f275249f0ce"
+                },
+                {
                   "sha": "bf7150b",
                   "message": "krb5: keep the KDC database on sysupgrade",
                   "author": "David Härdeman",
@@ -2032,27 +2053,6 @@
                   "author": "Sami Salonen",
                   "date": "2026-12-05T16:48:42Z",
                   "url": "https://github.com/openwrt/packages/commit/cfea240dfc3d294a531707b06606da3cc55dbcc4"
-                },
-                {
-                  "sha": "3020ccd",
-                  "message": "memtest86plus: update to 9.10",
-                  "author": "John Audia",
-                  "date": "2026-12-05T16:42:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/3020ccdc87299dd64d2cfdc9a39c8a191b16191c"
-                },
-                {
-                  "sha": "bff6d65",
-                  "message": "tailscale: update to 1.106.4",
-                  "author": "Sandro Jäckel",
-                  "date": "2026-12-05T16:42:00Z",
-                  "url": "https://github.com/openwrt/packages/commit/bff6d6593f87cd1e7938f914573b1e236933348d"
-                },
-                {
-                  "sha": "9e66e92",
-                  "message": "mpg123: update to 1.34.1",
-                  "author": "James Buren",
-                  "date": "2026-12-05T16:39:27Z",
-                  "url": "https://github.com/openwrt/packages/commit/9e66e92613e042790dbe98044fd92837d97a456e"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "e3de1a4",
+                  "message": "dnsdist: update to 2.0.12",
+                  "author": "Remi Gacogne",
+                  "date": "2026-12-06T07:52:28Z",
+                  "url": "https://github.com/openwrt/packages/commit/e3de1a4f4b5cf75b69a614c32c92c84b3f09973d"
+                },
+                {
                   "sha": "b899cbb",
                   "message": "udpspeeder: fix remote buffer overflow",
                   "author": "Nishant Sharma",
@@ -3551,13 +3558,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-29T09:13:07Z",
                   "url": "https://github.com/openwrt/packages/commit/97393bb10d233a1070975eb38359a8428db06dba"
-                },
-                {
-                  "sha": "4e5e663",
-                  "message": "ddns-scripts: use HTTPS for providers that redirect to it",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:13:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/4e5e663d12f00c68fff75b932a5ec774c7fb0849"
                 }
               ]
             },
@@ -5092,10 +5092,10 @@
             }
           ],
           "last_commit": {
-            "sha": "4d57365",
+            "sha": "2f59115",
             "branch": "master",
-            "date": "2026-12-04T02:39:02Z",
-            "url": "https://github.com/louislam/uptime-kuma/commit/4d573659e23749865aa7438d7b19af836003ff94"
+            "date": "2026-12-04T07:57:12Z",
+            "url": "https://github.com/louislam/uptime-kuma/commit/2f591150859bb4e82196f77e5c2b194f4608121b"
           }
         },
         {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "cef4339",
-            "branch": "main",
-            "date": "2026-12-04T18:46:35Z",
-            "url": "https://github.com/grafana/grafana/commit/cef43393b59b2c41c55d282eec66914276995099"
+            "sha": "97a7f5e",
+            "branch": "dgiagio/chunked-protocol-spec",
+            "date": "2026-12-04T04:13:04Z",
+            "url": "https://github.com/grafana/grafana/commit/97a7f5e6fcd4818480dcfb56e1eb56ba8a9ee7fa"
           }
         },
         {
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 81795,
+            "stars": 81796,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-06T00:14:22Z",
