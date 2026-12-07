@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:29:24.328555Z",
+  "generated_at": "2026-12-07T18:34:46.994417Z",
   "groups": [
     {
       "id": "cores",
@@ -635,7 +635,7 @@
           "track": "releases",
           "meta": {
             "description": "A modern GUI client based on Electron, designed to run in Windows, macOS and Linux for tailored proxy experience",
-            "stars": 755,
+            "stars": 756,
             "url": "https://github.com/coolcoala/koala-clash",
             "default_branch": "main",
             "pushed_at": "2026-11-27T21:10:46Z",
@@ -703,7 +703,7 @@
           "track": "releases",
           "meta": {
             "description": "A fork of the multi-platform proxy client FlClash, based on original Mihomo Core, simple and easy to use, open source and ad-free.",
-            "stars": 1636,
+            "stars": 1637,
             "url": "https://github.com/flclashx/FlClashX",
             "default_branch": "main",
             "pushed_at": "2026-12-07T08:38:38Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T16:33:38Z",
+            "pushed_at": "2026-12-07T18:34:10Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "ae377f3",
+                  "message": "mariadb: fix wsrep-lib build with GCC 15 and update to 11.8.10",
+                  "author": "Lucian CRISTIAN",
+                  "date": "2026-12-07T18:34:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/ae377f3632bb6840104d26f510d4bb6f03618ec9"
+                },
+                {
+                  "sha": "bba490c",
+                  "message": "knxd: bump to upstream version 0.20.1",
+                  "author": "Othmar Truniger",
+                  "date": "2026-12-07T18:31:59Z",
+                  "url": "https://github.com/openwrt/packages/commit/bba490c8aa8e2a59c8e63e2ebef5cf7dcb5c9915"
+                },
+                {
                   "sha": "359c53d",
                   "message": "net-snmp: add configuration options for access sections",
                   "author": "Christian Korber",
@@ -2039,20 +2053,6 @@
                   "author": "David Härdeman",
                   "date": "2026-12-06T07:15:34Z",
                   "url": "https://github.com/openwrt/packages/commit/bf7150b6a7070ff8325878ef7efc31272311544a"
-                },
-                {
-                  "sha": "6c973a7",
-                  "message": "krb5: keep krb5.conf and the keytab on sysupgrade",
-                  "author": "David Härdeman",
-                  "date": "2026-12-06T07:15:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/6c973a72c5100095c6785410f1992971b8703898"
-                },
-                {
-                  "sha": "b0c32b6",
-                  "message": "python-selinux: backport SWIG 4.5 Python API compatibility",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-06T07:13:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/b0c32b6e02f8c6cb6e373ed62c475af51ce5ecc0"
                 }
               ]
             },
@@ -4742,7 +4742,7 @@
           "track": "releases",
           "meta": {
             "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-            "stars": 2392,
+            "stars": 2393,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
             "pushed_at": "2026-12-07T16:46:21Z",
@@ -4863,12 +4863,21 @@
             "stars": 179,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T18:19:18Z",
+            "pushed_at": "2026-12-07T18:30:19Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.1.0",
+              "tag": "v8.1.0",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.0",
+              "published_at": "2026-12-07T18:30:19Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.1.0\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.0).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+            },
             {
               "name": "v8.0.2",
               "tag": "v8.0.2",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v7.9.3\r\n\r\nfix(ui): equal heights for the URL list textareas.\r\n\r\nfix(locale): translate the inline exception count to Russian.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v7.9.2",
-              "tag": "v7.9.2",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v7.9.2",
-              "published_at": "2026-11-30T13:20:36Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v7.9.2\r\n\r\nfeat(geo): lists from ipcidr rule-providers, exceptions and own settings block for external subnet lists.\r\n- Exceptions negate the bypass at firewall level (nft geo_except / ipset clash_reserved_geo_exc); sources in parity: inline CIDRs, URL lists, selected ipcidr rule-providers.\r\n\r\nfix(geo): clean converter errors instead of raw core panics.\r\n- Classify convert-ruleset output; skip doomed conversion retries.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78517,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T17:43:17Z",
+            "pushed_at": "2026-12-07T18:30:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5447,7 +5447,7 @@
             "stars": 29391,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T18:25:12Z",
+            "pushed_at": "2026-12-07T18:30:05Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
