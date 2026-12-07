@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:09:36.066331Z",
+  "generated_at": "2026-12-07T16:14:58.642617Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40674,
+            "stars": 40675,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-07T12:12:50Z",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36416,
+            "stars": 36417,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-05T00:22:12Z",
@@ -293,7 +293,7 @@
           "track": "releases",
           "meta": {
             "description": "A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease of use.",
-            "stars": 5441,
+            "stars": 5442,
             "url": "https://github.com/remnawave/panel",
             "default_branch": "main",
             "pushed_at": "2026-11-19T03:59:59Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T14:24:24Z",
+            "pushed_at": "2026-12-07T16:13:16Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "53b809a",
+                  "message": "banip: fix the log term handling of the log monitor",
+                  "author": "Dirk Brenken",
+                  "date": "2026-12-07T16:12:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/53b809ac6e7e6d4e91a0108d23402b9bd159f733"
+                },
+                {
                   "sha": "a2f4b63",
                   "message": "ser2net: update to 4.6.9",
                   "author": "Michael Heimpold",
@@ -2046,13 +2053,6 @@
                   "author": "Joshua Covington",
                   "date": "2026-12-06T07:12:41Z",
                   "url": "https://github.com/openwrt/packages/commit/f2af395a14419c832c6b6fb401b211c0dfa66ce0"
-                },
-                {
-                  "sha": "eb3feb6",
-                  "message": "utils/rrdtool1: add PKG_CPE_ID",
-                  "author": "YAMAMOTO Takashi",
-                  "date": "2026-12-06T07:10:01Z",
-                  "url": "https://github.com/openwrt/packages/commit/eb3feb6cb44a3787df5529341d0e90487e373c04"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "40d6f1d",
+                  "message": "banip: fix the log term handling of the log monitor",
+                  "author": "Dirk Brenken",
+                  "date": "2026-12-07T16:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/40d6f1daaf7f79ddf48f049cdcfc20c4b3e501a5"
+                },
+                {
                   "sha": "c0b9fa4",
                   "message": "postgresql: update to 17.12",
                   "author": "Josef Schlehofer",
@@ -3551,13 +3558,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-29T21:03:41Z",
                   "url": "https://github.com/openwrt/packages/commit/df68d815c755dd049284e63b407d786974a87fe3"
-                },
-                {
-                  "sha": "37b72e5",
-                  "message": "ddns-scripts: add support for query type in busybox nslookup",
-                  "author": "Jorge Gallegos",
-                  "date": "2026-11-29T20:31:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/37b72e5f2f6c1dea6008222579dea1235f324d7f"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95299,
+            "stars": 95300,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-07T00:04:44Z",
@@ -5175,7 +5175,7 @@
             "stars": 78517,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T16:09:03Z",
+            "pushed_at": "2026-12-07T16:14:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5447,7 +5447,7 @@
             "stars": 29388,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T16:00:54Z",
+            "pushed_at": "2026-12-07T16:14:15Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
