@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:34:46.994417Z",
+  "generated_at": "2026-12-07T18:40:09.085112Z",
   "groups": [
     {
       "id": "cores",
@@ -16,7 +16,7 @@
             "stars": 43372,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T18:20:00Z",
+            "pushed_at": "2026-12-07T18:35:09Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71564206?v=4",
             "owner": "XTLS"
@@ -293,7 +293,7 @@
           "track": "releases",
           "meta": {
             "description": "A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease of use.",
-            "stars": 5442,
+            "stars": 5443,
             "url": "https://github.com/remnawave/panel",
             "default_branch": "main",
             "pushed_at": "2026-11-19T03:59:59Z",
@@ -963,10 +963,10 @@
             }
           ],
           "last_commit": {
-            "sha": "315ad41",
-            "branch": "dev",
-            "date": "2026-12-06T19:11:23Z",
-            "url": "https://github.com/throneproj/Throne/commit/315ad413406754df2e016bf01d542cf016f9ebd7"
+            "sha": "30fa159",
+            "branch": "perf-ram-audit",
+            "date": "2026-12-05T22:41:14Z",
+            "url": "https://github.com/throneproj/Throne/commit/30fa1590d20e4f5a0a5c0db8507efca93a760565"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T18:34:10Z",
+            "pushed_at": "2026-12-07T18:37:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "b9942ef",
+                  "message": "postfix: build with GNU C17",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-07T18:37:06Z",
+                  "url": "https://github.com/openwrt/packages/commit/b9942ef8b0cbb9e5850c3a31e391e9f26b8f0516"
+                },
+                {
+                  "sha": "413f01f",
+                  "message": "expat: update to 2.8.5",
+                  "author": "Andreas Redmer",
+                  "date": "2026-12-07T18:35:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/413f01f62653d5d0bcf66001737c1eaacdfd619e"
+                },
+                {
                   "sha": "ae377f3",
                   "message": "mariadb: fix wsrep-lib build with GCC 15 and update to 11.8.10",
                   "author": "Lucian CRISTIAN",
@@ -2039,20 +2053,6 @@
                   "author": "Goetz Goerisch",
                   "date": "2026-12-06T07:50:41Z",
                   "url": "https://github.com/openwrt/packages/commit/abbfad3c6830917d9848f117a7742f5b4dc42f07"
-                },
-                {
-                  "sha": "576553e",
-                  "message": "jool: update to Git HEAD (2026-11-11)",
-                  "author": "Goetz Goerisch",
-                  "date": "2026-12-06T07:50:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/576553e8371f857d337b3bcc06979f275249f0ce"
-                },
-                {
-                  "sha": "bf7150b",
-                  "message": "krb5: keep the KDC database on sysupgrade",
-                  "author": "David Härdeman",
-                  "date": "2026-12-06T07:15:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/bf7150b6a7070ff8325878ef7efc31272311544a"
                 }
               ]
             },
@@ -4876,7 +4876,7 @@
               "published_at": "2026-12-07T18:30:19Z",
               "prerelease": false,
               "author": "zerolabnet",
-              "body": "## SSClash v8.1.0\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.0).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+              "body": "## SSClash v8.1.0\r\n\r\n**New**\r\n\r\nfeat(core): give up after a crash loop instead of respawning forever\r\n- Mihomo dying five times in a row right after start no longer loops forever behind an applied traffic capture. The supervisor stops, the capture and DNS redirection are rolled back, and the start is retried automatically when the WAN comes up and on the maintenance tick, with growing pauses between attempts. Addresses issue #70.\r\n\r\n**Fixed**\r\n\r\nfix(service): roll the capture back when the core never comes up (#70)\r\n- A start now counts as successful only when the core is actually ready: the control API answers, a local inbound port accepts connections, and in TUN modes the clash-tun device exists. If no readiness signal appears within a minute, the capture is rolled back and DNS is restored instead of leaving the network cut off.\r\n\r\nfix(core): forget the spent stop channel so ArmStop cannot close it twice\r\n- Stopping the proxy and then shutting the daemon down (SIGTERM, self-update handoff) after a failed start could panic on a closed channel. The spent channel is now dropped when the supervisor exits.\r\n\r\nfix(firewall): flush redirected DNS conntrack flows from any source on stop\r\n- The stop-time conntrack flush covered LAN subnets only; the router's own DNS queries leave from the WAN address, and their stale DNAT mappings kept sending traffic to the dead core port until they timed out. They are now deleted as well, so DNS recovers immediately after a stop or rollback.\r\n\r\nfix(install): detect the MIPS byte order on Keenetic\r\n- The installer misread `opkg print-architecture` (it took the priority of the `arch all` line) and fell back to `uname -m`, which reports `mips` even on little-endian models such as the Keenetic Giant (KN-2610) — the big-endian build was downloaded and failed to start with a shell syntax error (#71). The byte order now comes from the Entware architecture, then from the ELF header of the system busybox, and a binary built for the other byte order is refused with an actionable message — including offline `--from` installs.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             },
             {
               "name": "v8.0.2",
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78517,
+            "stars": 78518,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T18:30:04Z",
+            "pushed_at": "2026-12-07T18:35:11Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "137f03e",
-            "branch": "RafaelPaulovic/plugin-trash-selectors",
-            "date": "2026-12-07T14:06:39Z",
-            "url": "https://github.com/grafana/grafana/commit/137f03eead90ae3c27948f3cae4e13211acd2860"
+            "sha": "e48b5e8",
+            "branch": "main",
+            "date": "2026-12-07T11:09:22Z",
+            "url": "https://github.com/grafana/grafana/commit/e48b5e8a4de004f383d652d0fbb7b1e51a789973"
           }
         },
         {
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "92ac26d",
-            "branch": "fix/ebpf-cgroup-socket-call-window",
-            "date": "2026-12-07T10:52:28Z",
-            "url": "https://github.com/netdata/netdata/commit/92ac26d08ffb885730236be2ced83b15d2c222e7"
+            "sha": "3b8799d",
+            "branch": "fix/ebpf-cgroup-ipv4-window",
+            "date": "2026-12-07T08:48:53Z",
+            "url": "https://github.com/netdata/netdata/commit/3b8799dd906fcb9a0fd27db92a2871514da7473c"
           }
         },
         {
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29391,
+            "stars": 29392,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-07T18:30:05Z",
