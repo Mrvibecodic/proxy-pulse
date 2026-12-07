@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:08:30.322260Z",
+  "generated_at": "2026-12-07T09:13:52.696816Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29518,
+            "stars": 29519,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-07T09:07:43Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T08:22:49Z",
+            "pushed_at": "2026-12-07T09:13:06Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "7e68624",
+                  "message": "ddns-scripts: apply config changes on reload",
+                  "author": "Oliver Sedlbauer",
+                  "date": "2026-12-07T09:13:05Z",
+                  "url": "https://github.com/openwrt/packages/commit/7e68624559c684ca837accdd760613c63bd5dc6c"
+                },
+                {
                   "sha": "2c1a0a8",
                   "message": "cloudflared: update to 2026.12.0",
                   "author": "Alex Rybonka",
@@ -2046,13 +2053,6 @@
                   "author": "David Yang",
                   "date": "2026-12-05T17:04:49Z",
                   "url": "https://github.com/openwrt/packages/commit/368503dd8c17c721951794674f6e704518da93b9"
-                },
-                {
-                  "sha": "163a4fc",
-                  "message": "frr: add pim6d to the daemons file",
-                  "author": "Alexander Wilhelm",
-                  "date": "2026-12-05T17:02:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/163a4fcaf6e240afd048e8adae3381e96e3ab577"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95290,
+            "stars": 95291,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-07T00:04:44Z",
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78510,
+            "stars": 78512,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-07T09:08:37Z",
+            "pushed_at": "2026-12-07T09:11:45Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5311,7 +5311,7 @@
             "stars": 81813,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T09:02:53Z",
+            "pushed_at": "2026-12-07T09:12:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "7300017",
-            "branch": "feat/ebpf-dcstat-ring-drops",
-            "date": "2026-12-05T15:11:55Z",
-            "url": "https://github.com/netdata/netdata/commit/7300017fde96c67a668e822ef39cf11346a20e8f"
+            "sha": "08072e4",
+            "branch": "master",
+            "date": "2026-12-07T09:12:01Z",
+            "url": "https://github.com/netdata/netdata/commit/08072e439dc777beaa15b8a47690236af4b48694"
           }
         },
         {
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29383,
+            "stars": 29382,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-07T06:04:39Z",
