@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:20:11.699411Z",
+  "generated_at": "2026-12-07T08:25:36.131453Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43362,
+            "stars": 43364,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-07T00:25:48Z",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40663,
+            "stars": 40664,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-06T05:58:15Z",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29515,
+            "stars": 29516,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-07T07:51:25Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T07:38:53Z",
+            "pushed_at": "2026-12-07T08:22:49Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "2c1a0a8",
+                  "message": "cloudflared: update to 2026.12.0",
+                  "author": "Alex Rybonka",
+                  "date": "2026-12-07T08:22:48Z",
+                  "url": "https://github.com/openwrt/packages/commit/2c1a0a8e131c52c0e976dd2b053b1cfb3435cb22"
+                },
+                {
+                  "sha": "870f687",
+                  "message": "vsftpd: add missing libcrypt dependency for glibc",
+                  "author": "Henrik Persson",
+                  "date": "2026-12-07T08:22:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/870f68755b2594ac3fa2118299a6f135d29764b8"
+                },
+                {
                   "sha": "3bb823c",
                   "message": "iperf3: make the ssl variant exclude the plain one through PROVIDES",
                   "author": "Alexandru Ardelean",
@@ -2039,20 +2053,6 @@
                   "author": "Alexander Wilhelm",
                   "date": "2026-12-05T17:02:53Z",
                   "url": "https://github.com/openwrt/packages/commit/163a4fcaf6e240afd048e8adae3381e96e3ab577"
-                },
-                {
-                  "sha": "33e4892",
-                  "message": "openvpn: update to 2.7.10",
-                  "author": "Sander van Deijck",
-                  "date": "2026-12-05T17:01:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/33e4892205b3fa1b6a17042bd242a9b94bde4b10"
-                },
-                {
-                  "sha": "97e0993",
-                  "message": "ovpn-dco: update to 7.3.0.2026111400",
-                  "author": "Sander van Deijck",
-                  "date": "2026-12-05T17:01:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/97e0993cda513c366f36bb96e8742f123d7d0d7f"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ceffb7d",
-            "branch": "jotasolano/statv2-05-color",
-            "date": "2026-12-04T21:36:50Z",
-            "url": "https://github.com/grafana/grafana/commit/ceffb7dbe1720802f99da11dfa0f071f280add16"
+            "sha": "15513fb",
+            "branch": "main",
+            "date": "2026-12-07T08:15:47Z",
+            "url": "https://github.com/grafana/grafana/commit/15513fb962b9b7d166c4cc71ba6fa69b72483122"
           }
         },
         {
@@ -5311,7 +5311,7 @@
             "stars": 81813,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T07:34:18Z",
+            "pushed_at": "2026-12-07T08:23:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18358,
+            "stars": 18359,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-07T07:36:19Z",
