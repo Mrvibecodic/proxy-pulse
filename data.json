@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:39:15.254679Z",
+  "generated_at": "2026-12-07T19:44:35.467926Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-07T18:47:40Z",
+            "pushed_at": "2026-12-07T19:44:35Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "a0adbab",
+                  "message": "yajl: remove package",
+                  "author": "Sander van Deijck",
+                  "date": "2026-12-07T19:44:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/a0adbab2c274e64a2d6a21833b3cfe7edf53b102"
+                },
+                {
                   "sha": "b0e13ef",
                   "message": "mosquitto: fix mosquitto package hash",
                   "author": "TeleostNaCl Dai",
@@ -2046,13 +2053,6 @@
                   "author": "Daniel F. Dickinson",
                   "date": "2026-12-06T08:00:46Z",
                   "url": "https://github.com/openwrt/packages/commit/b655a7defda45a6d965deae285e3072eda9ea38f"
-                },
-                {
-                  "sha": "1eedf12",
-                  "message": "jool: drop obsolete patch",
-                  "author": "Goetz Goerisch",
-                  "date": "2026-12-06T07:50:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/1eedf1238324397124953654e35317b14d264c51"
                 }
               ]
             },
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18373,
+            "stars": 18374,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-07T18:59:58Z",
