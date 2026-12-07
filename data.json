@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:35:40.886962Z",
+  "generated_at": "2026-12-07T07:41:01.072036Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40662,
+            "stars": 40663,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-06T05:58:15Z",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "0f69353",
+            "sha": "a73275d",
             "branch": "master",
-            "date": "2026-12-07T00:10:39Z",
-            "url": "https://github.com/openwrt/openwrt/commit/0f69353f852b16ffce978778ecb3368a221ddbbe"
+            "date": "2026-12-07T01:56:53Z",
+            "url": "https://github.com/openwrt/openwrt/commit/a73275d522bef41d697c48bc71793fdd105f1673"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-06T19:18:36Z",
+            "pushed_at": "2026-12-07T07:38:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,41 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "81f58ac",
+                  "message": "perl: update to 5.40.5",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-07T07:38:52Z",
+                  "url": "https://github.com/openwrt/packages/commit/81f58ac8f7308a97aec382c8f682d8049a98c856"
+                },
+                {
+                  "sha": "35db14a",
+                  "message": "python-urllib3: update to 2.6.3",
+                  "author": "Wei-Ting Yang",
+                  "date": "2026-12-07T07:38:39Z",
+                  "url": "https://github.com/openwrt/packages/commit/35db14a3e5a7ecc3e72a3ff69d62d1f3aa53a181"
+                },
+                {
+                  "sha": "d6f4114",
+                  "message": "python-urllib3: update to 2.6.1",
+                  "author": "Wei-Ting Yang",
+                  "date": "2026-12-07T07:38:39Z",
+                  "url": "https://github.com/openwrt/packages/commit/d6f4114a0eb21043d2d3a24298b5793ea65a6291"
+                },
+                {
+                  "sha": "a42e6a4",
+                  "message": "python-urllib3: fix builds with setuptools-scm 9.x",
+                  "author": "Austin Lane",
+                  "date": "2026-12-07T07:38:39Z",
+                  "url": "https://github.com/openwrt/packages/commit/a42e6a4b56eba74ab16980621cfaa8306be451e0"
+                },
+                {
+                  "sha": "a765000",
+                  "message": "postgresql: update to 15.20",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-07T07:38:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/a765000e0b0cb68f9bb0e2804cbc910a19897df3"
+                },
+                {
                   "sha": "f502c7f",
                   "message": "wget: update to 1.25.0",
                   "author": "Chad Monroe",
@@ -3308,41 +3343,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-19T11:20:37Z",
                   "url": "https://github.com/openwrt/packages/commit/4a949be1d1c3dccf55e39d41a38a3b5f5c7f728f"
-                },
-                {
-                  "sha": "c74bd7e",
-                  "message": "dovecot: add version check override",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/c74bd7e14ab6c2d3593a7eac83828c4080514263"
-                },
-                {
-                  "sha": "94e1678",
-                  "message": "pigeonhole: backport security fixes",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/94e1678ea94ffa565787b420863376c535e54a86"
-                },
-                {
-                  "sha": "058b790",
-                  "message": "pigeonhole: fix the library path of managesieve-login",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/058b7907274adde5b94ea7d4a7ce41df4714b988"
-                },
-                {
-                  "sha": "2aa8d6c",
-                  "message": "pigeonhole: update to version 0.5.21.1",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/2aa8d6c777cd74de5a91cb3c65e5d9a345455619"
-                },
-                {
-                  "sha": "028e521",
-                  "message": "dovecot: backport security fixes",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/028e5219f16c6da5d8dfaedbc713af0a329f975d"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95285,
+            "stars": 95286,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-07T00:04:44Z",
@@ -5379,7 +5379,7 @@
             "stars": 18357,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-12-05T19:59:04Z",
+            "pushed_at": "2026-12-07T07:36:19Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
