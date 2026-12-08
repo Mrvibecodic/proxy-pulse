@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:24:38.310549Z",
+  "generated_at": "2026-12-08T07:29:59.571689Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29529,
+            "stars": 29530,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-08T06:51:40Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-08T04:27:06Z",
+            "pushed_at": "2026-12-08T07:29:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "36c97e9",
+                  "message": "strongswan: add strongswan-mod-ml",
+                  "author": "Stijn Tintel",
+                  "date": "2026-12-08T07:29:48Z",
+                  "url": "https://github.com/openwrt/packages/commit/36c97e9800145cc7abd83327f225646e4d5f3c41"
+                },
+                {
                   "sha": "f291e51",
                   "message": "unbound: add each LAN/WAN subnet only once",
                   "author": "Dirk Brenken",
@@ -2046,13 +2053,6 @@
                   "author": "David Härdeman",
                   "date": "2026-12-06T13:02:13Z",
                   "url": "https://github.com/openwrt/packages/commit/7c0e271ff2c80fd0d10e0ffd56212842a43c9230"
-                },
-                {
-                  "sha": "f1ba42e",
-                  "message": "openssh: indent the package descriptions",
-                  "author": "David Härdeman",
-                  "date": "2026-12-06T13:01:49Z",
-                  "url": "https://github.com/openwrt/packages/commit/f1ba42edb07e141b864bc2eeb451adf95b9959b4"
                 }
               ]
             },
@@ -5432,10 +5432,10 @@
             }
           ],
           "last_commit": {
-            "sha": "bfc2fb8",
+            "sha": "c57abe9",
             "branch": "master",
-            "date": "2026-12-07T16:08:16Z",
-            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/bfc2fb854706e5decc9b8cb90cb17368280e7989"
+            "date": "2026-12-07T18:09:41Z",
+            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/c57abe9b783071befab0079729ae86d938901f70"
           }
         },
         {
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29402,
+            "stars": 29403,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-08T04:01:50Z",
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "146ac25",
-            "branch": "main",
-            "date": "2026-12-07T15:23:07Z",
-            "url": "https://github.com/grafana/loki/commit/146ac25433a5a524a2bd4d945e1b2b4975cd642d"
+            "sha": "19a909d",
+            "branch": "deps-update/main-get-vault-secrets-grafana-shared-workflows-2.x",
+            "date": "2026-12-07T15:03:42Z",
+            "url": "https://github.com/grafana/loki/commit/19a909db9f187a76f83db8c195e6018f2b83c4f3"
           }
         }
       ]
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10914,
+            "stars": 10915,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-08T03:38:07Z",
