@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:21:54.400996Z",
+  "generated_at": "2026-12-08T15:27:17.444454Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40704,
+            "stars": 40705,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-07T12:12:50Z",
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95347,
+            "stars": 95348,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-08T00:05:00Z",
@@ -5175,12 +5175,21 @@
             "stars": 78530,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-08T15:20:35Z",
+            "pushed_at": "2026-12-08T15:26:25Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
           },
           "releases": [
+            {
+              "name": "13.3.3",
+              "tag": "v13.3.3",
+              "url": "https://github.com/grafana/grafana/releases/tag/v13.3.3",
+              "published_at": "2026-12-08T15:26:47Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "[Download page](https://grafana.com/grafana/download/13.3.3)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n\n### Bug fixes\n\n- **Homepage:** Fix firing alerts failing to load for users in many teams [#139098](https://github.com/grafana/grafana/pull/139098), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
+            },
             {
               "name": "13.2.8",
               "tag": "v13.2.8",
@@ -5216,22 +5225,13 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "[Download page](https://grafana.com/grafana/download/12.4.17)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n- Security: Fix CVE-2026-89048"
-            },
-            {
-              "name": "13.3.2",
-              "tag": "v13.3.2",
-              "url": "https://github.com/grafana/grafana/releases/tag/v13.3.2",
-              "published_at": "2026-11-24T17:58:42Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "[Download page](https://grafana.com/grafana/download/13.3.2)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-107561\n- Security: Fix CVE-2026-88960\n\n### Features and enhancements\n\n- **Provisioning:** Preserve existing folder identities when creating children [#137552](https://github.com/grafana/grafana/pull/137552), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
             }
           ],
           "last_commit": {
-            "sha": "46f6cab",
-            "branch": "changelog/update-changelog-2026-12-08",
-            "date": "2026-12-08T14:00:40Z",
-            "url": "https://github.com/grafana/grafana/commit/46f6cabb0a7e1b3df71db72fc053ab10f604a562"
+            "sha": "e132d12",
+            "branch": "kap/banner-review-followups",
+            "date": "2026-12-07T15:57:16Z",
+            "url": "https://github.com/grafana/grafana/commit/e132d1287826c142d0e78c99965a001e65439b31"
           }
         },
         {
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68338,
+            "stars": 68339,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-08T14:35:02Z",
@@ -5311,7 +5311,7 @@
             "stars": 81827,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-08T13:17:53Z",
+            "pushed_at": "2026-12-08T15:26:43Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5379,7 +5379,7 @@
             "stars": 18390,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-12-08T15:20:40Z",
+            "pushed_at": "2026-12-08T15:24:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29445,
+            "stars": 29446,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-08T14:47:08Z",
@@ -5871,7 +5871,7 @@
             "stars": 10919,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-08T12:41:31Z",
+            "pushed_at": "2026-12-08T15:25:03Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
