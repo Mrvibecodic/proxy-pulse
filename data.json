@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:31:04.315107Z",
+  "generated_at": "2026-12-08T02:36:24.145848Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40685,
+            "stars": 40684,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-07T12:12:50Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-08T02:29:27Z",
+            "pushed_at": "2026-12-08T02:31:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "cdb2d6e",
+                  "message": "libhttp-parser: remove package",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-08T02:31:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/cdb2d6e40b29d85db40347b4cec734fad6974a70"
+                },
+                {
+                  "sha": "4dc20fe",
+                  "message": "tang: use llhttp instead of http-parser",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-08T02:31:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/4dc20fe3c57a60f255af616fac94c2481966c110"
+                },
+                {
+                  "sha": "591b76a",
+                  "message": "llhttp: add new package",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-08T02:31:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/591b76af3cf449548f2e1e9acb5946786bd39c96"
+                },
+                {
                   "sha": "bfe082b",
                   "message": "ocserv: update to 1.6.1",
                   "author": "Jimmy Qin",
@@ -2032,27 +2053,6 @@
                   "author": "John Audia",
                   "date": "2026-12-06T08:18:21Z",
                   "url": "https://github.com/openwrt/packages/commit/8d23603203515ed3d1dd118ce4c2fa30eaa3da6a"
-                },
-                {
-                  "sha": "2f38fd5",
-                  "message": "vpnc-scripts: fix MTU setting after openconnect 9.00 update",
-                  "author": "Jimmy Qin",
-                  "date": "2026-12-06T08:16:54Z",
-                  "url": "https://github.com/openwrt/packages/commit/2f38fd5c9f039ccbabf7356e5d6dc2f3cd3a64ae"
-                },
-                {
-                  "sha": "0262688",
-                  "message": "v4l2loopback: build through KERNEL_MAKE",
-                  "author": "Paul Spooren",
-                  "date": "2026-12-06T08:05:54Z",
-                  "url": "https://github.com/openwrt/packages/commit/0262688301bcee19047a8f3f6cf308b1c9138ce2"
-                },
-                {
-                  "sha": "4f45866",
-                  "message": "radicale3: bump to version v3.9.3 (major review,security)",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-12-06T08:00:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/4f458668f452188ac776a9ef46ed4464a31cbe64"
                 }
               ]
             },
@@ -4067,7 +4067,7 @@
           "track": "releases",
           "meta": {
             "description": "Rule-based traffic routing for OpenWrt",
-            "stars": 936,
+            "stars": 937,
             "url": "https://github.com/ushan0v/forkop",
             "default_branch": "main",
             "pushed_at": "2026-11-02T01:16:35Z",
