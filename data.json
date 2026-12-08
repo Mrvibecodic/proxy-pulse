@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:17:20.996106Z",
+  "generated_at": "2026-12-08T14:22:43.326229Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36441,
+            "stars": 36442,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-05T00:22:12Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8750,
+            "stars": 8752,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-07T18:03:31Z",
@@ -4863,12 +4863,21 @@
             "stars": 179,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-08T05:29:31Z",
+            "pushed_at": "2026-12-08T14:21:41Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.1.2",
+              "tag": "v8.1.2",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.2",
+              "published_at": "2026-12-08T14:21:42Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.1.2\r\n\r\nfix(mihomoapi): send the expected status in the key mihomo reads\r\n- mihomo reads the expected status from the `expected` query parameter, but the dashboard had been sending `expectedStatus`, which the kernel silently ignores — a group's expected-status setting never had any effect on tests. Every test path (a single node, a whole group, a provider healthcheck) now translates it.\r\n\r\nfix(web): latency per test URL and nested group tests (#72)\r\n- A group whose members are proxy groups reported \"no nodes\" and tested nothing: members are now tested through the node each one currently points to, and a node shared by several members is tested once. Latency results are kept per test URL, so a node that two groups test with different settings keeps each group's verdict; failures, timeouts included, are marked from the kernel's own test records, and an old stored latency map is simply replaced by the next test. A single card or rule test reports the kernel's verdict instead of the raw reply delay, and a failed test reads \"unreachable\" in the group badge and the rule row — a dash now means only \"not tested yet\".\r\n\r\nfix(web): re-render proxies when the column count changes\r\n- The proxy page decided its two-column layout only at render time and re-rendered on its 10-second timer, so after rotating a tablet the old layout could stick for up to 10 seconds with group names squeezed to nothing. The page now re-renders as soon as the window crosses the breakpoint; resizing within the same layout does not re-render, and neither does the toolbar hiding while scrolling.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v8.1.1",
               "tag": "v8.1.1",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v8.0.1\r\n\r\nfix(ui): drop the editor gap when the remote box is hidden\r\n\r\nfix(dashboard): even out the smart strip row padding\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v8.0.0",
-              "tag": "v8.0.0",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.0.0",
-              "published_at": "2026-12-05T15:00:46Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v8.0.0\r\n\r\n**New**\r\n\r\nfeat(config): show the active remote source status\r\n- The Configuration page shows a status block for the profile remote source: the outcome of the last fetch — success or error text with a timestamp. The state persists in `remote-state.json` across restarts, errors are deduplicated, and the URL is masked by default. Served by a new `GET /api/config/remote` endpoint, polled by the page once a minute.\r\n\r\n**Fixed**\r\n\r\nfix(selfupdate): send the whole update response before the restart handoff\r\n- The handoff exited the process straight from the HTTP handler, cutting the chunked response short: after a successfully applied update the UI reported a failed download. The handoff now runs after the handler returns and is contained so a panic in it cannot kill the daemon (nothing respawns it on Entware).\r\n\r\nfix(ui): treat a lost update response as a restart in progress\r\n- When the update response is lost (connection dropped during the restart), the UI now reports a restart in progress instead of a false failure. Both fixes address issue #66.\r\n\r\nfix(core): start mihomo under the manager lock\r\n- Race on child process start: the pid was written outside the manager lock while ChildPID, ForeignProcess and Stop read it under the lock. The child pid is now tracked by the manager itself.\r\n\r\nfix(platform): strip ANSI escapes from ndmc output\r\n- KeeneticOS 5.x: ndmc leaks ANSI escape sequences (`ESC[K`) into non-interactive output, and the garbage landed in the HWID as the device model (issue #68).\r\n\r\nfix(platform): parse HWID model and version from show version\r\n- The operating mode was mistaken for the device model. Model and version are now extracted explicitly from the `model:`/`description:`/`device:` and `release:`/`version:`/`title:` keys of the `show version` output (issue #68).\r\n\r\nfix(platform): publish the ndm hook gate with its pid\r\n- The window between creating the gate directory and writing the pid let a sibling hook of a burst declare the gate stale, steal it and start `fw ndm-reload` a second time. The pid is now published together with the gate in one atomic step.\r\n\r\nfix(platform): publish the ndm gate by atomic rename\r\n- The gate is a staging directory that already holds the holder pid, renamed onto the gate name: rename(2) does not replace a non-empty directory, so exactly one hook of a burst wins and a gate without its pid cannot exist. Drops the ln/readlink dependency of the symlink gate and its unbounded retry; the daemon's flock carries the exclusivity.\r\n\r\nfix(service): serialize fw repair-policy with the ndm lock\r\n- repair-policy had no lock of its own: two hooks clearing one stale gate could repair `ip rule` at once. It now takes the same non-blocking flock as ndm-reload; the loser returns without touching anything.\r\n\r\nfix(dashboard): chain separators and measured heights in connection cards\r\n- Connection cards reuse the desktop table chain cell; the list places cards by measured heights so phones stop jumping.\r\n\r\nfix(dashboard): lay out the smart stats strip as an aligned table\r\n- On wide screens the smart stats strip is column-aligned; the phone flow gets wider gaps. The order follows the group node order, and clipped names keep their tooltip.\r\n\r\nfix(ui): sort exception subnet chips numerically\r\n- Exception subnet chips sort numerically (by address and prefix length) instead of lexicographically.\r\n\r\nfix(locale): describe the mips tun stack without the MIPS CPU claim\r\n- \"mips\" in the tun stack description now stands for Mihomo IP Stack, not the MIPS processor.\r\n\r\n**Internal**\r\n\r\nci: run the test suite with -race\r\n- CI runs the test suite with the race detector.\r\n\r\ntest(dohcustom): count lookups atomically\r\n- The stub lookup counter in the DNS tests is now atomic (caught by -race).\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 27967,
+            "stars": 27968,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-06T02:10:19Z",
@@ -5175,7 +5175,7 @@
             "stars": 78531,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-08T14:13:43Z",
+            "pushed_at": "2026-12-08T14:21:47Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68329,
+            "stars": 68330,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-08T13:59:10Z",
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29437,
+            "stars": 29440,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-08T12:04:19Z",
@@ -5735,7 +5735,7 @@
             "stars": 92,
             "url": "https://github.com/mishkatik/infra-billing",
             "default_branch": "main",
-            "pushed_at": "2026-12-08T13:50:40Z",
+            "pushed_at": "2026-12-08T14:21:23Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/101044644?v=4",
             "owner": "mishkatik"
