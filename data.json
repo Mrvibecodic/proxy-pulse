@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:54:47.128894Z",
+  "generated_at": "2026-12-09T13:00:08.074961Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-09T12:38:18Z",
+            "pushed_at": "2026-12-09T13:00:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "fe956a7",
+                  "message": "gnunet: remove incompatible getenv declaration",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-09T13:00:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/fe956a7c23844d6bff3f3aa268651d854322d2fa"
+                },
+                {
+                  "sha": "34da6ee",
+                  "message": "postgresql: update to 18.7",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-09T12:59:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/34da6ee328f32bc45913b979f193c138d18a3427"
+                },
+                {
                   "sha": "b4203f9",
                   "message": "openvpn-easy-rsa: move profile snippet to /usr/lib/profile.d",
                   "author": "Daniel Golle",
@@ -2039,20 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-12-07T18:37:06Z",
                   "url": "https://github.com/openwrt/packages/commit/b9942ef8b0cbb9e5850c3a31e391e9f26b8f0516"
-                },
-                {
-                  "sha": "413f01f",
-                  "message": "expat: update to 2.8.5",
-                  "author": "Andreas Redmer",
-                  "date": "2026-12-07T18:35:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/413f01f62653d5d0bcf66001737c1eaacdfd619e"
-                },
-                {
-                  "sha": "ae377f3",
-                  "message": "mariadb: fix wsrep-lib build with GCC 15 and update to 11.8.10",
-                  "author": "Lucian CRISTIAN",
-                  "date": "2026-12-07T18:34:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/ae377f3632bb6840104d26f510d4bb6f03618ec9"
                 }
               ]
             },
@@ -3999,7 +3999,7 @@
           "track": "releases",
           "meta": {
             "description": "Dev podkop",
-            "stars": 2292,
+            "stars": 2293,
             "url": "https://github.com/itdoginfo/podkop",
             "default_branch": "main",
             "pushed_at": "2026-10-24T14:19:34Z",
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95370,
+            "stars": 95369,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-09T00:04:28Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 27995,
+            "stars": 27996,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-08T23:52:24Z",
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78568,
+            "stars": 78567,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-09T12:51:36Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9a4dbdc",
-            "branch": "main",
-            "date": "2026-12-08T14:07:56Z",
-            "url": "https://github.com/grafana/grafana/commit/9a4dbdc1b8deb870b0223369b17119ecb7383e55"
+            "sha": "f26bacc",
+            "branch": "santihernandezc/non_compliant_rules_matched_count",
+            "date": "2026-12-09T01:01:14Z",
+            "url": "https://github.com/grafana/grafana/commit/f26bacc68b5c42a0e6d197dba1aaeb247c94f158"
           }
         },
         {
@@ -5243,7 +5243,7 @@
             "stars": 68491,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T12:52:27Z",
+            "pushed_at": "2026-12-09T12:57:21Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29622,
+            "stars": 29623,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-09T12:15:15Z",
