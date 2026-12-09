@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:55:11.594207Z",
+  "generated_at": "2026-12-09T07:00:32.894386Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-09T06:43:41Z",
+            "pushed_at": "2026-12-09T07:00:27Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "645e094",
+                  "message": "python-docutils: bump to 0.23.1",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:00:26Z",
+                  "url": "https://github.com/openwrt/packages/commit/645e0941b873d6e20112989901699923055011b8"
+                },
+                {
+                  "sha": "359fb6c",
+                  "message": "python-pyasn1: bump to 0.6.5",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:00:15Z",
+                  "url": "https://github.com/openwrt/packages/commit/359fb6c423ed4be1ac2e9ad866d44bd64464349b"
+                },
+                {
                   "sha": "861af62",
                   "message": "yt-dlp: bump to 2026.12.06",
                   "author": "George Sapkin",
@@ -2039,20 +2053,6 @@
                   "author": "Henrik Persson",
                   "date": "2026-12-07T08:22:18Z",
                   "url": "https://github.com/openwrt/packages/commit/870f68755b2594ac3fa2118299a6f135d29764b8"
-                },
-                {
-                  "sha": "3bb823c",
-                  "message": "iperf3: make the ssl variant exclude the plain one through PROVIDES",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-06T19:18:35Z",
-                  "url": "https://github.com/openwrt/packages/commit/3bb823c6154eb44c1ab5bd7c772d1ab3b7ea1a32"
-                },
-                {
-                  "sha": "6e9ac9d",
-                  "message": "iperf3: fix libiperf3 + iperf3-ssl build issue",
-                  "author": "Jonas Jelonek",
-                  "date": "2026-12-06T19:18:35Z",
-                  "url": "https://github.com/openwrt/packages/commit/6e9ac9d90bb7317f5927863e18e6f634cb3b089d"
                 }
               ]
             },
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78558,
+            "stars": 78559,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T06:09:30Z",
+            "pushed_at": "2026-12-09T06:56:38Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "2fa5fde",
-            "branch": "bogdan/dashboard-questions-menu-schema",
-            "date": "2026-12-08T10:52:08Z",
-            "url": "https://github.com/grafana/grafana/commit/2fa5fde1352311e990c65214514eb1bfdacd5dd4"
+            "sha": "7da05df",
+            "branch": "RafaelPaulovic/sdk-connection-bus-pilot",
+            "date": "2026-12-08T09:53:20Z",
+            "url": "https://github.com/grafana/grafana/commit/7da05df068d1f6c85ca00393ac7f89f840f5c004"
           }
         },
         {
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68457,
+            "stars": 68459,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-09T02:39:37Z",
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29579,
+            "stars": 29581,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-09T06:51:58Z",
