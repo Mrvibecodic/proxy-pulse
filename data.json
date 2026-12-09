@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:35:18.823256Z",
+  "generated_at": "2026-12-09T23:40:37.509280Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8800,
+            "stars": 8801,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-09T13:58:54Z",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "200b292",
-            "branch": "master",
-            "date": "2026-12-08T15:41:52Z",
-            "url": "https://github.com/openwrt/openwrt/commit/200b29209ae0586208fbe21e2de006a1f0f09f40"
+            "sha": "a09ffc4",
+            "branch": "main",
+            "date": "2026-12-08T15:11:59Z",
+            "url": "https://github.com/openwrt/openwrt/commit/a09ffc456da753b510c63bffbbf708370d23ec2c"
           }
         },
         {
@@ -5447,7 +5447,7 @@
             "stars": 29630,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T22:51:07Z",
+            "pushed_at": "2026-12-09T23:39:10Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5878,6 +5878,15 @@
           },
           "releases": [
             {
+              "name": "v3.3.0",
+              "tag": "v3.3.0",
+              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.3.0",
+              "published_at": "2026-12-09T23:40:09Z",
+              "prerelease": false,
+              "author": "arcane-github-automation[bot]",
+              "body": "\u003e [!NOTE]\n\u003e This release adds a global quick search palette, a global agent filter, an update history overview, group-by-environment for the containers table, force updates for swarm services and stacks, and backup and restore for PostgreSQL system databases.\n\u003e It also fixes a broad set of issues across auto-update, GitOps, swarm, Podman, and authentication, and adds unsaved-changes and confirmation prompts throughout the UI.\n\n### Navigation and search\n\n- Added a global quick search palette that searches all resources, with a sidebar button to open it (#5291, #5295, #5298, @kmendell)\n- Added a global agent filter in the sidebar, moved beside the logo as an icon button, with agents toggled individually and the agent column hidden when only one agent exists (#5282, @kmendell; 4467bc598f, 022e7cff6a, @kmendell)\n- Filter containers by status from the stat cards (#5286, @kmendell)\n- Added group by environment to the containers table and moved group-by options into their own menu (#5296, #5301, @kmendell)\n- Apply the environment filter to events and add a clear-all option (#5313, @kmendell)\n\n### Logs and terminals\n\n- Pause log autoscroll when scrolled up (#5285, @kmendell)\n- Wrap long log lines instead of overflowing (#5271, @kmendell)\n- Raise the log line cap to match the tail setting (#5272, @kmendell)\n- Show log search on mobile (#5287, @kmendell)\n- Colorize the agent update log viewer (#5297, @kmendell)\n- Keep container logs, swarm logs, quadlet logs, and the container shell session across tab switches (#5289, #5312, #5275, @kmendell)\n- Keep the server logs stream open past entries it cannot encode (#5251, @jmrplens)\n\n### Updates and images\n\n- Added an overview tab summarizing container update history (#5227, @kmendell)\n- Added hover tooltips to the updates trend chart (#5233, @kmendell)\n- Show row actions as inline icon buttons and remove the summary stat cards from the updates page (#5200, #5306, @kmendell)\n- Show affected stacks and containers for images (#5122, @ahlner)\n- Drop deleted containers from Needs attention (#5221, @MaxWang007)\n- Flag release-tag agents behind the manager as updatable (#5252, @kmendell)\n- Freeze the newest digest and skip opted-out containers in auto-update (#5182, @kmendell)\n- Pass image check results into the auto-update apply step (#5235, @kmendell)\n- Keep auto-update busy while source updates are pending (#5245, @kmendell)\n- Skip up-to-date environments in update all (#5205, @kmendell)\n- Pull the latest image tags during redeploy under the missing pull policy (#5230, @kmendell)\n- Rebuild Git-built images when their upstream changes (#5218, @EthanC)\n- Use Docker daemon registry mirrors for image lookups (#5269, @kmendell)\n\n### Containers and volumes\n\n- Resolve stale network mode when recreating containers (#5274, @kmendell)\n- Copy Rustic secrets through a holder volume (#5201, @kmendell)\n- Keep Arcane's internal volumes when deleting a container with its volumes (#5250, @jmrplens)\n- Keep other instances' volume helpers in the startup cleanup (#5262, @jmrplens)\n- Remove another instance's abandoned Rustic secrets volumes (#5284, @jmrplens)\n- Cache volume sizes and measure them in the background (#5147, @neurekadev)\n- Keep Windows bind mount paths intact in compose loading (#5270, @kmendell)\n- Reject unknown system prune modes (#5261, @jmrplens)\n\n### Podman\n\n- Fetch disk usage without the dead state filter (#5198, @kmendell)\n- Normalize disk usage image rows (#5231, @kmendell)\n- Detect Podman containers and prefer agent labels for self lookup (#5268, @kmendell)\n\n### GitOps\n\n- Added a redeploy policy with a never option (#5202, @kmendell)\n- Keep the sync baseline when switching to a descendant branch or when the branch switch check fails (#5232, #5257, @kmendell)\n- Name the unwritable projects directory in sync errors (#5234, @kmendell)\n- Allow tag updates for bidirectional GitOps projects (#5276, @kmendell)\n- Keep git repositories used by gitops syncs when syncing from the manager (#5249, @jmrplens)\n- Reject unknown git repository auth settings (#5263, @jmrplens)\n\n### Swarm\n\n- Keep image platforms when a stack update reuses its digest (#5214, @Laval13)\n- Decode service update specs with duration nanoseconds (#5228, @kmendell)\n- Load global variables and COMPOSE_FILE into stacks, and honor COMPOSE_FILE and env files in stack deploys (#5215, #5240, @Laval13, @kmendell)\n- Cap the stack table preference keys and payload size (#5255, @kmendell)\n- Added force update for swarm services and stacks (#5314, @kmendell)\n\n### Backups\n\n- Show backup storage statistics on the backups page (#5065, @neurekadev)\n- Verify a recovery key against every backup repository (#5112, @neurekadev)\n- Back up and restore PostgreSQL system databases (#5316, @kmendell)\n- Allow removing S3 destinations whose bucket is gone (#5281, @kmendell)\n\n### Security, authentication, and agents\n\n- Sign agent mTLS and TLS certificates with ML-DSA-87 (#5229, @kmendell)\n- Sanitize agent certificate DNS names to a single label (#5267, @kmendell)\n- Lock legacy agent CA retirement and end trust on restart (#5253, @kmendell)\n- Invalidate the user cache after passkey MFA changes (#5241, @kmendell)\n- Sync OIDC name and email on every login (#5256, @kmendell)\n- Refuse disabled users before passkey, recovery, and OIDC logins (#5280, @jmrplens)\n- Drop the runtime identity in-process instead of re-executing (#5187, @kmendell)\n- Enable template registries created without the enabled field (#5279, @jmrplens)\n\n### Unsaved changes and confirmations\n\n- Warn before leaving pages with unsaved edits, including volume, Podman kube and quadlet, and role editors (#5266, #5307, #5311, #5305, @kmendell)\n- Guard unsaved group edits and confirm IdP mapping deletes (#5309, @kmendell)\n- Confirm before removing mobile notification devices, template registries, and destructive swarm node actions, and before leaving swarm or rotating join tokens (#5273, #5304, #5303, #5302, @kmendell)\n- Return to login when cancelling the OIDC MFA challenge (#5308, @kmendell)\n- Show pull policy in the project redeploy confirmation (#5290, @kmendell)\n\n### Interface and configuration\n\n- Store UI preferences on the user account in the database (#5193, @kmendell)\n- Accept host:port in ARCANE_LISTEN (#5226, @kmendell)\n- Adjust shell background and glass tint (#5181, @kmendell)\n- Add system font fallbacks before CJK in font stacks (#5188, @kmendell)\n- Seed the project editor from cached project detail (#5189, @kmendell)\n- Disable editor popups on touch devices (#5288, @kmendell)\n- Always name environments in the containerd store warning (#5310, @kmendell)\n- Show role and environment names on the account page (#5315, @kmendell)\n- Prevent double saves on role edits (#5305, @kmendell)\n\n"
+            },
+            {
               "name": "v3.2.1",
               "tag": "v3.2.1",
               "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.2.1",
@@ -5912,15 +5921,6 @@
               "prerelease": false,
               "author": "arcane-github-automation[bot]",
               "body": "\u003e [!NOTE]\n\u003e This release adds LDAP login with user sync, project copy and move between environments, and an adjustable background image blur. It also fixes agent request stalls, stricter API validation, and image update and prune handling.\n\n### Features\n\n- Add LDAP login and user sync (#4822) (@kmendell)\n- Add project copy and move between environments (#4838) (@kmendell)\n- Create missing external resources during project transfer (#4858) (@kmendell)\n- Add adjustable background image blur (#4865) (@kmendell)\n- Read image attestations from the local daemon first (28f9491) (@kmendell)\n- Track agent readiness with renewable leases (#4804) (@kmendell)\n- Aggregate environment data for remaining endpoints (#4829) (@kmendell)\n\n### Performance\n\n- Reuse cached data for instant detail navigation (#4818) (@kmendell)\n\n### API\n\n- Return 400 for malformed image references in the update check (#4815) (@jmrplens)\n- Return 400 for unknown updater scope types (#4814) (@jmrplens)\n- Return 400 for invalid swarm address pools and specs (#4816) (@jmrplens)\n- Return 400 for API key grants on unknown environments (#4813) (@jmrplens)\n- Compress JSON API responses with gzip (#4827) (@zichen0116)\n- Document GitOps sync and Git repository request fields (#4805) (@jmrplens)\n- Sort database lists by JSON field names (#4809) (@jmrplens)\n\n### Agents and Environments\n\n- Unblock agent requests stalled by database cursors and environment lookups (#4832) (@kmendell)\n- Keep encoded path segments when proxying to agent environments (#4807) (@jmrplens)\n- Open the SQLite read pool in agent mode (#4855) (@kmendell)\n- List only environments with updates in the update-all plan (#4836) (@kmendell)\n\n### Image Updates and Pruning\n\n- Retry short registry rate limits and remove schedule jitter (#4802) (@kmendell)\n- Tolerate already-removed images during prune (#4834) (@kmendell)\n- Refresh the version stream on image update events (#4860) (@kmendell)\n- Resume unsettled auto-update targets on retry (#4864) (@kmendell)\n- Fall back to the KEV mirror when the CISA feed fails (#4835) (@kmendell)\n\n### GitOps and Projects\n\n- Preserve executable mode in GitOps backups (#4833) (@kmendell)\n- Skip rewriting unchanged Compose files on environment-only project save (#4850) (@MaxWang007)\n\n### Authentication\n\n- Match federated issuers whose `iss` ends with a slash (#4811) (@jmrplens)\n\n### User Interface\n\n- Prevent update-all dialog title text overlap (#4853) (@kmendell)\n- Wrap resource card footer metadata in grid view (#4854) (@kmendell)\n- Show specific labels for activity center entries (#4859) (@kmendell)\n\n### CI and Release\n\n- Re-enable the GoReleaser announce step on release (#4798) (@kmendell)\n- Sync Crowdin translations through main before release (#4839) (@kmendell)\n\n"
-            },
-            {
-              "name": "v3.0.1",
-              "tag": "v3.0.1",
-              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.0.1",
-              "published_at": "2026-11-15T17:05:31Z",
-              "prerelease": false,
-              "author": "arcane-github-automation[bot]",
-              "body": "\u003e [!NOTE]\n\u003e This release fixes agent-mode startup and performance problems, tightens certificate and update verification, and corrects several Docker, Swarm, and backup behaviors. Agents now skip manager-only work, and updates are always verified.\n\n### Agent mode\n\n- Skip manager-only scheduled jobs in agent mode (#4779, @gongloo)\n- Skip manager-only RBAC and OIDC backfills on agent startup (#4776, @gongloo)\n- Avoid redundant SQLite prepared statement cache and read pool on agent (#4778, @gongloo)\n- Strip CR and LF from agent tunnel values in logs (#4771, @kmendell)\n\n### Security and updates\n\n- Reject legacy edge SPIFFE client certificates (#4795, @kmendell)\n- Remove the `newSelfUpdater` preview and always verify updates (#4773, @kmendell)\n- Bump `kit.getarcane.app/acfs` to v0.10.3 (#4796, @kmendell)\n\n### Docker and containers\n\n- Time out Docker disk usage requests (#4774, @kmendell)\n- Match digest-strategy containers to tag update records (#4772, @kmendell)\n- Pass enabled features into Docker backend builds (#4793, @kmendell)\n\n### Stacks and configuration\n\n- Keep stack `.env` across git syncs and editor saves (#4783, @NullishUsername)\n- Skip global env file writes when unchanged or read-only (#4794, @kmendell)\n\n### Backups\n\n- Copy Rustic CA bundle into the container before start (#4797, @kmendell)\n\n### Build\n\n- Exclude the embedded Scalar bundle when building without the frontend (#4777, @gongloo)\n\n"
             }
           ],
           "last_commit": {
