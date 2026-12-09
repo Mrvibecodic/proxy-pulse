@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:00:32.894386Z",
+  "generated_at": "2026-12-09T07:05:55.205433Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40729,
+            "stars": 40728,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-07T12:12:50Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-09T07:00:27Z",
+            "pushed_at": "2026-12-09T07:03:36Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,55 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "236e958",
+                  "message": "snort3: update to 3.13.3.0",
+                  "author": "John Audia",
+                  "date": "2026-12-09T07:03:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/236e958b2daa3e87ffe5d0471d306ccc43a80c38"
+                },
+                {
+                  "sha": "2d46910",
+                  "message": "python-zope-interface: bump to 8.7",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:01:49Z",
+                  "url": "https://github.com/openwrt/packages/commit/2d4691080e1b1e665c00907fe1fdc8e5d3fb92e6"
+                },
+                {
+                  "sha": "c12f0f8",
+                  "message": "python-greenlet: bump to 3.5.6",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:01:42Z",
+                  "url": "https://github.com/openwrt/packages/commit/c12f0f8010ec2749bad386a456eff88c7ccd232d"
+                },
+                {
+                  "sha": "81dd779",
+                  "message": "python-maxminddb: bump to 3.3.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:01:26Z",
+                  "url": "https://github.com/openwrt/packages/commit/81dd77990761c27c1ef292184293253cdc900b81"
+                },
+                {
+                  "sha": "16a5aa9",
+                  "message": "python-paho-mqtt: bump to 2.2.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:01:16Z",
+                  "url": "https://github.com/openwrt/packages/commit/16a5aa95457749442a81ea36fd2eacde5152c414"
+                },
+                {
+                  "sha": "1545f0e",
+                  "message": "python-idna: bump to 3.21",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/1545f0e2cf54a058b375f9db16cf951e0135fa0b"
+                },
+                {
+                  "sha": "e3213ab",
+                  "message": "python-argcomplete: bump to 3.8.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-09T07:00:44Z",
+                  "url": "https://github.com/openwrt/packages/commit/e3213abeaba9e42027c0d01a61fe0555c4921f47"
+                },
+                {
                   "sha": "645e094",
                   "message": "python-docutils: bump to 0.23.1",
                   "author": "Roberto Andrei Bolda",
@@ -2004,55 +2053,6 @@
                   "author": "Christian Korber",
                   "date": "2026-12-07T16:33:38Z",
                   "url": "https://github.com/openwrt/packages/commit/359c53dcaf2722b47123a79fb45037faa1598b17"
-                },
-                {
-                  "sha": "53b809a",
-                  "message": "banip: fix the log term handling of the log monitor",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-07T16:12:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/53b809ac6e7e6d4e91a0108d23402b9bd159f733"
-                },
-                {
-                  "sha": "a2f4b63",
-                  "message": "ser2net: update to 4.6.9",
-                  "author": "Michael Heimpold",
-                  "date": "2026-12-07T14:24:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/a2f4b631ad83101012c643e21b3a838adc99f3a9"
-                },
-                {
-                  "sha": "e6c7570",
-                  "message": "gensio: update to 3.0.5",
-                  "author": "Michael Heimpold",
-                  "date": "2026-12-07T14:24:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/e6c75709d90a8bf9b690ac17bc6de8a61e3094d3"
-                },
-                {
-                  "sha": "db4e443",
-                  "message": "net-snmp: do not override sysName with a static default",
-                  "author": "Michael Pfeifroth",
-                  "date": "2026-12-07T12:13:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/db4e443f538984a141d550aafbd7e31dbe6b8fd8"
-                },
-                {
-                  "sha": "7e68624",
-                  "message": "ddns-scripts: apply config changes on reload",
-                  "author": "Oliver Sedlbauer",
-                  "date": "2026-12-07T09:13:05Z",
-                  "url": "https://github.com/openwrt/packages/commit/7e68624559c684ca837accdd760613c63bd5dc6c"
-                },
-                {
-                  "sha": "2c1a0a8",
-                  "message": "cloudflared: update to 2026.12.0",
-                  "author": "Alex Rybonka",
-                  "date": "2026-12-07T08:22:48Z",
-                  "url": "https://github.com/openwrt/packages/commit/2c1a0a8e131c52c0e976dd2b053b1cfb3435cb22"
-                },
-                {
-                  "sha": "870f687",
-                  "message": "vsftpd: add missing libcrypt dependency for glibc",
-                  "author": "Henrik Persson",
-                  "date": "2026-12-07T08:22:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/870f68755b2594ac3fa2118299a6f135d29764b8"
                 }
               ]
             },
@@ -3350,6 +3350,34 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "edfb777",
+                  "message": "cloudflared: update to 2026.12.0",
+                  "author": "Alex Rybonka",
+                  "date": "2026-12-09T07:03:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/edfb777ba8f968e7b937bc887ec9016441145f1a"
+                },
+                {
+                  "sha": "3bed5f0",
+                  "message": "cloudflared: update to 2026.10.7",
+                  "author": "Tianling Shen",
+                  "date": "2026-12-09T07:03:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/3bed5f07361dc0cb2ce39de00c248e0b0f28a13f"
+                },
+                {
+                  "sha": "f7b1b40",
+                  "message": "openvpn: update to 2.7.10",
+                  "author": "Sander van Deijck",
+                  "date": "2026-12-09T07:02:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/f7b1b40e50f8d852d4f113182d8fcf8080239dac"
+                },
+                {
+                  "sha": "e3d8a5a",
+                  "message": "ovpn-dco: update to 7.3.0.2026111400",
+                  "author": "Sander van Deijck",
+                  "date": "2026-12-09T07:02:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/e3d8a5ae9f4edb1dc96a5b11464550f422de5b4a"
+                },
+                {
                   "sha": "9c3a7de",
                   "message": "kitty-terminfo: update to 0.51.1",
                   "author": "Ming Di Leom",
@@ -3530,34 +3558,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-03T01:02:29Z",
                   "url": "https://github.com/openwrt/packages/commit/f98706a1e482aa1c1b12c25ffe567a58725e4cf8"
-                },
-                {
-                  "sha": "db70339",
-                  "message": "banip: back up only the remote allowlist part",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-02T20:53:22Z",
-                  "url": "https://github.com/openwrt/packages/commit/db70339e95600768664e07cafc25856b8d17e89d"
-                },
-                {
-                  "sha": "2ce662e",
-                  "message": "adblock: add remote allowlists",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-02T20:05:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/2ce662e60cec5980c78e084934d5753fd5e98522"
-                },
-                {
-                  "sha": "a52886a",
-                  "message": "ddns-scripts: fix ULA/deprecated IPv6 in interface mode, update to 2.8.7",
-                  "author": "Andy Chiang",
-                  "date": "2026-12-02T12:30:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/a52886a7b61dd45e525ececb0fecf007dfcac6b2"
-                },
-                {
-                  "sha": "a127207",
-                  "message": "ddns-scripts: add nomadns.net provider",
-                  "author": "Valère Morin",
-                  "date": "2026-12-01T11:57:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/a127207d35bbc03d43ece1a9e6fcba22065c9f53"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78559,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T06:56:38Z",
+            "pushed_at": "2026-12-09T07:04:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "d544780",
+            "sha": "561a352",
             "branch": "master",
-            "date": "2026-12-08T10:25:09Z",
-            "url": "https://github.com/netdata/netdata/commit/d5447807beb339769343810f824afacebb75e6bc"
+            "date": "2026-12-08T00:13:42Z",
+            "url": "https://github.com/netdata/netdata/commit/561a35222e24ca6822b7f2e7fff10832964a83bb"
           }
         },
         {
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29581,
+            "stars": 29582,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-09T06:51:58Z",
@@ -5788,10 +5788,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9814c5e",
+            "sha": "e5d75cd",
             "branch": "main",
-            "date": "2026-12-08T14:33:24Z",
-            "url": "https://github.com/mishkatik/infra-billing/commit/9814c5e2c4bf791f7a008ea420a5275ee0fe9e73"
+            "date": "2026-12-08T10:30:26Z",
+            "url": "https://github.com/mishkatik/infra-billing/commit/e5d75cdb50f04c4cd784846c0be144e9eb5e782c"
           }
         },
         {
