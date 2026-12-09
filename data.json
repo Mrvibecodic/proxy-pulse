@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:05:17.663014Z",
+  "generated_at": "2026-12-09T03:10:37.219964Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29554,
+            "stars": 29555,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-08T23:13:48Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-08T16:56:11Z",
+            "pushed_at": "2026-12-09T03:08:08Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,20 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "3b3b1ae",
+                  "message": "strongswan: add version check override",
+                  "author": "George Sapkin",
+                  "date": "2026-12-09T03:08:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/3b3b1aef1154de75e36604f3ed4cea514b85febb"
+                },
+                {
+                  "sha": "1e6c315",
+                  "message": "strongswan: add patches for 10 security issues",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-09T03:08:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/1e6c315d38f263a998fefd308e457dbbe53c4e31"
+                },
+                {
                   "sha": "81f58ac",
                   "message": "perl: update to 5.40.5",
                   "author": "Josef Schlehofer",
@@ -3329,20 +3343,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-19T23:44:48Z",
                   "url": "https://github.com/openwrt/packages/commit/dc6cc38b6ccd8081bde9d53fef3df77d51f825c4"
-                },
-                {
-                  "sha": "0ec9fa4",
-                  "message": "pigeonhole: fix the Dovecot version lookup in parallel builds",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/0ec9fa40eb487de435dc7cfe59302a3e7df22464"
-                },
-                {
-                  "sha": "4a949be",
-                  "message": "pigeonhole: add version check override",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T11:20:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/4a949be1d1c3dccf55e39d41a38a3b5f5c7f728f"
                 }
               ]
             },
@@ -4333,7 +4333,7 @@
           "track": "releases",
           "meta": {
             "description": "Automated RouterOS installer for mihomo, byedpi, zapret, zapret2 — zero-touch setup, popular resource preloads, full support for VLESS/SS/Trojan links, AWG (WireGuard) and HTTP(S) subscriptions and RemnaWave-panel subscriptions with HWID.",
-            "stars": 155,
+            "stars": 156,
             "url": "https://github.com/Medium1992/mihomo-proxy-ros",
             "default_branch": "main",
             "pushed_at": "2026-12-08T22:57:32Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 27986,
+            "stars": 27985,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-08T23:52:24Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "06e43db",
-            "branch": "ci-bench/before",
-            "date": "2026-12-08T02:03:40Z",
-            "url": "https://github.com/grafana/grafana/commit/06e43db31272b52871e19759017557762d6818cc"
+            "sha": "6066f59",
+            "branch": "kristina/correlation-usage-tracking",
+            "date": "2026-12-08T19:53:31Z",
+            "url": "https://github.com/grafana/grafana/commit/6066f59b31cd49edaf1585102fee80642a50d82e"
           }
         },
         {
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68424,
+            "stars": 68425,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-09T02:39:37Z",
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29547,
+            "stars": 29549,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-09T03:03:38Z",
