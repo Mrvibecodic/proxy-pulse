@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:07:25.601937Z",
+  "generated_at": "2026-12-09T19:12:46.388268Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-09T18:51:15Z",
+            "pushed_at": "2026-12-09T19:09:37Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "8895e50",
+                  "message": "bird-babel-collector: add new package",
+                  "author": "Robert Foss",
+                  "date": "2026-12-09T19:09:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/8895e5006d94c8664fb3b0522241a41554441c55"
+                },
+                {
                   "sha": "ffd8c63",
                   "message": "aliyun-cli: update to 3.6.1",
                   "author": "Bruce Chen",
@@ -2046,13 +2053,6 @@
                   "author": "Jimmy Qin",
                   "date": "2026-12-08T02:29:26Z",
                   "url": "https://github.com/openwrt/packages/commit/bfe082b5834b82e85ade182067115853bac6e5d6"
-                },
-                {
-                  "sha": "a0adbab",
-                  "message": "yajl: remove package",
-                  "author": "Sander van Deijck",
-                  "date": "2026-12-07T19:44:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/a0adbab2c274e64a2d6a21833b3cfe7edf53b102"
                 }
               ]
             },
@@ -4876,7 +4876,7 @@
               "published_at": "2026-12-09T18:59:11Z",
               "prerelease": false,
               "author": "zerolabnet",
-              "body": "## SSClash v8.1.4\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.4).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+              "body": "## SSClash v8.1.4\r\n\r\nfix(clashcfg): normalize CRLF before line-oriented config edits\r\n- Windows CRLF broke provider-key matching, so HWID injection and other proxy-provider scans skipped blocks that lacked a trailing LF-only line.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             },
             {
               "name": "v8.1.3",
@@ -5160,10 +5160,10 @@
             }
           ],
           "last_commit": {
-            "sha": "63592cc",
+            "sha": "28b4341",
             "branch": "main",
-            "date": "2026-12-08T18:09:48Z",
-            "url": "https://github.com/henrygd/beszel/commit/63592ccb7e104c853365cdfa1347b39437c93513"
+            "date": "2026-12-08T17:03:52Z",
+            "url": "https://github.com/henrygd/beszel/commit/28b43411d4bbccc2ca0fa8b9f0c74a396571caeb"
           }
         },
         {
@@ -5175,7 +5175,7 @@
             "stars": 78569,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T19:04:19Z",
+            "pushed_at": "2026-12-09T19:12:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "6de14fb",
-            "branch": "main",
-            "date": "2026-12-08T16:14:36Z",
-            "url": "https://github.com/grafana/grafana/commit/6de14fbc1c4fbad37bfe643caf553e37657d2fc9"
+            "sha": "ccd8ecf",
+            "branch": "collinfingar/saved-views-02-frontend-core",
+            "date": "2026-12-08T15:53:43Z",
+            "url": "https://github.com/grafana/grafana/commit/ccd8ecf503021ff6eff33b23a0706ff9cd57a9eb"
           }
         },
         {
@@ -5447,7 +5447,7 @@
             "stars": 29635,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T19:07:09Z",
+            "pushed_at": "2026-12-09T19:09:34Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5871,7 +5871,7 @@
             "stars": 10942,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T19:07:10Z",
+            "pushed_at": "2026-12-09T19:10:31Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
