@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:35:16.583730Z",
+  "generated_at": "2026-12-10T12:40:37.323191Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43423,
+            "stars": 43422,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-09T21:10:42Z",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36506,
+            "stars": 36507,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-10T06:55:14Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-10T12:09:22Z",
+            "pushed_at": "2026-12-10T12:39:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "5112e59",
+                  "message": "python-anyio: bump to 4.16.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:39:11Z",
+                  "url": "https://github.com/openwrt/packages/commit/5112e59bb60e61e4d9b224f64b49818ffbeba5d7"
+                },
+                {
+                  "sha": "ad03464",
+                  "message": "python-pytest: bump to 9.2.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:39:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/ad0346484f542b86349ea4241ea004d11648d312"
+                },
+                {
+                  "sha": "73f4a75",
+                  "message": "python-eventlet: bump to 0.41.4",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:38:54Z",
+                  "url": "https://github.com/openwrt/packages/commit/73f4a75c737a24bd768e9c0a6873e7ca85136ea9"
+                },
+                {
+                  "sha": "aef5476",
+                  "message": "python-gevent: add missing runtime dependencies",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:38:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/aef5476a3ab3a5bcda9279a8946ddddb7a5b33b3"
+                },
+                {
+                  "sha": "695aed5",
+                  "message": "python-setuptools: bump to 84.2.1",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:37:21Z",
+                  "url": "https://github.com/openwrt/packages/commit/695aed5ba4c6e41795af9ef63c3d8e20a7de8e76"
+                },
+                {
+                  "sha": "d91aa08",
+                  "message": "python-packaging: bump to 26.4",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:37:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/d91aa084731c0950bee4382998bee666c580c939"
+                },
+                {
                   "sha": "68508b4",
                   "message": "acme-acmesh: update to 3.1.8",
                   "author": "David Woodhouse",
@@ -2011,48 +2053,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-09T06:42:50Z",
                   "url": "https://github.com/openwrt/packages/commit/b9b057dd4004d05eae5123a4e9e19853ac75925e"
-                },
-                {
-                  "sha": "21dfe51",
-                  "message": "ser2net: update to 4.6.10",
-                  "author": "Michael Heimpold",
-                  "date": "2026-12-09T06:07:45Z",
-                  "url": "https://github.com/openwrt/packages/commit/21dfe51dff4ab100a7b4e81fc1ef01bf49c7e237"
-                },
-                {
-                  "sha": "a0faf24",
-                  "message": "shunt: release 0.4.7-1",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-09T05:42:51Z",
-                  "url": "https://github.com/openwrt/packages/commit/a0faf24528455ce45285b5621cc54e90cce972ab"
-                },
-                {
-                  "sha": "72646c5",
-                  "message": "adguardhome: bump to 1.0.2",
-                  "author": "George Sapkin",
-                  "date": "2026-12-09T04:08:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/72646c5841057e01ecfaf106c7fd455419ca0973"
-                },
-                {
-                  "sha": "e33b91d",
-                  "message": "proto-bonding: drop bonding proto handler",
-                  "author": "Stijn Tintel",
-                  "date": "2026-12-08T16:52:23Z",
-                  "url": "https://github.com/openwrt/packages/commit/e33b91d7d0e47d646b9eabe930bfbfd885ba88ec"
-                },
-                {
-                  "sha": "e4d2f30",
-                  "message": "net-snmp: rename logging to log in config",
-                  "author": "Christian Korber",
-                  "date": "2026-12-08T15:28:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/e4d2f305a3fc0e4e75af09fd684c718a0ab70815"
-                },
-                {
-                  "sha": "cc0ac49",
-                  "message": "python-ble2mqtt: add missing python3-codecs dependency",
-                  "author": "Dmitry Polyakov",
-                  "date": "2026-12-08T13:57:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/cc0ac49ca844f03c178465e03a5e7c636dc41939"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95397,
+            "stars": 95396,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-10T00:05:25Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28017,
+            "stars": 28018,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-09T21:42:43Z",
@@ -5175,7 +5175,7 @@
             "stars": 78579,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-10T12:34:07Z",
+            "pushed_at": "2026-12-10T12:36:19Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "312b55d",
-            "branch": "ferruvich/grafana-annotations-provisioning",
-            "date": "2026-12-10T10:29:20Z",
-            "url": "https://github.com/grafana/grafana/commit/312b55d3db6793a33e36fdd347e63a4d2c1a6b50"
+            "sha": "de79f41",
+            "branch": "search/fix-checkbox-vertical-alignment",
+            "date": "2026-12-09T14:38:45Z",
+            "url": "https://github.com/grafana/grafana/commit/de79f4170d007cf50031563abce2d63df6e7336b"
           }
         },
         {
@@ -5379,7 +5379,7 @@
             "stars": 18406,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-12-10T11:31:43Z",
+            "pushed_at": "2026-12-10T12:40:45Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
