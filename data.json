@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:40:37.323191Z",
+  "generated_at": "2026-12-10T12:45:57.869337Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36507,
+            "stars": 36510,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-10T06:55:14Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-10T12:39:12Z",
+            "pushed_at": "2026-12-10T12:45:50Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,62 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "2d193ba",
+                  "message": "python-pip: bump to 26.3",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:45:49Z",
+                  "url": "https://github.com/openwrt/packages/commit/2d193ba5bcf40e1ded5811cc4a48145660c89469"
+                },
+                {
+                  "sha": "be4b2e1",
+                  "message": "python-hatchling: bump to 1.33.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:45:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/be4b2e1074c43ad2a383e06b823df313d813e933"
+                },
+                {
+                  "sha": "f3523ed",
+                  "message": "borgbackup: bump to 1.4.5",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:44:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/f3523ed3f68688b591432d4c277ccd30d7e345db"
+                },
+                {
+                  "sha": "add2047",
+                  "message": "python-pyodbc: bump to 5.5.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:42:33Z",
+                  "url": "https://github.com/openwrt/packages/commit/add2047e1ff4d3a0a115753e9c632c3f79fdac29"
+                },
+                {
+                  "sha": "ee9cbe5",
+                  "message": "python-poetry-core: bump to 2.5.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:42:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/ee9cbe51381dc35d9deed2796ba344b1bc9a5ea7"
+                },
+                {
+                  "sha": "5d97a74",
+                  "message": "python-flask-socketio: bump to 5.7.2",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:41:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/5d97a744bcac32a3f510207002d5d0b4cb37c5e0"
+                },
+                {
+                  "sha": "641ad09",
+                  "message": "python-socketio: bump to 5.19.0",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:41:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/641ad096a07891816ab50cd22fdbfdd23762e5b2"
+                },
+                {
+                  "sha": "673d88f",
+                  "message": "python-engineio: bump to 4.15.2",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-10T12:41:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/673d88fe870e0e4a4e7bbea901838b721d819919"
+                },
+                {
                   "sha": "5112e59",
                   "message": "python-anyio: bump to 4.16.0",
                   "author": "Roberto Andrei Bolda",
@@ -1997,62 +2053,6 @@
                   "author": "Roberto Andrei Bolda",
                   "date": "2026-12-09T07:01:42Z",
                   "url": "https://github.com/openwrt/packages/commit/c12f0f8010ec2749bad386a456eff88c7ccd232d"
-                },
-                {
-                  "sha": "81dd779",
-                  "message": "python-maxminddb: bump to 3.3.0",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-09T07:01:26Z",
-                  "url": "https://github.com/openwrt/packages/commit/81dd77990761c27c1ef292184293253cdc900b81"
-                },
-                {
-                  "sha": "16a5aa9",
-                  "message": "python-paho-mqtt: bump to 2.2.0",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-09T07:01:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/16a5aa95457749442a81ea36fd2eacde5152c414"
-                },
-                {
-                  "sha": "1545f0e",
-                  "message": "python-idna: bump to 3.21",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-09T07:01:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/1545f0e2cf54a058b375f9db16cf951e0135fa0b"
-                },
-                {
-                  "sha": "e3213ab",
-                  "message": "python-argcomplete: bump to 3.8.0",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-09T07:00:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/e3213abeaba9e42027c0d01a61fe0555c4921f47"
-                },
-                {
-                  "sha": "645e094",
-                  "message": "python-docutils: bump to 0.23.1",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-09T07:00:26Z",
-                  "url": "https://github.com/openwrt/packages/commit/645e0941b873d6e20112989901699923055011b8"
-                },
-                {
-                  "sha": "359fb6c",
-                  "message": "python-pyasn1: bump to 0.6.5",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-09T07:00:15Z",
-                  "url": "https://github.com/openwrt/packages/commit/359fb6c423ed4be1ac2e9ad866d44bd64464349b"
-                },
-                {
-                  "sha": "861af62",
-                  "message": "yt-dlp: bump to 2026.12.06",
-                  "author": "George Sapkin",
-                  "date": "2026-12-09T06:43:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/861af6292529b71aea79e407799b7a3beea0ac04"
-                },
-                {
-                  "sha": "b9b057d",
-                  "message": "syncthing: bump to 2.2.0",
-                  "author": "George Sapkin",
-                  "date": "2026-12-09T06:42:50Z",
-                  "url": "https://github.com/openwrt/packages/commit/b9b057dd4004d05eae5123a4e9e19853ac75925e"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78579,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-10T12:36:19Z",
+            "pushed_at": "2026-12-10T12:43:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "734dabe",
-            "branch": "master",
-            "date": "2026-12-10T10:19:18Z",
-            "url": "https://github.com/netdata/netdata/commit/734dabe950d595ddec91b1e992d6144da231fa00"
+            "sha": "8e0fd0f",
+            "branch": "dependabot/go_modules/src/go/github.com/aws/aws-sdk-go-v2/service/s3-1.117.1",
+            "date": "2026-12-10T10:35:42Z",
+            "url": "https://github.com/netdata/netdata/commit/8e0fd0f6476e2a9c5d0fe68a0cf2c3d01990d368"
           }
         },
         {
