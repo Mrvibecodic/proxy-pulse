@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:28:28.028152Z",
+  "generated_at": "2026-12-10T10:33:52.657655Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40775,
+            "stars": 40778,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-07T12:12:50Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-10T06:24:28Z",
+            "pushed_at": "2026-12-10T10:31:17Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "f0f728c",
+                  "message": "net-snmp: link libraries explicitly",
+                  "author": "Ivan Pavlov",
+                  "date": "2026-12-10T10:31:16Z",
+                  "url": "https://github.com/openwrt/packages/commit/f0f728cfd65d3ac0a296f6ae24dce9315aad226b"
+                },
+                {
                   "sha": "9f4a0dc",
                   "message": "treewide: remove myself as maintainer",
                   "author": "Jo-Philipp Wich",
@@ -2046,13 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-08T02:31:43Z",
                   "url": "https://github.com/openwrt/packages/commit/cdb2d6e40b29d85db40347b4cec734fad6974a70"
-                },
-                {
-                  "sha": "4dc20fe",
-                  "message": "tang: use llhttp instead of http-parser",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-08T02:31:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/4dc20fe3c57a60f255af616fac94c2481966c110"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95395,
+            "stars": 95396,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-10T00:05:25Z",
@@ -5175,7 +5175,7 @@
             "stars": 78579,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-10T10:27:25Z",
+            "pushed_at": "2026-12-10T10:31:36Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9e6dcf4",
-            "branch": "fix/dataviz-workflow-lint",
-            "date": "2026-12-09T00:22:02Z",
-            "url": "https://github.com/grafana/grafana/commit/9e6dcf42df86fb67d8bee56f63a71928f6289c01"
+            "sha": "5a2cfce",
+            "branch": "release-13.1.13",
+            "date": "2026-12-08T21:01:22Z",
+            "url": "https://github.com/grafana/grafana/commit/5a2cfce8a5782cd6635470645f27902d4933675c"
           }
         },
         {
@@ -5311,7 +5311,7 @@
             "stars": 81850,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-10T10:22:41Z",
+            "pushed_at": "2026-12-10T10:31:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "61a5fb5",
+            "sha": "667b069",
             "branch": "master",
-            "date": "2026-12-10T09:00:13Z",
-            "url": "https://github.com/netdata/netdata/commit/61a5fb5afd6b5b3c2e87386e3caef07763aec391"
+            "date": "2026-12-10T10:31:53Z",
+            "url": "https://github.com/netdata/netdata/commit/667b069f996fa480a44ebbe1c377b75ac135f295"
           }
         },
         {
@@ -5447,7 +5447,7 @@
             "stars": 29636,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-10T10:25:13Z",
+            "pushed_at": "2026-12-10T10:29:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
