@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:52:15.657560Z",
+  "generated_at": "2026-12-11T10:58:42.175175Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40816,
+            "stars": 40817,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-11T00:57:30Z",
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-11T09:08:23Z",
+            "pushed_at": "2026-12-11T10:54:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,41 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "da92dcc",
+                  "message": "net-snmp: restore SNMPv3 engine state on startup",
+                  "author": "Christian Korber",
+                  "date": "2026-12-11T10:54:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/da92dcc02a12cb6b5084ea6bf88f25472cddfbc7"
+                },
+                {
+                  "sha": "5ebdfa9",
+                  "message": "net-snmp: escape SNMPv3 passphrases in createUser directives",
+                  "author": "Christian Korber",
+                  "date": "2026-12-11T10:54:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/5ebdfa9c17f1003d2ac8a722c11c268ffd706c01"
+                },
+                {
+                  "sha": "f037cf4",
+                  "message": "net-snmp: pass arguments to snmpd_snmpv3_add_with_security_level",
+                  "author": "Christian Korber",
+                  "date": "2026-12-11T10:54:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/f037cf48e9b2c6feb1b9f766a663af9a09c69651"
+                },
+                {
+                  "sha": "80ea128",
+                  "message": "net-snmp: honour RestrictOID for SNMPv3 users",
+                  "author": "Christian Korber",
+                  "date": "2026-12-11T10:54:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/80ea128d70a36e2fd5177c71de92284f591ae38d"
+                },
+                {
+                  "sha": "a99e697",
+                  "message": "net-snmp: disable community access in SNMPv3-only mode",
+                  "author": "Christian Korber",
+                  "date": "2026-12-11T10:54:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/a99e6977955dbd50115d3eea47a13ff747144597"
+                },
+                {
                   "sha": "8042af2",
                   "message": "libcamera: rkisp2: fix the metadata matching and restarts",
                   "author": "Daniel Golle",
@@ -2018,41 +2053,6 @@
                   "author": "Roberto Andrei Bolda",
                   "date": "2026-12-10T12:37:09Z",
                   "url": "https://github.com/openwrt/packages/commit/d91aa084731c0950bee4382998bee666c580c939"
-                },
-                {
-                  "sha": "68508b4",
-                  "message": "acme-acmesh: update to 3.1.8",
-                  "author": "David Woodhouse",
-                  "date": "2026-12-10T12:09:21Z",
-                  "url": "https://github.com/openwrt/packages/commit/68508b4edeffc295cdd0d6b21bbdeb0070f8c62c"
-                },
-                {
-                  "sha": "59de4c5",
-                  "message": "strongswan: keep reload trigger when IPsec is disabled",
-                  "author": "Oliver Sedlbauer",
-                  "date": "2026-12-10T10:51:26Z",
-                  "url": "https://github.com/openwrt/packages/commit/59de4c53ea0dd604670467acbe8c332930cb7e3b"
-                },
-                {
-                  "sha": "8269d5b",
-                  "message": "curl: enable SMTP by default",
-                  "author": "David Woodhouse",
-                  "date": "2026-12-10T10:47:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/8269d5bec28130b8f44a11fc7eaa775933c8de7d"
-                },
-                {
-                  "sha": "f0f728c",
-                  "message": "net-snmp: link libraries explicitly",
-                  "author": "Ivan Pavlov",
-                  "date": "2026-12-10T10:31:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/f0f728cfd65d3ac0a296f6ae24dce9315aad226b"
-                },
-                {
-                  "sha": "9f4a0dc",
-                  "message": "treewide: remove myself as maintainer",
-                  "author": "Jo-Philipp Wich",
-                  "date": "2026-12-10T06:24:28Z",
-                  "url": "https://github.com/openwrt/packages/commit/9f4a0dc15ad787f6ab4e9ab3d51bf8edee9b8857"
                 }
               ]
             },
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78597,
+            "stars": 78598,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-11T10:49:00Z",
+            "pushed_at": "2026-12-11T10:54:15Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "19f0c4b",
+            "sha": "39cf770",
             "branch": "main",
-            "date": "2026-12-11T10:48:55Z",
-            "url": "https://github.com/grafana/grafana/commit/19f0c4baa17e27fcbd8413d200ca313832662784"
+            "date": "2026-12-11T10:52:37Z",
+            "url": "https://github.com/grafana/grafana/commit/39cf770cb3fd7a13db961d4d9ff24ea37a96dfc2"
           }
         },
         {
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10983,
+            "stars": 10984,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-11T03:15:10Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "fdea065",
-            "branch": "main",
-            "date": "2026-12-10T20:58:09Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/fdea0650b40971202f2fe6c33bfe7ba3f3a61ad2"
+            "sha": "3e4b060",
+            "branch": "feat/extensible-external-secrets",
+            "date": "2026-12-10T21:11:48Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/3e4b0602f672f0bf07a986affc13112817b8e746"
           }
         },
         {
