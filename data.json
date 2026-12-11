@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:51:41.252157Z",
+  "generated_at": "2026-12-11T06:57:00.317358Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29593,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-11T06:27:34Z",
+            "pushed_at": "2026-12-11T06:53:22Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4689,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-11T04:57:07Z",
+            "pushed_at": "2026-12-11T06:55:18Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "b6e1db4",
+                  "message": "ntripcaster: fix build with GCC 15",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-11T06:55:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/b6e1db49eb5455988789b440787c2b1f288c8192"
+                },
+                {
+                  "sha": "5c7328b",
+                  "message": "fail2ban: bump to 1.1.1",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-11T06:54:38Z",
+                  "url": "https://github.com/openwrt/packages/commit/5c7328b2c31d7dd89273cc68e9e9b9ce01afe874"
+                },
+                {
                   "sha": "b53838e",
                   "message": "golang: improve CI test script",
                   "author": "George Sapkin",
@@ -2039,20 +2053,6 @@
                   "author": "Hauke Mehrtens",
                   "date": "2026-12-09T18:49:57Z",
                   "url": "https://github.com/openwrt/packages/commit/ce4f4e97b4c78f3fbdd73c2aa80470e4a1ca028a"
-                },
-                {
-                  "sha": "fe956a7",
-                  "message": "gnunet: remove incompatible getenv declaration",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-09T13:00:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/fe956a7c23844d6bff3f3aa268651d854322d2fa"
-                },
-                {
-                  "sha": "34da6ee",
-                  "message": "postgresql: update to 18.7",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-09T12:59:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/34da6ee328f32bc45913b979f193c138d18a3427"
                 }
               ]
             },
@@ -5311,7 +5311,7 @@
             "stars": 81862,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-11T00:16:33Z",
+            "pushed_at": "2026-12-11T06:54:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5447,7 +5447,7 @@
             "stars": 29639,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-11T04:03:01Z",
+            "pushed_at": "2026-12-11T06:54:28Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 10981,
+            "stars": 10982,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-11T03:15:10Z",
