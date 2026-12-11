@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:18:29.334035Z",
+  "generated_at": "2026-12-11T03:23:50.092741Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40802,
+            "stars": 40803,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-11T00:57:30Z",
@@ -4265,7 +4265,7 @@
           "track": "releases",
           "meta": {
             "description": "Transparent Proxy with Mihomo on OpenWrt.",
-            "stars": 5570,
+            "stars": 5571,
             "url": "https://github.com/nikkinikki-org/OpenWrt-nikki",
             "default_branch": "main",
             "pushed_at": "2026-12-11T00:24:46Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "c254515",
-            "branch": "codex/dashboard-hybrid-http-lifecycle",
-            "date": "2026-12-10T17:09:45Z",
-            "url": "https://github.com/grafana/grafana/commit/c254515714283dc1c124e574290cb2c9ffdff5f6"
+            "sha": "7c9468d",
+            "branch": "matyax/otel-field-selector-2",
+            "date": "2026-12-09T11:45:44Z",
+            "url": "https://github.com/grafana/grafana/commit/7c9468d6d15f01951723bcfc38accb4d60c3757e"
           }
         },
         {
@@ -5878,6 +5878,15 @@
           },
           "releases": [
             {
+              "name": "v3.3.1",
+              "tag": "v3.3.1",
+              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.3.1",
+              "published_at": "2026-12-11T03:21:41Z",
+              "prerelease": false,
+              "author": "arcane-github-automation[bot]",
+              "body": "\u003e [!NOTE]\n\u003e This release fixes project deployment and volume handling, along with several storage and container list issues. It also refreshes the UI with new fonts, icons, and consistent page headers.\n\n### Projects\n\n- Honor the `build` directive when deploying projects (#5336) (@kmendell)\n- Copy project volumes before moving the project directory (#5330) (@kmendell)\n\n### Containers and Storage\n\n- Keep disk usage fresh and speed up container list paging (#5320) (@kmendell)\n- Replace stale Trivy containers that block slot names (#5328) (@kmendell)\n- Remove backup progress banners and simplify storage stats (#5321) (@kmendell)\n\n### Releases\n\n- Show the GitHub release notes link when no release is found (#5329) (@kmendell)\n\n### UI\n\n- Use the Mona Sans Display and Mona Sans Mono fonts (#5327) (@kmendell)\n- Use the Solar icon set across frontend icons (#5332) (@kmendell)\n- Update the Docker brand icon to the simple-icons logo (#5335) (@kmendell)\n- Make page header padding and titles consistent (#5337) (@kmendell)\n\n"
+            },
+            {
               "name": "v3.3.0",
               "tag": "v3.3.0",
               "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.3.0",
@@ -5912,15 +5921,6 @@
               "prerelease": false,
               "author": "arcane-github-automation[bot]",
               "body": "\u003e [!NOTE]\n\u003e This release fixes several backup, container, and project issues, including overlapping scheduled backups now running in turn instead of being skipped. It also includes frontend fixes and refactors, including removing the ky HTTP client and migrating E2E tests to vite-plus.\n\n### Backups and volumes\n\n- Run overlapping scheduled system backups in turn instead of skipping them (#4876) (@neurekadev)\n- Run overlapping scheduled backups of the same volume in turn (#4879) (@neurekadev)\n- Restore a new volume's root owner and mode from the archive (#4887) (@neurekadev)\n- Skip missing volumes in project transfer and archive validation (#4893) (@kmendell)\n- Mount the Rustic CA bundle from the data directory instead of copying it into the container (#4875) (@neurekadev)\n\n### Containers, images, and environments\n\n- Skip update checks for Podman localhost images (#4873) (@kmendell)\n- Clear the pending redeploy when Arcane refuses to redeploy itself (#4905) (@astronaute77)\n- Show unreachable picked environments inline instead of erroring (#4908) (@kmendell)\n\n### Projects\n\n- Support Compose job runs in projects (#4877) (@kmendell)\n\n### Frontend\n\n- Quote download filenames and fix the share download flow (#4871) (@kmendell)\n- Align table row action button and hover corners (#4882) (@kmendell)\n- Align container create and edit page headers (#4892) (@kmendell)\n- Set up frontend telemetry reactively instead of blocking load (#4891) (@kmendell)\n\n### Refactors\n\n- Clean up frontend queries and remove the ky HTTP client (5 commit 4fbe070017b6bc82119aeabd6ee0003dd4544125) (@kmendell)\n- Migrate Playwright E2E tests to the vite-plus test runner (#4896) (@kmendell)\n\n"
-            },
-            {
-              "name": "v3.1.0",
-              "tag": "v3.1.0",
-              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.1.0",
-              "published_at": "2026-11-18T16:24:02Z",
-              "prerelease": false,
-              "author": "arcane-github-automation[bot]",
-              "body": "\u003e [!NOTE]\n\u003e This release adds LDAP login with user sync, project copy and move between environments, and an adjustable background image blur. It also fixes agent request stalls, stricter API validation, and image update and prune handling.\n\n### Features\n\n- Add LDAP login and user sync (#4822) (@kmendell)\n- Add project copy and move between environments (#4838) (@kmendell)\n- Create missing external resources during project transfer (#4858) (@kmendell)\n- Add adjustable background image blur (#4865) (@kmendell)\n- Read image attestations from the local daemon first (28f9491) (@kmendell)\n- Track agent readiness with renewable leases (#4804) (@kmendell)\n- Aggregate environment data for remaining endpoints (#4829) (@kmendell)\n\n### Performance\n\n- Reuse cached data for instant detail navigation (#4818) (@kmendell)\n\n### API\n\n- Return 400 for malformed image references in the update check (#4815) (@jmrplens)\n- Return 400 for unknown updater scope types (#4814) (@jmrplens)\n- Return 400 for invalid swarm address pools and specs (#4816) (@jmrplens)\n- Return 400 for API key grants on unknown environments (#4813) (@jmrplens)\n- Compress JSON API responses with gzip (#4827) (@zichen0116)\n- Document GitOps sync and Git repository request fields (#4805) (@jmrplens)\n- Sort database lists by JSON field names (#4809) (@jmrplens)\n\n### Agents and Environments\n\n- Unblock agent requests stalled by database cursors and environment lookups (#4832) (@kmendell)\n- Keep encoded path segments when proxying to agent environments (#4807) (@jmrplens)\n- Open the SQLite read pool in agent mode (#4855) (@kmendell)\n- List only environments with updates in the update-all plan (#4836) (@kmendell)\n\n### Image Updates and Pruning\n\n- Retry short registry rate limits and remove schedule jitter (#4802) (@kmendell)\n- Tolerate already-removed images during prune (#4834) (@kmendell)\n- Refresh the version stream on image update events (#4860) (@kmendell)\n- Resume unsettled auto-update targets on retry (#4864) (@kmendell)\n- Fall back to the KEV mirror when the CISA feed fails (#4835) (@kmendell)\n\n### GitOps and Projects\n\n- Preserve executable mode in GitOps backups (#4833) (@kmendell)\n- Skip rewriting unchanged Compose files on environment-only project save (#4850) (@MaxWang007)\n\n### Authentication\n\n- Match federated issuers whose `iss` ends with a slash (#4811) (@jmrplens)\n\n### User Interface\n\n- Prevent update-all dialog title text overlap (#4853) (@kmendell)\n- Wrap resource card footer metadata in grid view (#4854) (@kmendell)\n- Show specific labels for activity center entries (#4859) (@kmendell)\n\n### CI and Release\n\n- Re-enable the GoReleaser announce step on release (#4798) (@kmendell)\n- Sync Crowdin translations through main before release (#4839) (@kmendell)\n\n"
             }
           ],
           "last_commit": {
