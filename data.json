@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:54:14.457556Z",
+  "generated_at": "2026-12-11T00:59:34.120432Z",
   "groups": [
     {
       "id": "cores",
@@ -84,12 +84,21 @@
             "stars": 40795,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-11T00:54:01Z",
+            "pushed_at": "2026-12-11T00:57:30Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
           },
           "releases": [
+            {
+              "name": "1.15.0-alpha.18",
+              "tag": "v1.15.0-alpha.18",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-alpha.18",
+              "published_at": "2026-12-11T00:57:53Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Add reauthentication support for Tailscale endpoint **1**\n* Fixes and improvements\n\n**1**:\n\nYou can now reauthenticate a [Tailscale](https://sing-box.sagernet.org/configuration/endpoint/tailscale/) endpoint without logging out through the graphical clients, the Dashboard, or `sing-box api tailscale reauthenticate`.\n"
+            },
             {
               "name": "1.14.9",
               "tag": "v1.14.9",
@@ -123,15 +132,6 @@
               "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-alpha.16",
               "published_at": "2026-12-01T11:46:56Z",
               "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Fixes and improvements"
-            },
-            {
-              "name": "1.14.7",
-              "tag": "v1.14.7",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.7",
-              "published_at": "2026-12-01T11:44:16Z",
-              "prerelease": false,
               "author": "github-actions[bot]",
               "body": "## :memo: Release Notes\n\n* Fixes and improvements"
             }
@@ -5039,7 +5039,7 @@
             "stars": 95405,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
-            "pushed_at": "2026-12-11T00:05:19Z",
+            "pushed_at": "2026-12-11T00:59:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
             "owner": "louislam"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "1a7d178",
-            "branch": "pstibrany/fix-v2-dashboard-datasource-references",
-            "date": "2026-12-10T16:11:52Z",
-            "url": "https://github.com/grafana/grafana/commit/1a7d1785afb9332010555979a4f19b539e5647b3"
+            "sha": "059971d",
+            "branch": "iam2563/cache-legacy-scope-resolutions",
+            "date": "2026-12-09T10:32:30Z",
+            "url": "https://github.com/grafana/grafana/commit/059971d82f421bdac35c866daed58da51da67623"
           }
         },
         {
