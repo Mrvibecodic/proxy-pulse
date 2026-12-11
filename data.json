@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:13:42.022811Z",
+  "generated_at": "2026-12-11T16:21:28.397345Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40827,
+            "stars": 40828,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-11T00:57:30Z",
@@ -152,7 +152,7 @@
             "stars": 36536,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2026-12-11T15:38:34Z",
+            "pushed_at": "2026-12-11T16:19:01Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
@@ -165,7 +165,7 @@
               "published_at": "2024-08-12T17:01:02Z",
               "prerelease": true,
               "author": "github-actions[bot]",
-              "body": "Release created at  Fri Dec 11 15:51:01 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: use correct format verb for subscription-userinfo parse errors by @AaronChen0 in https://github.com/MetaCubeX/mihomo/pull/3455\n* feat(snell): support optional userkey for Snell v6 outbound by @CatMsg in https://github.com/MetaCubeX/mihomo/pull/3460\n* fix(xhttp): skip expired entries when picking reusable connections by @echoowall in https://github.com/MetaCubeX/mihomo/pull/3479\n* feat: allow disable redir-host mapping in fake-ip mode by @i40e in https://github.com/MetaCubeX/mihomo/pull/3496\n* fix: correct msftncsi hostname typo in default fake-ip-filter by @xiky in https://github.com/MetaCubeX/mihomo/pull/3481\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3514\n* feat: add WebSocket support to GOST relay by @ztywyj in https://github.com/MetaCubeX/mihomo/pull/3507\n* fix(adapter): close the outbound when smux options are invalid by @lovitus in https://github.com/MetaCubeX/mihomo/pull/3517\n* fix: avoid xhttp init panic when the system clock is wrong by @BukeLy in https://github.com/MetaCubeX/mihomo/pull/3521\n* fix: pass valid rAddrPort in Tailscale SystemPacketListener by @chenx-dust in https://github.com/MetaCubeX/mihomo/pull/3535\n* fix(hysteria): reset defragger when FragCount does not match by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3537\n* feat: allow configuring XHTTP HTTP/2 stream receive window by @Chen017 in https://github.com/MetaCubeX/mihomo/pull/3331\n* fix(vmess): validate websocket upgrade and Hijacker before writing 101 by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3538\n* fix(dns): forget in-flight lookups on ResetConnection by @abh1g in https://github.com/MetaCubeX/mihomo/pull/3533\n* fix: do not cache zero-byte closed connections in sniffer skipList by @semanym in https://github.com/MetaCubeX/mihomo/pull/3550\n* fix: apply ech-opts in tuic outbound dial by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3564\n* fix: keep snell inbound records in sync across read deadlines by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3597\n* fix(convert): decode Hysteria2 URI userinfo by @nikolya-prodigy in https://github.com/MetaCubeX/mihomo/pull/3575\n* fix(convert): keep IPv6 Hysteria2 links with port hopping by @AresWei in https://github.com/MetaCubeX/mihomo/pull/3610\n\n## New Contributors\n* @CatMsg made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3460\n* @echoowall made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3479\n* @i40e made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3496\n* @xiky made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3481\n* @lovitus made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3517\n* @BukeLy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3521\n* @Rerowros made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3537\n* @Chen017 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3331\n* @abh1g made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3533\n* @semanym made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3550\n* @Henglie made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3564\n* @nikolya-prodigy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3575\n* @AresWei made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3610\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.34...Prerelease-Alpha"
+              "body": "Release created at  Sat Dec 12 00:15:44 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: use correct format verb for subscription-userinfo parse errors by @AaronChen0 in https://github.com/MetaCubeX/mihomo/pull/3455\n* feat(snell): support optional userkey for Snell v6 outbound by @CatMsg in https://github.com/MetaCubeX/mihomo/pull/3460\n* fix(xhttp): skip expired entries when picking reusable connections by @echoowall in https://github.com/MetaCubeX/mihomo/pull/3479\n* feat: allow disable redir-host mapping in fake-ip mode by @i40e in https://github.com/MetaCubeX/mihomo/pull/3496\n* fix: correct msftncsi hostname typo in default fake-ip-filter by @xiky in https://github.com/MetaCubeX/mihomo/pull/3481\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3514\n* feat: add WebSocket support to GOST relay by @ztywyj in https://github.com/MetaCubeX/mihomo/pull/3507\n* fix(adapter): close the outbound when smux options are invalid by @lovitus in https://github.com/MetaCubeX/mihomo/pull/3517\n* fix: avoid xhttp init panic when the system clock is wrong by @BukeLy in https://github.com/MetaCubeX/mihomo/pull/3521\n* fix: pass valid rAddrPort in Tailscale SystemPacketListener by @chenx-dust in https://github.com/MetaCubeX/mihomo/pull/3535\n* fix(hysteria): reset defragger when FragCount does not match by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3537\n* feat: allow configuring XHTTP HTTP/2 stream receive window by @Chen017 in https://github.com/MetaCubeX/mihomo/pull/3331\n* fix(vmess): validate websocket upgrade and Hijacker before writing 101 by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3538\n* fix(dns): forget in-flight lookups on ResetConnection by @abh1g in https://github.com/MetaCubeX/mihomo/pull/3533\n* fix: do not cache zero-byte closed connections in sniffer skipList by @semanym in https://github.com/MetaCubeX/mihomo/pull/3550\n* fix: apply ech-opts in tuic outbound dial by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3564\n* fix: keep snell inbound records in sync across read deadlines by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3597\n* fix(convert): decode Hysteria2 URI userinfo by @nikolya-prodigy in https://github.com/MetaCubeX/mihomo/pull/3575\n* fix(convert): keep IPv6 Hysteria2 links with port hopping by @AresWei in https://github.com/MetaCubeX/mihomo/pull/3610\n\n## New Contributors\n* @CatMsg made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3460\n* @echoowall made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3479\n* @i40e made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3496\n* @xiky made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3481\n* @lovitus made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3517\n* @BukeLy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3521\n* @Rerowros made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3537\n* @Chen017 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3331\n* @abh1g made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3533\n* @semanym made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3550\n* @Henglie made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3564\n* @nikolya-prodigy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3575\n* @AresWei made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3610\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.34...Prerelease-Alpha"
             },
             {
               "name": "v1.19.34",
@@ -4968,7 +4968,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray Checker: A Prometheus exporter for monitoring Xray proxies",
-            "stars": 952,
+            "stars": 953,
             "url": "https://github.com/kutovoys/xray-checker",
             "default_branch": "main",
             "pushed_at": "2026-09-10T05:41:53Z",
@@ -5092,10 +5092,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9831ed8",
-            "branch": "npm-update-2.5.X",
-            "date": "2026-12-11T00:05:20Z",
-            "url": "https://github.com/louislam/uptime-kuma/commit/9831ed829b926c41f76107c986e88e62a3f8fde0"
+            "sha": "e1adac4",
+            "branch": "2.5.X",
+            "date": "2026-12-10T12:47:26Z",
+            "url": "https://github.com/louislam/uptime-kuma/commit/e1adac495db41fe53fab75fbae463678a291a386"
           }
         },
         {
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28049,
+            "stars": 28050,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-11T15:51:12Z",
@@ -5175,7 +5175,7 @@
             "stars": 78602,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-11T16:10:17Z",
+            "pushed_at": "2026-12-11T16:17:11Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "0656098",
+            "sha": "501539c",
             "branch": "main",
-            "date": "2026-12-11T12:15:01Z",
-            "url": "https://github.com/grafana/grafana/commit/06560987cf09eae03b460a73a2b938d9b599bea8"
+            "date": "2026-12-11T09:38:04Z",
+            "url": "https://github.com/grafana/grafana/commit/501539cb8418906778e17e77dadc7c1b59aec813"
           }
         },
         {
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 81867,
+            "stars": 81868,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-11T14:38:07Z",
@@ -5871,7 +5871,7 @@
             "stars": 10988,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-11T16:07:05Z",
+            "pushed_at": "2026-12-11T16:18:43Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
