@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:41:58.836230Z",
+  "generated_at": "2026-12-12T07:49:51.085228Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8865,
+            "stars": 8866,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-11T20:55:58Z",
@@ -1190,7 +1190,7 @@
             "stars": 4687,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-12T07:02:09Z",
+            "pushed_at": "2026-12-12T07:49:00Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,62 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "a16a71a",
+                  "message": "iodine: update to 0.9.1",
+                  "author": "Luiz Angelo Daros de Luca",
+                  "date": "2026-12-12T07:48:59Z",
+                  "url": "https://github.com/openwrt/packages/commit/a16a71ad627c513c9712f9f4b4c42a32c32d57b2"
+                },
+                {
+                  "sha": "5f3f138",
+                  "message": "iodine: add address6 option",
+                  "author": "Luiz Angelo Daros de Luca",
+                  "date": "2026-12-12T07:48:59Z",
+                  "url": "https://github.com/openwrt/packages/commit/5f3f1384457f072d668057e1b0925df5936b5a99"
+                },
+                {
+                  "sha": "6d65026",
+                  "message": "iodine: delay start during boot",
+                  "author": "Luiz Angelo Daros de Luca",
+                  "date": "2026-12-12T07:48:59Z",
+                  "url": "https://github.com/openwrt/packages/commit/6d65026cd85c5029c0d22b2f7ed7de010d458395"
+                },
+                {
+                  "sha": "6b87abc",
+                  "message": "xkcptun: update to 1.12.587",
+                  "author": "Dengfeng Liu",
+                  "date": "2026-12-12T07:48:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/6b87abc2d111df9c998758bce44f7fd704c14945"
+                },
+                {
+                  "sha": "00e811d",
+                  "message": "icu: addressing CVE-2026-137326",
+                  "author": "Hirokazu MORIKAWA",
+                  "date": "2026-12-12T07:46:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/00e811dca09060661de6509e47554d593f949692"
+                },
+                {
+                  "sha": "b13556a",
+                  "message": "frp: bump to 0.72.1",
+                  "author": "Roc Lai",
+                  "date": "2026-12-12T07:45:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/b13556ac4c2b1a68ae27de5e77f2106cb53b361f"
+                },
+                {
+                  "sha": "897d5c4",
+                  "message": "uradvd: add adv_link_mtu and pref64 UCI options",
+                  "author": "Florian Maurer",
+                  "date": "2026-12-12T07:44:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/897d5c4289eee26cda1efee8fda03f5ab90fe218"
+                },
+                {
+                  "sha": "e6a559c",
+                  "message": "uradvd: update to 2026-12-06",
+                  "author": "Florian Maurer",
+                  "date": "2026-12-12T07:44:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/e6a559ce47ae8865549ad6d94329c330d39ba8c1"
+                },
+                {
                   "sha": "329889a",
                   "message": "python-awscli: bump to 1.46.3 and fix dependencies",
                   "author": "Roberto Andrei Bolda",
@@ -1997,62 +2053,6 @@
                   "author": "Vladimir Ermakov",
                   "date": "2026-12-11T07:02:25Z",
                   "url": "https://github.com/openwrt/packages/commit/bcb2bdba55d2028f3f7a80edc5c7a98f2d21b8b4"
-                },
-                {
-                  "sha": "d12888c",
-                  "message": "curl: update to 8.24.0",
-                  "author": "Ivan Pavlov",
-                  "date": "2026-12-11T07:01:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/d12888cb89033372806ae17f3369d3faa4a7cac5"
-                },
-                {
-                  "sha": "b6e1db4",
-                  "message": "ntripcaster: fix build with GCC 15",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-11T06:55:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/b6e1db49eb5455988789b440787c2b1f288c8192"
-                },
-                {
-                  "sha": "5c7328b",
-                  "message": "fail2ban: bump to 1.1.1",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-11T06:54:38Z",
-                  "url": "https://github.com/openwrt/packages/commit/5c7328b2c31d7dd89273cc68e9e9b9ce01afe874"
-                },
-                {
-                  "sha": "b53838e",
-                  "message": "golang: improve CI test script",
-                  "author": "George Sapkin",
-                  "date": "2026-12-11T04:57:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/b53838e7c160f8c8f570882ad3e77e4953e51cf4"
-                },
-                {
-                  "sha": "5bebfc3",
-                  "message": "golang: bump 1.27 to 1.27.5",
-                  "author": "George Sapkin",
-                  "date": "2026-12-11T04:57:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/5bebfc305384495d65c93f606353a18a4d6fedae"
-                },
-                {
-                  "sha": "f723691",
-                  "message": "libtins: bump to 4.6",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-10T19:31:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/f723691da5000673ef0106b8c715c655213607a3"
-                },
-                {
-                  "sha": "5c494e4",
-                  "message": "dawn: update to 2026-11-28",
-                  "author": "Bram Schellen",
-                  "date": "2026-12-10T18:36:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/5c494e40b120905a25201a03d2400152ebd9b4ca"
-                },
-                {
-                  "sha": "15c45b3",
-                  "message": "collectd: update to 5.12.1",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-10T14:48:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/15c45b3b4146e2c6f72d4fc53f398343e6a5db83"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "d5deff4",
-            "branch": "main",
-            "date": "2026-12-11T21:02:23Z",
-            "url": "https://github.com/grafana/grafana/commit/d5deff4dee6ca80781408075bd588d6eb16a845d"
+            "sha": "7dc12d9",
+            "branch": "nx-release-branch--main",
+            "date": "2026-12-11T21:05:08Z",
+            "url": "https://github.com/grafana/grafana/commit/7dc12d913f0b317a01dba19db0d7b520952ea98d"
           }
         },
         {
@@ -5432,10 +5432,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9572f20",
+            "sha": "94afe68",
             "branch": "blockcache-s3-fifo",
-            "date": "2026-12-11T18:18:10Z",
-            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/9572f20879fde855cf8d3bfd867af990c04094e8"
+            "date": "2026-12-11T18:30:54Z",
+            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/94afe689c79562b9568dd123a98f4fd2cf65ee23"
           }
         },
         {
