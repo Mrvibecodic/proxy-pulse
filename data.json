@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:37:42.306451Z",
+  "generated_at": "2026-12-12T12:45:30.133268Z",
   "groups": [
     {
       "id": "cores",
@@ -638,12 +638,21 @@
             "stars": 758,
             "url": "https://github.com/coolcoala/koala-clash",
             "default_branch": "main",
-            "pushed_at": "2026-12-12T12:02:41Z",
+            "pushed_at": "2026-12-12T12:44:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/56764046?v=4",
             "owner": "coolcoala"
           },
           "releases": [
+            {
+              "name": "1.7.3",
+              "tag": "1.7.3",
+              "url": "https://github.com/coolcoala/koala-clash/releases/tag/1.7.3",
+              "published_at": "2026-12-12T12:44:49Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "## 1.7.3\n\n- Updated the bundled Mihomo core to v1.19.35 with fixes for IPv6 in TUN mode and DNS lookups during connection resets.\n- Fixed reuse of expired XHTTP connections, UDP routing loops and case-sensitive domain matching in Mihomo.\n- Fixed update checksum filenames to match the packages published on GitHub.\n### Download link：\n\n#### Windows 10/11：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_x64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/EXE-default?style=flat\u0026logo=windows\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_arm64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/EXE-default?style=flat\u0026logo=windows\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\n#### macOS 13+：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_x64.pkg\"\u003e\u003cimg src=\"https://img.shields.io/badge/PKG-default?style=flat\u0026logo=apple\u0026label=Intel\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_arm64.pkg\"\u003e\u003cimg src=\"https://img.shields.io/badge/PKG-default?style=flat\u0026logo=apple\u0026label=Apple%20Silicon\"\u003e\u003c/a\u003e\n\n\n#### Linux：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_amd64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DEB-default?style=flat\u0026logo=linux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_arm64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DEB-default?style=flat\u0026logo=linux\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_x86_64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RPM-default?style=flat\u0026logo=linux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_aarch64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RPM-default?style=flat\u0026logo=linux\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_x64.pkg.tar.xz\"\u003e\u003cimg src=\"https://img.shields.io/badge/PACMAN-default?style=flat\u0026logo=archlinux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.3/Koala.Clash_aarch64.pkg.tar.xz\"\u003e\u003cimg src=\"https://img.shields.io/badge/PACMAN-default?style=flat\u0026logo=archlinux\u0026label=ARM64\"\u003e\u003c/a\u003e"
+            },
             {
               "name": "1.7.2",
               "tag": "1.7.2",
@@ -660,7 +669,7 @@
               "published_at": "2026-03-03T20:20:04Z",
               "prerelease": true,
               "author": "github-actions[bot]",
-              "body": "## 1.7.2\n\n- Reduced idle CPU and GPU usage on the home screen and improved sorting for large connection lists.\n- Fixed speed readings after pausing and resuming. Closing connections for one process now leaves other processes alone.\n- Improved recovery from failed settings writes, damaged configuration files and renderer crashes.\n- Fixed a race that could restore a deleted subscription after a background refresh.\n- Improved Mihomo shutdown and isolated local controller sockets for different macOS users.\n- Added a lightweight macOS menu for service mode and retained the full tray when background features need it.\n- Bundled Mihomo v1.19.34 with checksum verification.\n- The interface now supports English and Russian. Users who selected Simplified Chinese will see English."
+              "body": "## 1.7.3\n\n- Updated the bundled Mihomo core to v1.19.35 with fixes for IPv6 in TUN mode and DNS lookups during connection resets.\n- Fixed reuse of expired XHTTP connections, UDP routing loops and case-sensitive domain matching in Mihomo.\n- Fixed update checksum filenames to match the packages published on GitHub."
             },
             {
               "name": "1.7.1",
@@ -679,15 +688,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "## 1.7.0\n\n- redesigned pages: settings, rules, modal edit \u0026 add profile\n- service mode enabled by default\n- new headers\n- new bugs\n### Download link：\n\n#### Windows 10/11：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_x64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/EXE-default?style=flat\u0026logo=windows\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_arm64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/EXE-default?style=flat\u0026logo=windows\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\n#### macOS 13+：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_x64.pkg\"\u003e\u003cimg src=\"https://img.shields.io/badge/PKG-default?style=flat\u0026logo=apple\u0026label=Intel\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_arm64.pkg\"\u003e\u003cimg src=\"https://img.shields.io/badge/PKG-default?style=flat\u0026logo=apple\u0026label=Apple%20Silicon\"\u003e\u003c/a\u003e\n\n\n#### Linux：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_amd64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DEB-default?style=flat\u0026logo=linux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_arm64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DEB-default?style=flat\u0026logo=linux\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_x86_64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RPM-default?style=flat\u0026logo=linux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_aarch64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RPM-default?style=flat\u0026logo=linux\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_x64.pkg.tar.xz\"\u003e\u003cimg src=\"https://img.shields.io/badge/PACMAN-default?style=flat\u0026logo=archlinux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.7.0/Koala.Clash_aarch64.pkg.tar.xz\"\u003e\u003cimg src=\"https://img.shields.io/badge/PACMAN-default?style=flat\u0026logo=archlinux\u0026label=ARM64\"\u003e\u003c/a\u003e"
-            },
-            {
-              "name": "1.6.1",
-              "tag": "1.6.1",
-              "url": "https://github.com/coolcoala/koala-clash/releases/tag/1.6.1",
-              "published_at": "2026-11-14T16:01:48Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "## 1.6.1\n\n- bugfixes\n### Download link：\n\n#### Windows 10/11：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_x64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/EXE-default?style=flat\u0026logo=windows\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_arm64-setup.exe\"\u003e\u003cimg src=\"https://img.shields.io/badge/EXE-default?style=flat\u0026logo=windows\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\n#### macOS 11+：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_x64.pkg\"\u003e\u003cimg src=\"https://img.shields.io/badge/PKG-default?style=flat\u0026logo=apple\u0026label=Intel\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_arm64.pkg\"\u003e\u003cimg src=\"https://img.shields.io/badge/PKG-default?style=flat\u0026logo=apple\u0026label=Apple%20Silicon\"\u003e\u003c/a\u003e\n\n\n#### Linux：\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_amd64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DEB-default?style=flat\u0026logo=linux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_arm64.deb\"\u003e\u003cimg src=\"https://img.shields.io/badge/DEB-default?style=flat\u0026logo=linux\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_x86_64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RPM-default?style=flat\u0026logo=linux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_aarch64.rpm\"\u003e\u003cimg src=\"https://img.shields.io/badge/RPM-default?style=flat\u0026logo=linux\u0026label=ARM64\"\u003e\u003c/a\u003e\n\n\u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_x64.pkg.tar.xz\"\u003e\u003cimg src=\"https://img.shields.io/badge/PACMAN-default?style=flat\u0026logo=archlinux\u0026label=64-bit\"\u003e\u003c/a\u003e \u003ca href=\"https://github.com/coolcoala/koala-clash/releases/download/1.6.1/Koala.Clash_aarch64.pkg.tar.xz\"\u003e\u003cimg src=\"https://img.shields.io/badge/PACMAN-default?style=flat\u0026logo=archlinux\u0026label=ARM64\"\u003e\u003c/a\u003e"
             }
           ],
           "last_commit": {
@@ -1122,7 +1122,7 @@
             "stars": 29610,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-12T10:42:38Z",
+            "pushed_at": "2026-12-12T12:42:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -5311,7 +5311,7 @@
             "stars": 81875,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-12T12:37:31Z",
+            "pushed_at": "2026-12-12T12:39:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
