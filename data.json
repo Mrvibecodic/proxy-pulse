@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:05:35.948080Z",
+  "generated_at": "2026-12-12T08:13:19.371177Z",
   "groups": [
     {
       "id": "cores",
@@ -84,12 +84,21 @@
             "stars": 40844,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-12T06:58:49Z",
+            "pushed_at": "2026-12-12T08:09:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
           },
           "releases": [
+            {
+              "name": "1.15.0-beta.1",
+              "tag": "v1.15.0-beta.1",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.1",
+              "published_at": "2026-12-12T08:09:07Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Add IKEv2 client and server support **1**\n* Improve MASQUE client interoperability **2**\n* Fixes and improvements\n\n**1**:\n\nThe new [IKEv2 Client](https://sing-box.sagernet.org/configuration/endpoint/ikev2-client/) and [IKEv2 Server](https://sing-box.sagernet.org/configuration/endpoint/ikev2-server/) endpoints provide IKEv2/IPsec VPN support. The new [IKEv2 DNS server](https://sing-box.sagernet.org/configuration/dns/server/ikev2/) uses DNS settings provided by the VPN server.\n\n**2**:\n\nThe [MASQUE Client](https://sing-box.sagernet.org/configuration/endpoint/masque-client/) now supports static tunnel addresses and new protocol options for compatibility with more servers.\n"
+            },
             {
               "name": "1.15.0-alpha.18",
               "tag": "v1.15.0-alpha.18",
@@ -123,15 +132,6 @@
               "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.8",
               "published_at": "2026-12-06T05:54:34Z",
               "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Fixes and improvements"
-            },
-            {
-              "name": "1.15.0-alpha.16",
-              "tag": "v1.15.0-alpha.16",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-alpha.16",
-              "published_at": "2026-12-01T11:46:56Z",
-              "prerelease": true,
               "author": "github-actions[bot]",
               "body": "## :memo: Release Notes\n\n* Fixes and improvements"
             }
@@ -1190,7 +1190,7 @@
             "stars": 4687,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-12T08:01:08Z",
+            "pushed_at": "2026-12-12T08:11:14Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "147ada4",
+                  "message": "mstflint: update to 4.38.0-1",
+                  "author": "Til Kaiser",
+                  "date": "2026-12-12T08:13:27Z",
+                  "url": "https://github.com/openwrt/packages/commit/147ada445fe44b3283f041f48377f878912e01e6"
+                },
+                {
+                  "sha": "37da950",
+                  "message": "unbound: update to 1.26.3",
+                  "author": "Tyrel M. McQueen",
+                  "date": "2026-12-12T08:11:13Z",
+                  "url": "https://github.com/openwrt/packages/commit/37da95094eb5a1d411942ed4995b7f5891acaad1"
+                },
+                {
                   "sha": "b660736",
                   "message": "batman-adv: update to version 2026.4",
                   "author": "Sven Eckelmann",
@@ -2039,20 +2053,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-11T16:11:30Z",
                   "url": "https://github.com/openwrt/packages/commit/83f6033b0e898223e8668f981b3d7712ca88a00f"
-                },
-                {
-                  "sha": "5abe4fb",
-                  "message": "golang: add package release bump script",
-                  "author": "George Sapkin",
-                  "date": "2026-12-11T16:11:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/5abe4fba3521ff3fa4a00cc38e64f63913d91831"
-                },
-                {
-                  "sha": "c20412c",
-                  "message": "uapi: add new package",
-                  "author": "Guy Godfroy",
-                  "date": "2026-12-11T14:48:21Z",
-                  "url": "https://github.com/openwrt/packages/commit/c20412c921d6937ce524979b118a72c99bb4c611"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "79eff20",
-            "branch": "kap/ui-peer-dependencies",
-            "date": "2026-12-11T11:56:16Z",
-            "url": "https://github.com/grafana/grafana/commit/79eff200f67f8fa4d746595985d7e682007aae81"
+            "sha": "60c86af",
+            "branch": "dgehring/sidebar-pr4-multiple",
+            "date": "2026-12-11T21:33:13Z",
+            "url": "https://github.com/grafana/grafana/commit/60c86af0097fd0565db1433ea7ae1632183b1fd7"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "280ecce",
-            "branch": "logline-query-group-instant",
-            "date": "2026-12-11T18:18:22Z",
-            "url": "https://github.com/grafana/loki/commit/280ecce595f863ace2dfca60d21f02dcc9f26a45"
+            "sha": "5615d8a",
+            "branch": "main",
+            "date": "2026-12-11T17:01:24Z",
+            "url": "https://github.com/grafana/loki/commit/5615d8ae40309333375a8e7636645b638c4cdc15"
           }
         }
       ]
