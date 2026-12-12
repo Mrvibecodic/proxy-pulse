@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:46:38.202535Z",
+  "generated_at": "2026-12-12T09:54:31.905385Z",
   "groups": [
     {
       "id": "cores",
@@ -152,12 +152,21 @@
             "stars": 36565,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2026-12-11T17:04:40Z",
+            "pushed_at": "2026-12-12T09:46:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
           },
           "releases": [
+            {
+              "name": "v1.19.35",
+              "tag": "v1.19.35",
+              "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35",
+              "published_at": "2026-12-12T09:47:27Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "## What's Changed\n* 02415211 feat: allow disable redir-host mapping in fake-ip mode (#3496) by @i40e\n* 72214858 feat: allow configuring XHTTP HTTP/2 stream receive window (#3331) by @塵\n* c7af25ce feat: add WebSocket support to GOST relay (#3507) by @ztywyj\n* d569d9eb feat: support optional userkey for Snell v6 outbound (#3460) by @CatMsg\n\n## BUG \u0026 Fix\n* 0976eb6a fix: PROCESS-NAME/PROCESS-PATH rules miss when any process exits during the /proc search on Linux by @SoulOriginal\n* 100ff73a fix: correct msftncsi hostname typo in default fake-ip-filter (#3481) by @Livy Yao\n* 12b81d46 fix: use correct format verb for subscription-userinfo parse errors (#3455) by @AaronChen0\n* 184857ce fix: ss none packet write by @wwqgtxx\n* 2be2f089 fix: skip expired entries when picking reusable connections for xhttp (#3479) by @Esko Mobius\n* 4b229ff6 fix: converter keep IPv6 Hysteria2 links with port hopping (#3610) by @AresWei\n* 4ffa6eea fix: validate websocket upgrade and Hijacker before writing 101 (#3538) by @Iaroslav\n* 53f61d42 fix: avoid xhttp init panic when the system clock is wrong (#3521) by @Bukely_\n* 5807ee08 fix: forget in-flight dns lookups on ResetConnection (#3533) by @Abhijeet Chugh\n* 7e73a944 fix: ShadowTLS v2 not work with X25519MLKEM768 by @wwqgtxx\n* 87e08489 fix: pass valid rAddrPort in Tailscale SystemPacketListener (#3535) by @Chenx Dust\n* 88001617 fix: apply ech-opts in tuic outbound dial (#3564) by @Henglie\n* 8fd76679 fix: decode Hysteria2 URI userinfo in converter (#3575) by @NIKOLYA PRODIGY\n* af0c8cd6 fix: avoid DIRECT UDP self-loop on source port collision (#3616) by @ayanami-desu\n* ba0cfd09 fix: reset hysteria defragger when FragCount does not match (#3537) by @Iaroslav\n* cb807392 fix: keep snell inbound records in sync across read deadlines (#3597) by @Henglie\n* dd74780d fix: close the outbound when smux options are invalid (#3517) by @lovitus\n* faf5a5e0 fix: do not cache zero-byte closed connections in sniffer skipList (#3550) by @semanym\n* fc3bd703 fix: always convert domain to lowercase for rule matching by @wwqgtxx\n* ffe2bda3 fix: some ipv6 problem in tun by @wwqgtxx\n\n## Maintenance\n* 39a03b84 chore: do not modify outer ALPN if ECH is used for WSS by @wwqgtxx\n* 3c0d10a5 chore: adjust internal function by @wwqgtxx\n* 4c57a4a6 chore: remove unnecessary forwarding code by @wwqgtxx\n* 7907040f chore: ignored invalid dns-mode for tun by @wwqgtxx\n* a2a717c4 chore: enable wasm compiler engine on android by @MiaM1ku\n* a9e5c456 chore: adjust randomization weights by @wwqgtxx\n* e13f0f18 chore: update mieru version (#3514) by @enfein\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.34...v1.19.35\n"
+            },
             {
               "name": "Prerelease-Alpha",
               "tag": "Prerelease-Alpha",
@@ -193,15 +202,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "## What's Changed\n* 3025efad feat: add load-balance hash-key to pin a session on the inbound user (#3133) by @简直蠢丶\n\n## BUG \u0026 Fix\n* 409ee57e fix: populate HWCap from auxv on linux by @artbred\n* 41b8a059 fix: account for TCP options in effective MSS by @wwqgtxx\n* 5019cc09 fix: potential race condition in c.idleSession.Len() in idleCleanupExpTime() for anytls (#3225) by @Chenx Dust\n* 60f70cec fix: align unconnected UDP and raw IP ICMP errors with Linux for mipstack by @wwqgtxx\n* 88dcbf7f fix: default listener tun to mips stack (#3264) by @Jiawen Geng\n* 8d57a8c5 fix: exclude opcode from P_DATA_V1 AEAD additional data for OpenVPN (#3237) by @FlyingSB\n* 8fa048d3 fix: half-close in sing-mux by @proxi\n* ac652970 fix: nil pconn deref when ctx is canceled during h2 ClientConn setup by @BESTRUI\n* afe94daf fix: set udp InUser metadata for mieru inbound (#3236) by @Ryoma Dev\n* fbb67422 fix: restart EasyTier outbound after silent overlay failure (#3215) by @MiaM1ku\n\n## Maintenance\n* 13417699 chore: support RX checksum offload for mipstack by @wwqgtxx\n* 3c947c76 chore: convert support xhttp `extra.headers` (#3230) by @Peter Solomon\n* 63bd52ec chore: change default IP stack mode to mips and support `congestion-controller` option for tun by @wwqgtxx\n* 91dd03a9 chore: support lazy receive buffer reads for mipstack and gvisor by @wwqgtxx\n* f103639c chore: update mieru version (#3242) by @enfein\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.31...v1.19.32\n"
-            },
-            {
-              "name": "v1.19.31",
-              "tag": "v1.19.31",
-              "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.31",
-              "published_at": "2026-09-14T13:34:02Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "## What's Changed\r\n* dca26db0 feat: add EasyTier outbound (#3194) by @MiaM1ku\r\n* ab405bad feat: support `stack: mips` in tun configuration by @wwqgtxx\r\n* 390870c7 feat: support `identity-secret` for ZeroTier by @wwqgtxx\r\n\r\n## BUG \u0026 Fix\r\n* 0159cf47 fix: restore hysteria v1 udp handling (#3178) by @Chenx Dust\r\n* 04366507 fix: close connection after error handling in doq by @wwqgtxx\r\n* 06b2c5b8 fix: close connection after error handling in mkcp outbound by @wwqgtxx\r\n* 127b1392 fix: split-DNS UDP queries fail silently in tsnet mode when upstream is a tailnet peer by @wwqgtxx\r\n* 187c6342 fix: close connection after error handling in snell outbound by @wwqgtxx\r\n* 1cdca1a0 fix: handle decryption handshake errors in server by @wwqgtxx\r\n* 20bcda2d fix: avoid VLESS decryption cleanup panic (#3195) by @浅小沫\r\n* 5183232e fix: RandomPaddingAddition and DisableCookies for AmneziaWG v3 by @wwqgtxx\r\n* 5f951098 fix: DomainSet wildcard matching with overlapping rules by @wwqgtxx\r\n* 634b3199 fix: hysteria2 UDP sessions not closed on connection close by @wwqgtxx\r\n* 68ec4fae fix: ipv6 url parse in xhttp (#3160) by @CyberVacation\r\n* 6d179a1c fix: openvpn derive the tls-auth HMAC digest from auth instead of hard-coding SHA-1 (#3189) by @Token\r\n* 77b9393c fix: preserve domain rules across Foreach round trips by @wwqgtxx\r\n* 78210c9c fix: close connection after error handling in kcptun by @wwqgtxx\r\n* 7d7532d4 fix: error using of safeConnClose in sudoku outbound by @wwqgtxx\r\n* 94ccba56 fix: mieru listener doesn't obey \"listen\" config (#3205) by @enfein\r\n* 99c49780 fix: prevent nil pointer dereference in WireGuard initialization (#3148) by @Sinspired\r\n* a91201f1 fix: correct android amd64 core asset name in updater (#3167) by @NuoFang\r\n* c0e43ebe fix: tailscale should always use UserDial for upstream TCP DNS server by @wwqgtxx\r\n* d5f57a5e fix: missing NeedHandshake for shadowsocks none by @wwqgtxx\r\n* dc66a8a1 fix: close connection after error handling in handleContextListener by @wwqgtxx\r\n* e0f1d2b2 fix: close udp endpoint in mieru server by @wwqgtxx\r\n* faeb537a fix: close connection after error handling in tuic server by @wwqgtxx\r\n* fb66af81 fix: typo in config.yaml (#3145) by @Kosta\r\n* fd74ecb6 fix: trusttunnel client not waiting for TCP connection established by @wwqgtxx\r\n\r\n## Maintenance\r\n* 061966e7 chore: OpenVPN no longer relies on the underlying conn deadline functions by @wwqgtxx\r\n* 2ecceb5b chore: improve mipstack under device backpressure by @wwqgtxx\r\n* 2f7eae5a chore: report detailed errors for invalid Clash-style domain patterns by @wwqgtxx\r\n* 2fe7ecbf chore: change yaml library to go.yaml.in/yaml/v3 by @wwqgtxx\r\n* 4aa9cc17 chore: avoid redundant select calculations in DomainSet by @wwqgtxx\r\n* 4dfaa902 chore: align the APIs between mipstack and gvisor by @wwqgtxx\r\n* 518c7036 chore: convert support REALITY ML-KEM option (#3199) by @Aethersailor\r\n* 6087521e chore: avoid a separate rule slice in DumpMrs by @wwqgtxx\r\n* 65287f0e chore: reduce memory usage in converter (#3159) by @beck\r\n* 8e2f18a1 chore: avoid redundant rank calculations in DomainSet by @wwqgtxx\r\n* 8e6738fa chore: update tailscale to v1.102.3 by @wwqgtxx\r\n* 8f54283e chore: updated sudoku to v0.5.0 (#3187) by @saba-futai\r\n* 92433dba chore: reduce gVisor memory usage by @wwqgtxx\r\n* b59a7e7b chore: sharing synthetic datasets used for build benchmarking by @wwqgtxx\r\n* bbb8cb92 chore: add standalone DomainSetBuilder by @wwqgtxx\r\n* c210be21 chore: buffer geodata reads with a 16 KiB reader (#3185) by @Huffer\r\n* d37f58e7 chore: add new DomainMap implement based on succinct DomainSet by @wwqgtxx\r\n* dd26c524 chore: reduce connection memory and actor stack overhead for mipstack by @wwqgtxx\r\n* ebf82e29 chore: reuse queues during DomainSet build by @wwqgtxx\r\n* f295ba6d chore: update mipstack for api adjustment by @wwqgtxx\r\n* f6a038ce chore: add some benchmark code for new DomainMap by @wwqgtxx\r\n* fe22fdd2 chore: update mieru version (#3119) by @enfein\r\n\r\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.30...v1.19.31\r\n"
             }
           ],
           "last_commit": {
@@ -5107,7 +5107,7 @@
             "stars": 28059,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
-            "pushed_at": "2026-12-12T09:45:31Z",
+            "pushed_at": "2026-12-12T09:50:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/8519632?v=4",
             "owner": "henrygd"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "66ef1cb",
-            "branch": "renovate/eslint-plugin-jsdoc-65.x",
-            "date": "2026-12-11T13:06:18Z",
-            "url": "https://github.com/grafana/grafana/commit/66ef1cbbb5efae9049208eef4262e2b46a5b0c04"
+            "sha": "940c24f",
+            "branch": "jotasolano/statv2-08-presets",
+            "date": "2026-12-10T21:36:54Z",
+            "url": "https://github.com/grafana/grafana/commit/940c24fcd835aee1663cf63cf6422d6c76b68198"
           }
         },
         {
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68405,
+            "stars": 68406,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-12T04:38:18Z",
