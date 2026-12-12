@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:01:55.222095Z",
+  "generated_at": "2026-12-12T20:09:33.814559Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43457,
+            "stars": 43458,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-12T06:59:43Z",
@@ -1122,7 +1122,7 @@
             "stars": 29619,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-12T18:04:34Z",
+            "pushed_at": "2026-12-12T20:09:34Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4687,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-12T16:30:54Z",
+            "pushed_at": "2026-12-12T20:04:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,34 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "40286ea",
+                  "message": "collectd: update to 5.12.1",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-12T19:18:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/40286ea3956f78b151b33fe030e9ca6397ebae54"
+                },
+                {
+                  "sha": "e785895",
+                  "message": "collectd: fix plugin configuration filenames",
+                  "author": "Mikhail Gusarov",
+                  "date": "2026-12-12T19:18:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/e7858956979e0c7bd41807ebea843715ef495828"
+                },
+                {
+                  "sha": "fec7885",
+                  "message": "collect: add missing configuration options to collectd df plugin config",
+                  "author": "Mikhail Gusarov",
+                  "date": "2026-12-12T19:18:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/fec7885c9e9af38aabc6055984c57f12c103f0d7"
+                },
+                {
+                  "sha": "9f3561e",
+                  "message": "treewide: remove myself as maintainer",
+                  "author": "Jo-Philipp Wich",
+                  "date": "2026-12-12T19:18:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/9f3561e94de2ec0bd7d091fcb519f297c7cfe098"
+                },
+                {
                   "sha": "f4a2ee3",
                   "message": "treewide: bump Go packages to be rebuilt",
                   "author": "George Sapkin",
@@ -3530,34 +3558,6 @@
                   "author": "Michael Jeanson",
                   "date": "2026-12-05T16:59:39Z",
                   "url": "https://github.com/openwrt/packages/commit/0ab6ede35ed3db5244957b001ef47b134195c0f4"
-                },
-                {
-                  "sha": "05a233c",
-                  "message": "pdns: update to 4.9.20",
-                  "author": "Remi Gacogne",
-                  "date": "2026-12-05T16:43:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/05a233c324f0f3677c5c9d38ae3d06fedde68fd2"
-                },
-                {
-                  "sha": "0f65be2",
-                  "message": "tor: update to 0.4.9.18 stable",
-                  "author": "Andreas Redmer",
-                  "date": "2026-12-05T16:29:23Z",
-                  "url": "https://github.com/openwrt/packages/commit/0f65be2a586ed517f991839179b0ba5c0f647b6a"
-                },
-                {
-                  "sha": "3a12442",
-                  "message": "openthread-br: use OpenThread's internal mDNS",
-                  "author": "Christian Glombek",
-                  "date": "2026-12-05T11:13:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/3a1244288c370e3a701c764beaceccae1e945eda"
-                },
-                {
-                  "sha": "1e06146",
-                  "message": "openthread-br: make the REST API listen address configurable",
-                  "author": "Christian Glombek",
-                  "date": "2026-12-05T11:13:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/1e06146902eaf99416b46caae45569d2a3d6614b"
                 }
               ]
             },
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28068,
+            "stars": 28069,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-12T14:38:08Z",
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11003,
+            "stars": 11004,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-12T17:08:53Z",
