@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:57:41.784547Z",
+  "generated_at": "2026-12-12T08:05:35.948080Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40842,
+            "stars": 40844,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-12T06:58:49Z",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36560,
+            "stars": 36561,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-11T17:04:40Z",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29606,
+            "stars": 29607,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-12T03:08:30Z",
@@ -1190,7 +1190,7 @@
             "stars": 4687,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-12T07:53:32Z",
+            "pushed_at": "2026-12-12T08:01:08Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,62 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "b660736",
+                  "message": "batman-adv: update to version 2026.4",
+                  "author": "Sven Eckelmann",
+                  "date": "2026-12-12T08:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/b660736c7de16664a25041fb383f59b74cdbc6df"
+                },
+                {
+                  "sha": "b4a90fd",
+                  "message": "batctl: update to version 2026.4",
+                  "author": "Sven Eckelmann",
+                  "date": "2026-12-12T08:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/b4a90fd97b5a97ace597dca99270263b15e15647"
+                },
+                {
+                  "sha": "bf8775a",
+                  "message": "alfred: update to version 2026.4",
+                  "author": "Sven Eckelmann",
+                  "date": "2026-12-12T08:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/bf8775a8add04e926094439e8d39d554c9568658"
+                },
+                {
+                  "sha": "0c7944a",
+                  "message": "batman-adv: drop compat code for Linux \u003c 6.18.60",
+                  "author": "Sven Eckelmann",
+                  "date": "2026-12-12T08:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/0c7944ab128593752896ec1eb68937e322f65453"
+                },
+                {
+                  "sha": "7a36244",
+                  "message": "batman-adv: drop private copy of DECLARE_EWMA",
+                  "author": "Sven Eckelmann",
+                  "date": "2026-12-12T08:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/7a36244fa55fa29aba62ca597125a294a0ab984c"
+                },
+                {
+                  "sha": "829d558",
+                  "message": "batctl: drop full variant",
+                  "author": "Sven Eckelmann",
+                  "date": "2026-12-12T08:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/829d5586aecdf5a80064268128631c118f112675"
+                },
+                {
+                  "sha": "2fe14d3",
+                  "message": "batctl: switch variants to virtual PROVIDES",
+                  "author": "Sven Eckelmann",
+                  "date": "2026-12-12T08:01:08Z",
+                  "url": "https://github.com/openwrt/packages/commit/2fe14d363c0cbfe7f360b41e818dd949adf143ac"
+                },
+                {
+                  "sha": "44a872e",
+                  "message": "ttyd: fix early exit with libwebsockets 5.1",
+                  "author": "Anari Jalakas",
+                  "date": "2026-12-12T07:59:59Z",
+                  "url": "https://github.com/openwrt/packages/commit/44a872e35d51fd81ec82a93bff21411f7c95608c"
+                },
+                {
                   "sha": "044e989",
                   "message": "glinet-panel-ui: mark as nonshared",
                   "author": "Mario Andrés Pérez",
@@ -1997,62 +2053,6 @@
                   "author": "Guy Godfroy",
                   "date": "2026-12-11T14:48:21Z",
                   "url": "https://github.com/openwrt/packages/commit/c20412c921d6937ce524979b118a72c99bb4c611"
-                },
-                {
-                  "sha": "5c8ae21",
-                  "message": "strongswan: bump to 6.2.0",
-                  "author": "Stijn Tintel",
-                  "date": "2026-12-11T12:41:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/5c8ae217e44c9e4303bfbce48f7b26dda0f21454"
-                },
-                {
-                  "sha": "fa11379",
-                  "message": "hplip: update to 3.26.10",
-                  "author": "Sander van Deijck",
-                  "date": "2026-12-11T12:26:49Z",
-                  "url": "https://github.com/openwrt/packages/commit/fa113796f6724b3d111c70a8d60dff4a9064506f"
-                },
-                {
-                  "sha": "c448892",
-                  "message": "sqlite: update to 3.55.0",
-                  "author": "Ivan Pavlov",
-                  "date": "2026-12-11T12:15:28Z",
-                  "url": "https://github.com/openwrt/packages/commit/c4488920bfe1596f48920be00159d7a8363d9c14"
-                },
-                {
-                  "sha": "da92dcc",
-                  "message": "net-snmp: restore SNMPv3 engine state on startup",
-                  "author": "Christian Korber",
-                  "date": "2026-12-11T10:54:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/da92dcc02a12cb6b5084ea6bf88f25472cddfbc7"
-                },
-                {
-                  "sha": "5ebdfa9",
-                  "message": "net-snmp: escape SNMPv3 passphrases in createUser directives",
-                  "author": "Christian Korber",
-                  "date": "2026-12-11T10:54:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/5ebdfa9c17f1003d2ac8a722c11c268ffd706c01"
-                },
-                {
-                  "sha": "f037cf4",
-                  "message": "net-snmp: pass arguments to snmpd_snmpv3_add_with_security_level",
-                  "author": "Christian Korber",
-                  "date": "2026-12-11T10:54:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/f037cf48e9b2c6feb1b9f766a663af9a09c69651"
-                },
-                {
-                  "sha": "80ea128",
-                  "message": "net-snmp: honour RestrictOID for SNMPv3 users",
-                  "author": "Christian Korber",
-                  "date": "2026-12-11T10:54:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/80ea128d70a36e2fd5177c71de92284f591ae38d"
-                },
-                {
-                  "sha": "a99e697",
-                  "message": "net-snmp: disable community access in SNMPv3-only mode",
-                  "author": "Christian Korber",
-                  "date": "2026-12-11T10:54:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/a99e6977955dbd50115d3eea47a13ff747144597"
                 }
               ]
             },
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28056,
+            "stars": 28057,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-11T19:33:05Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "e8e52c8",
-            "branch": "fix/external-pr-notify-trigger-pull-request",
-            "date": "2026-12-11T12:07:51Z",
-            "url": "https://github.com/grafana/grafana/commit/e8e52c8e8cc541a4cf7f6ea8559e08d7dce814d5"
+            "sha": "79eff20",
+            "branch": "kap/ui-peer-dependencies",
+            "date": "2026-12-11T11:56:16Z",
+            "url": "https://github.com/grafana/grafana/commit/79eff200f67f8fa4d746595985d7e682007aae81"
           }
         },
         {
