@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:45:29.813859Z",
+  "generated_at": "2026-12-12T15:53:11.266638Z",
   "groups": [
     {
       "id": "cores",
@@ -293,7 +293,7 @@
           "track": "releases",
           "meta": {
             "description": "A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease of use.",
-            "stars": 5459,
+            "stars": 5460,
             "url": "https://github.com/remnawave/panel",
             "default_branch": "main",
             "pushed_at": "2026-11-19T03:59:59Z",
@@ -1190,7 +1190,7 @@
             "stars": 4687,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-12T09:19:44Z",
+            "pushed_at": "2026-12-12T15:47:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,48 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "f4a2ee3",
+                  "message": "treewide: bump Go packages to be rebuilt",
+                  "author": "George Sapkin",
+                  "date": "2026-12-12T15:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/f4a2ee32746efea41c4cbd9ccbb9384fe445fc43"
+                },
+                {
+                  "sha": "b850de6",
+                  "message": "golang: add package README",
+                  "author": "George Sapkin",
+                  "date": "2026-12-12T15:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/b850de63f9075d0e16d20469e43a6d5a47d755fc"
+                },
+                {
+                  "sha": "d33fa56",
+                  "message": "golang: add package release bump script",
+                  "author": "George Sapkin",
+                  "date": "2026-12-12T15:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/d33fa56ad6977cd17aa9c8176542e58fad243456"
+                },
+                {
+                  "sha": "0ed30f9",
+                  "message": "golang: improve CI test script",
+                  "author": "George Sapkin",
+                  "date": "2026-12-12T15:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/0ed30f981d0dc49539120af3d808e1fc901c1781"
+                },
+                {
+                  "sha": "5c60c70",
+                  "message": "golang: bump 1.27 to 1.27.5",
+                  "author": "George Sapkin",
+                  "date": "2026-12-12T15:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/5c60c706cacd88bbb592c081bf792e1c72bfa0c5"
+                },
+                {
+                  "sha": "c1d96c2",
+                  "message": "golang: bump 1.26 to 1.26.12",
+                  "author": "George Sapkin",
+                  "date": "2026-12-12T15:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/c1d96c2087d9e9f8ac0178c38626f2ed159e098b"
+                },
+                {
                   "sha": "fd1711d",
                   "message": "hev-socks5-tunnel: update to 2.21.0",
                   "author": "Ray Wang",
@@ -3516,48 +3558,6 @@
                   "author": "Christian Glombek",
                   "date": "2026-12-05T11:13:03Z",
                   "url": "https://github.com/openwrt/packages/commit/1e06146902eaf99416b46caae45569d2a3d6614b"
-                },
-                {
-                  "sha": "665b871",
-                  "message": "openthread-br: update to 2026.10.0",
-                  "author": "Christian Glombek",
-                  "date": "2026-12-05T11:13:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/665b871d41dfc406793757beab595e76fded25c6"
-                },
-                {
-                  "sha": "2aae3f6",
-                  "message": "openthread-br: create state dir before starting",
-                  "author": "Stijn Tintel",
-                  "date": "2026-12-05T11:13:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/2aae3f68bef3dde62852f299fc7a08eb9c95a7d3"
-                },
-                {
-                  "sha": "62bb131",
-                  "message": "openthread-br: fix luci-app-openthread",
-                  "author": "Stijn Tintel",
-                  "date": "2026-12-05T11:13:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/62bb1315c33ee7452c5681c54ce7168d538e8ca9"
-                },
-                {
-                  "sha": "1727e36",
-                  "message": "openthread-br: fix LuCI icons",
-                  "author": "Stijn Tintel",
-                  "date": "2026-12-05T11:13:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/1727e36d19e2acb89875b1cde28bb7acae5eb59f"
-                },
-                {
-                  "sha": "34836eb",
-                  "message": "tree: update to 2.3.1",
-                  "author": "John Audia",
-                  "date": "2026-12-05T08:26:00Z",
-                  "url": "https://github.com/openwrt/packages/commit/34836eb0e761ff88668e47df7364c523c0234c07"
-                },
-                {
-                  "sha": "e3504b2",
-                  "message": "django: update to 6.0.11",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-04T19:27:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/e3504b2c493c800006abe454168a694d6db05879"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95461,
+            "stars": 95462,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-12T00:05:23Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28061,
+            "stars": 28062,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-12T14:38:08Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "59d7a2e",
+            "sha": "542656e",
             "branch": "main",
-            "date": "2026-12-11T23:43:18Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/59d7a2e5179d26518512d9f6f1f1a97eea6cb292"
+            "date": "2026-12-11T16:52:09Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/542656e671482499295f61dde8ed26d9d66cb047"
           }
         },
         {
