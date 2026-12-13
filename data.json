@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:33:26.699404Z",
+  "generated_at": "2026-12-13T16:41:13.580070Z",
   "groups": [
     {
       "id": "cores",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "7b069fa",
-            "branch": "main",
-            "date": "2026-12-12T23:35:10Z",
-            "url": "https://github.com/openwrt/openwrt/commit/7b069facf7037b3af560223d22ac9c28267104bf"
+            "sha": "a928c23",
+            "branch": "master",
+            "date": "2026-12-12T22:37:55Z",
+            "url": "https://github.com/openwrt/openwrt/commit/a928c23e978da6f8211a197128ecad4caa04b9b0"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4688,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-13T15:19:37Z",
+            "pushed_at": "2026-12-13T16:35:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "6119c60",
+                  "message": "ddns-scripts: select ASH_BASH_COMPAT in BusyBox",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-13T16:35:06Z",
+                  "url": "https://github.com/openwrt/packages/commit/6119c60dadf3b27ce66916cfaf855875ad93561c"
+                },
+                {
+                  "sha": "fb45527",
+                  "message": "ddns-scripts: check lookup_host and dns_server in the LuCI helper",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-13T16:35:06Z",
+                  "url": "https://github.com/openwrt/packages/commit/fb455277625bcebb4ffed4241257d7590754477a"
+                },
+                {
                   "sha": "0246bf3",
                   "message": "usteer: fix gcc15 breakage",
                   "author": "Hannu Nyman",
@@ -2039,20 +2053,6 @@
                   "author": "Roc Lai",
                   "date": "2026-12-12T07:45:20Z",
                   "url": "https://github.com/openwrt/packages/commit/b13556ac4c2b1a68ae27de5e77f2106cb53b361f"
-                },
-                {
-                  "sha": "897d5c4",
-                  "message": "uradvd: add adv_link_mtu and pref64 UCI options",
-                  "author": "Florian Maurer",
-                  "date": "2026-12-12T07:44:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/897d5c4289eee26cda1efee8fda03f5ab90fe218"
-                },
-                {
-                  "sha": "e6a559c",
-                  "message": "uradvd: update to 2026-12-06",
-                  "author": "Florian Maurer",
-                  "date": "2026-12-12T07:44:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/e6a559ce47ae8865549ad6d94329c330d39ba8c1"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95505,
+            "stars": 95506,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-13T10:03:51Z",
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78523,
+            "stars": 78522,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-13T16:06:35Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "b45a4c8",
-            "branch": "main",
-            "date": "2026-12-11T16:48:38Z",
-            "url": "https://github.com/grafana/grafana/commit/b45a4c804e21482cf50bb913c62c17d8fc93f682"
+            "sha": "79d3b50",
+            "branch": "matyax/otel-field-selector-2",
+            "date": "2026-12-11T17:15:40Z",
+            "url": "https://github.com/grafana/grafana/commit/79d3b50cae1868c982960f1c000109ba2a61024b"
           }
         },
         {
@@ -5311,7 +5311,7 @@
             "stars": 81888,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-13T16:31:26Z",
+            "pushed_at": "2026-12-13T16:35:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5871,7 +5871,7 @@
             "stars": 11016,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T16:09:49Z",
+            "pushed_at": "2026-12-13T16:35:18Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "2ad7eba",
-            "branch": "main",
-            "date": "2026-12-13T01:47:19Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/2ad7eba4b85046e433047ac25feb32ec0e348578"
+            "sha": "e2bf7ad",
+            "branch": "fix/push-new-branch-on-empty-commit",
+            "date": "2026-12-11T17:18:14Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/e2bf7ade9f7bceef955e871f6ba49cdc0aad64fa"
           }
         },
         {
