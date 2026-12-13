@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:29:10.306853Z",
+  "generated_at": "2026-12-13T14:36:58.985489Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36598,
+            "stars": 36599,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-12T09:46:44Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8914,
+            "stars": 8915,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-12T19:16:18Z",
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95501,
+            "stars": 95503,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-13T10:03:51Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28084,
+            "stars": 28085,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-12T14:38:08Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9777fe5",
-            "branch": "pstibrany/fix-v2-dashboard-datasource-references",
-            "date": "2026-12-11T10:24:56Z",
-            "url": "https://github.com/grafana/grafana/commit/9777fe55a59f7aa71a23c5faba22cfd1bfe16287"
+            "sha": "7f79cfd",
+            "branch": "dprokop/composer-notebook-core",
+            "date": "2026-12-11T16:08:34Z",
+            "url": "https://github.com/grafana/grafana/commit/7f79cfd6b37322d9e1583951dbe1ca5120b28853"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "877d711",
-            "branch": "release-4.0.0",
-            "date": "2026-12-11T09:53:55Z",
-            "url": "https://github.com/grafana/loki/commit/877d71140c1faa9882140733d8983cfa66352d36"
+            "sha": "1519f22",
+            "branch": "2026.12.10-Docker",
+            "date": "2026-12-11T16:07:02Z",
+            "url": "https://github.com/grafana/loki/commit/1519f22c4e068fde00f5b74c8096b087d3cefba8"
           }
         }
       ]
@@ -5667,12 +5667,21 @@
             "stars": 105,
             "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T14:27:07Z",
+            "pushed_at": "2026-12-13T14:35:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/288334443?v=4",
             "owner": "Mrvibecodic"
           },
           "releases": [
+            {
+              "name": "v1.14.5",
+              "tag": "v1.14.5",
+              "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware/releases/tag/v1.14.5",
+              "published_at": "2026-12-13T14:36:00Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "Патч: трафик за сегодня в колонке «Трафик» списка пользователей; Prizrak-Box распознаётся в «Логе запросов» и «Приложениях».\n\n**✨ Добавлено**\n- «Пользователи»: в колонке «Трафик» справа от полоски заполнения — трафик за текущие сутки (UTC, как у панели). Ширина колонки и высота строк не меняются. Пока вкладка открыта, цифры обновляются раз в 5 минут и обнуляются в полночь UTC. Нужны Remnawave 3.0+ и право API-токена `bandwidth-stats:node-usage`; без него цифры нет, остальное работает как раньше.\n\n**🐛 Исправлено**\n- Prizrak-Box: User-Agent `prizrak-box/…` разбирается правильно — название, версия и платформа в «Логе запросов», все платформы одной группой во вкладке «Приложения». Спасибо @Leonid-Perkin (#13).\n\n**⬆️ Обновление**\n```\ndocker compose pull \u0026\u0026 docker compose up -d\n```\nили вкладка «Обновление» в админке, для файловой установки — `git fetch \u0026\u0026 git reset --hard v1.14.5`. Миграций базы нет. Новое необязательное право API-токена — `bandwidth-stats:node-usage` (только для трафика за сегодня в списке). При откате на v1.14.4 цифра пропадёт, данные не затрагиваются."
+            },
             {
               "name": "v1.14.4",
               "tag": "v1.14.4",
@@ -5708,15 +5717,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "Патч: отказы панели по HWID видны в «Логе запросов», в шапке админки — ссылки на документацию и чат, Docker-образ на PHP 8.3.37.\n\n**✨ Добавлено**\n- «Лог запросов»: если панель вместо подписки отдала заглушку из-за лимита устройств или из-за того, что приложение не прислало HWID, запрос отмечен «лимит HWID» или «нет HWID» с расшифровкой. Раньше он записывался как обычная выдача. Такие строки входят в «Только ошибки», но не в счётчик сбоев панели. В карточке пользователя решение подписано так же. Ответ клиенту не меняется.\n- Шапка админки: кнопка документации — открывает сайт документации в новой вкладке, видна и на телефоне.\n- Шапка админки: кнопка «Чат» — приглашение в чат прослойки в Telegram. На узком экране — только значок.\n\n**🔧 Изменено**\n- Админка не передаёт свой адрес сайтам, на которые из неё ведут ссылки (заголовок `Referrer-Policy: same-origin`). Страница-заглушка его не отдаёт и по-прежнему не отличается от корня сайта.\n\n**📦 Зависимости**\n- Docker-образ прослойки собран на PHP 8.3.37.\n\n**⬆️ Обновление**\n```\ndocker compose pull \u0026\u0026 docker compose up -d\n```\nили вкладка «Обновление» в админке, для файловой установки — `git fetch \u0026\u0026 git reset --hard v1.14.1`. Миграций базы нет, новых прав API-токена нет. При откате на v1.14.0 уже записанные отказы по HWID останутся в логе, но будут показаны как `hwid_limit` / `hwid_none` без расшифровки."
-            },
-            {
-              "name": "v1.14.0",
-              "tag": "v1.14.0",
-              "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware/releases/tag/v1.14.0",
-              "published_at": "2026-11-16T14:46:55Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "Подмены параметров на отдельные устройства и уровень логов, вкладка «Приложения» в «Пользователях», Docker-образ меньше на 90 МБ.\n\n**✨ Добавлено**\n- «Пользователи → Приложения»: какие приложения, платформы и версии стоят у пользователей — по устройствам из панели (HWID). Доля не обновившихся, список людей по приложению, платформе или версии, выгрузка в CSV. Панель опрашивается при открытии вкладки, не чаще раза в 15 минут. Нужна панель 3.0+.\n- «Подмена параметров»: уровень логов для всей подписки — в Xray JSON, mihomo и sing-box. В ссылках не применяется.\n- «Подмена параметров»: подмену можно поставить на выбранные устройства пользователя. Устройство узнаётся по HWID, подмена на устройство важнее общей.\n\n**🔧 Изменено**\n- Раздел «Подмена хостов» называется «Подмена параметров». Прежние подмены остаются общими — для всех устройств пользователя.\n- Устройству, которому подмен не назначено, ответ 304 от панели проходит как без подмен.\n- «Лог запросов»: в карточке запроса видна последняя созданная подмена, остальные свёрнуты.\n- Docker-образ меньше примерно на 90 МБ.\n\n**🐛 Исправлено**\n- «Лог запросов»: RabbitHole с User-Agent `Rabbit-Hole/iOS (…)` — название, версия и платформа.\n- Карточка пользователя: срок подмены не перекрывает выбор значения.\n- Карточка пользователя: длинный HWID в подтверждении удаления устройства не выталкивает кнопки за край окна.\n\n**📦 Зависимости**\n- Go-сервис собран на Go 1.27.4 (выпуск Go от 10 ноября 2026); код сервиса не менялся\n\n**⬆️ Обновление**\n```\ndocker compose pull \u0026\u0026 docker compose up -d\n```\nили вкладка «Обновление» в админке, для файловой установки — `git fetch \u0026\u0026 git reset --hard v1.14.0`. Go-сервис обновляется той же командой, при файловой установке — в его каталоге. Таблица подмен обновляется сама (SQLite и MySQL). Для «Приложений» API-токену нужно право `hwid-user-devices:list`. При откате на v1.13.1 подмены на устройства начнут действовать на все устройства пользователя, уровень логов применяться перестанет."
             }
           ],
           "last_commit": {
@@ -5871,7 +5871,7 @@
             "stars": 11015,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T14:22:43Z",
+            "pushed_at": "2026-12-13T14:36:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
