@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:27:36.545462Z",
+  "generated_at": "2026-12-13T17:35:22.102272Z",
   "groups": [
     {
       "id": "cores",
@@ -4863,12 +4863,21 @@
             "stars": 182,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T17:12:19Z",
+            "pushed_at": "2026-12-13T17:35:03Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.1.7",
+              "tag": "v8.1.7",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.7",
+              "published_at": "2026-12-13T17:35:03Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.1.7\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.7).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+            },
             {
               "name": "v8.1.6",
               "tag": "v8.1.6",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v8.1.3\r\n\r\nfix(settings): say when HWID leaves existing header blocks alone\r\n- Make the Inject HWID toggle spell out that Save \u0026 Apply only adds header: for providers that lack one, so manual config values stay intact.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v8.1.2",
-              "tag": "v8.1.2",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.2",
-              "published_at": "2026-12-08T14:21:42Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v8.1.2\r\n\r\nfix(mihomoapi): send the expected status in the key mihomo reads\r\n- mihomo reads the expected status from the `expected` query parameter, but the dashboard had been sending `expectedStatus`, which the kernel silently ignores — a group's expected-status setting never had any effect on tests. Every test path (a single node, a whole group, a provider healthcheck) now translates it.\r\n\r\nfix(web): latency per test URL and nested group tests (#72)\r\n- A group whose members are proxy groups reported \"no nodes\" and tested nothing: members are now tested through the node each one currently points to, and a node shared by several members is tested once. Latency results are kept per test URL, so a node that two groups test with different settings keeps each group's verdict; failures, timeouts included, are marked from the kernel's own test records, and an old stored latency map is simply replaced by the next test. A single card or rule test reports the kernel's verdict instead of the raw reply delay, and a failed test reads \"unreachable\" in the group badge and the rule row — a dash now means only \"not tested yet\".\r\n\r\nfix(web): re-render proxies when the column count changes\r\n- The proxy page decided its two-column layout only at render time and re-rendered on its 10-second timer, so after rotating a tablet the old layout could stick for up to 10 seconds with group names squeezed to nothing. The page now re-renders as soon as the window crosses the breakpoint; resizing within the same layout does not re-render, and neither does the toolbar hiding while scrolling.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "db44efa",
-            "branch": "feat/dashboard-preferences-folder-cleanup",
-            "date": "2026-12-11T12:56:08Z",
-            "url": "https://github.com/grafana/grafana/commit/db44efa5be625c4c529ef33560eace157817738e"
+            "sha": "8a56c4f",
+            "branch": "jotasolano/statv2-10-docs",
+            "date": "2026-12-11T17:49:48Z",
+            "url": "https://github.com/grafana/grafana/commit/8a56c4f74163706d1b09d9dbcee2a719c80fa6be"
           }
         },
         {
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 81891,
+            "stars": 81892,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-13T17:09:23Z",
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18418,
+            "stars": 18419,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-12T19:37:27Z",
@@ -5871,7 +5871,7 @@
             "stars": 11016,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T17:17:19Z",
+            "pushed_at": "2026-12-13T17:28:21Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "e2bf7ad",
-            "branch": "fix/push-new-branch-on-empty-commit",
-            "date": "2026-12-11T17:18:14Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/e2bf7ade9f7bceef955e871f6ba49cdc0aad64fa"
+            "sha": "4f020b4",
+            "branch": "feat/compose-version-history",
+            "date": "2026-12-13T17:17:19Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/4f020b4868af52200db2cc10cde217cb2ae710b3"
           }
         },
         {
