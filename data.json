@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:21:07.514386Z",
+  "generated_at": "2026-12-13T06:28:49.296852Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43464,
+            "stars": 43465,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-12T06:59:43Z",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 40856,
+            "stars": 40857,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-13T05:51:59Z",
@@ -1190,7 +1190,7 @@
             "stars": 4687,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-12T20:04:12Z",
+            "pushed_at": "2026-12-13T06:26:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,104 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "c3b93a4",
+                  "message": "haproxy: update to v3.0.32",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-13T06:26:06Z",
+                  "url": "https://github.com/openwrt/packages/commit/c3b93a4584e32d184cd2841a1da8550777b41a61"
+                },
+                {
+                  "sha": "78cad8c",
+                  "message": "pdns: update to 4.9.20",
+                  "author": "Remi Gacogne",
+                  "date": "2026-12-13T06:25:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/78cad8c7a2b9602ec2e5cb04cfc7cc2f948d1f17"
+                },
+                {
+                  "sha": "257c9f9",
+                  "message": "pdns: security update to 4.9.17",
+                  "author": "Remi Gacogne",
+                  "date": "2026-12-13T06:25:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/257c9f992d2faa322edba592a6efbc3e04d915f8"
+                },
+                {
+                  "sha": "0e49368",
+                  "message": "pdns: update config arguments",
+                  "author": "George Sapkin",
+                  "date": "2026-12-13T06:25:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/0e4936888924dac415ac15a78668495ef9a2685f"
+                },
+                {
+                  "sha": "e80b523",
+                  "message": "pdns: update to 4.9.7",
+                  "author": "Peter van Dijk",
+                  "date": "2026-12-13T06:25:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/e80b523c9e46b8830df10a058e3a4a721afdc4fd"
+                },
+                {
+                  "sha": "e9f43e8",
+                  "message": "pdns: update to 4.9.5",
+                  "author": "Peter van Dijk",
+                  "date": "2026-12-13T06:25:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/e9f43e8031df4645cae3dbafbf8e1b99e358ddc4"
+                },
+                {
+                  "sha": "ab836a2",
+                  "message": "pdns: update to 4.9.4",
+                  "author": "Peter van Dijk",
+                  "date": "2026-12-13T06:25:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/ab836a2b461b526dcb4e2c7c458a8f01f78de311"
+                },
+                {
+                  "sha": "f63b697",
+                  "message": "pdns: update to 4.9.3",
+                  "author": "Peter van Dijk",
+                  "date": "2026-12-13T06:25:35Z",
+                  "url": "https://github.com/openwrt/packages/commit/f63b6978beaad4235fc2ced6f9d31270abce12c5"
+                },
+                {
+                  "sha": "7e3b09f",
+                  "message": "gnutls: update to version 3.8.10",
+                  "author": "John Audia",
+                  "date": "2026-12-13T06:25:12Z",
+                  "url": "https://github.com/openwrt/packages/commit/7e3b09fead55807f91d83f95ebaf86927519f61d"
+                },
+                {
+                  "sha": "3a5e375",
+                  "message": "gnutls: update to version 3.8.9",
+                  "author": "Pascal Ernster",
+                  "date": "2026-12-13T06:25:12Z",
+                  "url": "https://github.com/openwrt/packages/commit/3a5e375cbbf3245a770f609143f0c1d77df3606c"
+                },
+                {
+                  "sha": "78a5a08",
+                  "message": "tor: add version check override",
+                  "author": "Wei-Ting Yang",
+                  "date": "2026-12-13T06:24:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/78a5a083d9a4b61a1eac43f88f8e8f76affe32f6"
+                },
+                {
+                  "sha": "0335844",
+                  "message": "tor: update to 0.4.9.18 stable",
+                  "author": "Andreas Redmer",
+                  "date": "2026-12-13T06:24:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/033584496cd8e874aa620fdf1bfc18998964b371"
+                },
+                {
+                  "sha": "df19289",
+                  "message": "tor: update to 0.4.9.16 stable",
+                  "author": "Rui Salvaterra",
+                  "date": "2026-12-13T06:24:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/df1928964d9d478967aa9204a123a52af420eb65"
+                },
+                {
+                  "sha": "24d59ba",
+                  "message": "tor: update to 0.4.9.14 stable",
+                  "author": "Rui Salvaterra",
+                  "date": "2026-12-13T06:24:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/24d59bad5f5cfcdb317617a045b84fb4f7bdbb40"
+                },
+                {
                   "sha": "3b3b1ae",
                   "message": "strongswan: add version check override",
                   "author": "George Sapkin",
@@ -3245,104 +3343,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-29T09:38:08Z",
                   "url": "https://github.com/openwrt/packages/commit/b9a88d58c4caad01a76bc123710b5db209ea72c1"
-                },
-                {
-                  "sha": "26bced9",
-                  "message": "ddns-scripts: use HTTPS for providers that support it",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:38:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/26bced9cb3319236d88e1758199acea5ba0e2071"
-                },
-                {
-                  "sha": "a6b4bc9",
-                  "message": "ddns-scripts: use HTTPS for providers that redirect to it",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:38:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/a6b4bc9a96bdace3efa9f01f89beeb8edb2d085a"
-                },
-                {
-                  "sha": "9b185a0",
-                  "message": "ddns-scripts: use HTTPS for variomedia.de",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:38:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/9b185a05d32a3bc920f2324d225ce0388fad68b1"
-                },
-                {
-                  "sha": "907cdb8",
-                  "message": "ddns-scripts: remove ddnss.de",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:38:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/907cdb8bc912e17b0b1f596a996de70f5d948537"
-                },
-                {
-                  "sha": "100f60e",
-                  "message": "ddns-scripts: remove defunct providers",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:38:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/100f60e6a7a51cfd2b64fa8f856e612c5873306a"
-                },
-                {
-                  "sha": "3f7273f",
-                  "message": "ruby: backport removal of reserve_stack",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-21T10:09:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/3f7273fdfa5fee830df83767bfb196ba9e25b47d"
-                },
-                {
-                  "sha": "dbd43dd",
-                  "message": "gperftools: update to 2.19.3",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-21T10:08:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/dbd43dd7e5172f7458d0fac3412fb8afe33117ec"
-                },
-                {
-                  "sha": "9074123",
-                  "message": "snort3: build with Hyperscan on x86_64 again",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-21T10:08:13Z",
-                  "url": "https://github.com/openwrt/packages/commit/9074123f8a42fc3266ffcde15605a33323b5bfe4"
-                },
-                {
-                  "sha": "f653c56",
-                  "message": "snort3: update to 3.13.2.0",
-                  "author": "John Audia",
-                  "date": "2026-11-21T10:08:13Z",
-                  "url": "https://github.com/openwrt/packages/commit/f653c564601d8608e427965ee8348aa9c4f0d7ea"
-                },
-                {
-                  "sha": "851363d",
-                  "message": "libdaq3: update to 3.0.29",
-                  "author": "John Audia",
-                  "date": "2026-11-21T10:08:13Z",
-                  "url": "https://github.com/openwrt/packages/commit/851363d7e8c6a05c218302a9a1cafea1186aa0ce"
-                },
-                {
-                  "sha": "f846068",
-                  "message": "ruby: add test-version.sh from master",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T23:46:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/f84606870da23589da0f534f16115b4b0137aea9"
-                },
-                {
-                  "sha": "a0f6898",
-                  "message": "ruby: update to 3.3.14",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T23:46:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/a0f6898c5587b2f42fc55be66805365fdff86a06"
-                },
-                {
-                  "sha": "ffe14fa",
-                  "message": "sshpass: update to 1.10",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T23:45:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/ffe14fabd20f4af2d76bb293ba323796b8cde629"
-                },
-                {
-                  "sha": "dc6cc38",
-                  "message": "php8: update to 8.3.37",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-19T23:44:48Z",
-                  "url": "https://github.com/openwrt/packages/commit/dc6cc38b6ccd8081bde9d53fef3df77d51f825c4"
                 }
               ]
             },
@@ -4742,7 +4742,7 @@
           "track": "releases",
           "meta": {
             "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-            "stars": 2436,
+            "stars": 2437,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
             "pushed_at": "2026-12-12T22:14:03Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28078,
+            "stars": 28079,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-12T14:38:08Z",
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29644,
+            "stars": 29645,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-12T21:06:35Z",
