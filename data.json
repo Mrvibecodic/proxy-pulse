@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:10:02.062336Z",
+  "generated_at": "2026-12-13T16:17:50.303020Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36601,
+            "stars": 36602,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-12T09:46:44Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 8916,
+            "stars": 8917,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-12T19:16:18Z",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "b8e08fc",
-            "branch": "master",
-            "date": "2026-12-12T14:28:57Z",
-            "url": "https://github.com/openwrt/openwrt/commit/b8e08fcf698a0794696a9acceb74beb86d67e7a3"
+            "sha": "7b069fa",
+            "branch": "main",
+            "date": "2026-12-12T23:35:10Z",
+            "url": "https://github.com/openwrt/openwrt/commit/7b069facf7037b3af560223d22ac9c28267104bf"
           }
         },
         {
@@ -4863,12 +4863,21 @@
             "stars": 182,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T14:51:37Z",
+            "pushed_at": "2026-12-13T16:10:19Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.1.6",
+              "tag": "v8.1.6",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.6",
+              "published_at": "2026-12-13T16:10:19Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.1.6\r\n\r\nfix(web): skip Compatible providers when grouping nodes\r\n- Mihomo mirrors each proxy-group as a Compatible provider. The Proxies tab treated those mirrors as sources, so a hand-written node showed under another group's name.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v8.1.5",
               "tag": "v8.1.5",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v8.1.2\r\n\r\nfix(mihomoapi): send the expected status in the key mihomo reads\r\n- mihomo reads the expected status from the `expected` query parameter, but the dashboard had been sending `expectedStatus`, which the kernel silently ignores — a group's expected-status setting never had any effect on tests. Every test path (a single node, a whole group, a provider healthcheck) now translates it.\r\n\r\nfix(web): latency per test URL and nested group tests (#72)\r\n- A group whose members are proxy groups reported \"no nodes\" and tested nothing: members are now tested through the node each one currently points to, and a node shared by several members is tested once. Latency results are kept per test URL, so a node that two groups test with different settings keeps each group's verdict; failures, timeouts included, are marked from the kernel's own test records, and an old stored latency map is simply replaced by the next test. A single card or rule test reports the kernel's verdict instead of the raw reply delay, and a failed test reads \"unreachable\" in the group badge and the rule row — a dash now means only \"not tested yet\".\r\n\r\nfix(web): re-render proxies when the column count changes\r\n- The proxy page decided its two-column layout only at render time and re-rendered on its 10-second timer, so after rotating a tablet the old layout could stick for up to 10 seconds with group names squeezed to nothing. The page now re-renders as soon as the window crosses the breakpoint; resizing within the same layout does not re-render, and neither does the toolbar hiding while scrolling.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v8.1.1",
-              "tag": "v8.1.1",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.1",
-              "published_at": "2026-12-08T05:29:31Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v8.1.1\r\n\r\nfix(clashcfg): keep hand-formatted proxy-provider blocks intact on UI edits\r\n- A trailing comment on the key line or a blank line inside the block made the line editor drop the rest of it when a subscription was toggled, edited or added.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5107,7 +5107,7 @@
             "stars": 28086,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T15:53:48Z",
+            "pushed_at": "2026-12-13T16:17:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/8519632?v=4",
             "owner": "henrygd"
@@ -5160,10 +5160,10 @@
             }
           ],
           "last_commit": {
-            "sha": "7c7a8bb",
+            "sha": "31f51db",
             "branch": "main",
-            "date": "2026-12-12T14:36:58Z",
-            "url": "https://github.com/henrygd/beszel/commit/7c7a8bb7a533771a3cb956a7725d6402dddfea39"
+            "date": "2026-12-11T17:03:26Z",
+            "url": "https://github.com/henrygd/beszel/commit/31f51dbbfa64f84731f1ca9d50fb9cf139283984"
           }
         },
         {
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29651,
+            "stars": 29652,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-13T15:04:46Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "eb06db4",
-            "branch": "feat/extensible-external-secrets",
-            "date": "2026-12-12T21:37:16Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/eb06db4345807fb9cbec6871d169518aebfdf83d"
+            "sha": "b0bfa29",
+            "branch": "main",
+            "date": "2026-12-13T02:12:20Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/b0bfa297d9c4dd7d88d890f0412f9269d3de3965"
           }
         },
         {
