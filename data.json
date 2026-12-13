@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:53:43.550608Z",
+  "generated_at": "2026-12-13T08:01:31.901262Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29629,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-12T23:39:11Z",
+            "pushed_at": "2026-12-13T07:54:09Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4687,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-13T07:53:24Z",
+            "pushed_at": "2026-12-13T07:55:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "63c9e45",
+                  "message": "rtpmidid: set the version at build time",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-13T07:55:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/63c9e45d7984dcd63c9281884a74207bc00e7b50"
+                },
+                {
+                  "sha": "ee0e654",
+                  "message": "rtpmidid: fix build with fmt 12",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-13T07:55:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/ee0e654a35c49a5e6ad83dc1575dadee5fd56247"
+                },
+                {
                   "sha": "5d059ca",
                   "message": "domoticz: backport the fixes since 2026.4",
                   "author": "David Woodhouse",
@@ -2039,20 +2053,6 @@
                   "author": "Roberto Andrei Bolda",
                   "date": "2026-12-12T07:02:09Z",
                   "url": "https://github.com/openwrt/packages/commit/aa699552823a0a38b1764ef64f97a46518300e5a"
-                },
-                {
-                  "sha": "c73ff30",
-                  "message": "shunt: release 0.5.0-1",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-11T20:25:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/c73ff30d538ab71d2ab5bb929915189e5a5cd585"
-                },
-                {
-                  "sha": "21def75",
-                  "message": "taskwarrior: fix build with GCC 15",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-11T19:50:32Z",
-                  "url": "https://github.com/openwrt/packages/commit/21def758ffb84a49f69bdf8c3159593b6f92efa7"
                 }
               ]
             },
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29646,
+            "stars": 29647,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-12T21:06:35Z",
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "913196f",
-            "branch": "release-4.0.0",
-            "date": "2026-12-11T07:02:32Z",
-            "url": "https://github.com/grafana/loki/commit/913196ff8ea4f6f44e0bf79993db3da8623f4030"
+            "sha": "e148bcc",
+            "branch": "deps-update/release-3.7.x-security-pkgpush-golang.orgxnet",
+            "date": "2026-12-11T07:14:15Z",
+            "url": "https://github.com/grafana/loki/commit/e148bccb10616266cbee4e603a08a8e88a4291eb"
           }
         }
       ]
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11008,
+            "stars": 11009,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-13T06:41:17Z",
