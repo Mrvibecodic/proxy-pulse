@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:44:39.221102Z",
+  "generated_at": "2026-12-13T14:52:29.899878Z",
   "groups": [
     {
       "id": "cores",
@@ -4863,12 +4863,21 @@
             "stars": 182,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-09T18:59:11Z",
+            "pushed_at": "2026-12-13T14:51:37Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.1.5",
+              "tag": "v8.1.5",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.5",
+              "published_at": "2026-12-13T14:51:37Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.1.5\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.5).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+            },
             {
               "name": "v8.1.4",
               "tag": "v8.1.4",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v8.1.1\r\n\r\nfix(clashcfg): keep hand-formatted proxy-provider blocks intact on UI edits\r\n- A trailing comment on the key line or a blank line inside the block made the line editor drop the rest of it when a subscription was toggled, edited or added.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v8.1.0",
-              "tag": "v8.1.0",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.0",
-              "published_at": "2026-12-07T18:30:19Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v8.1.0\r\n\r\n**New**\r\n\r\nfeat(core): give up after a crash loop instead of respawning forever\r\n- Mihomo dying five times in a row right after start no longer loops forever behind an applied traffic capture. The supervisor stops, the capture and DNS redirection are rolled back, and the start is retried automatically when the WAN comes up and on the maintenance tick, with growing pauses between attempts. Addresses issue #70.\r\n\r\n**Fixed**\r\n\r\nfix(service): roll the capture back when the core never comes up (#70)\r\n- A start now counts as successful only when the core is actually ready: the control API answers, a local inbound port accepts connections, and in TUN modes the clash-tun device exists. If no readiness signal appears within a minute, the capture is rolled back and DNS is restored instead of leaving the network cut off.\r\n\r\nfix(core): forget the spent stop channel so ArmStop cannot close it twice\r\n- Stopping the proxy and then shutting the daemon down (SIGTERM, self-update handoff) after a failed start could panic on a closed channel. The spent channel is now dropped when the supervisor exits.\r\n\r\nfix(firewall): flush redirected DNS conntrack flows from any source on stop\r\n- The stop-time conntrack flush covered LAN subnets only; the router's own DNS queries leave from the WAN address, and their stale DNAT mappings kept sending traffic to the dead core port until they timed out. They are now deleted as well, so DNS recovers immediately after a stop or rollback.\r\n\r\nfix(install): detect the MIPS byte order on Keenetic\r\n- The installer misread `opkg print-architecture` (it took the priority of the `arch all` line) and fell back to `uname -m`, which reports `mips` even on little-endian models such as the Keenetic Giant (KN-2610) — the big-endian build was downloaded and failed to start with a shell syntax error (#71). The byte order now comes from the Entware architecture, then from the ELF header of the system busybox, and a binary built for the other byte order is refused with an actionable message — including offline `--from` installs.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "f72b3e7",
-            "branch": "nathanmarrs/playlist-item-options-backend",
-            "date": "2026-12-12T18:24:40Z",
-            "url": "https://github.com/grafana/grafana/commit/f72b3e7499ee31b52a45a602b6b64a0fc15e461d"
+            "sha": "7094a84",
+            "branch": "main",
+            "date": "2026-12-11T10:42:46Z",
+            "url": "https://github.com/grafana/grafana/commit/7094a846fb76bacf7ba44f54f6572124e9832ad8"
           }
         },
         {
@@ -5871,7 +5871,7 @@
             "stars": 11016,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T14:36:13Z",
+            "pushed_at": "2026-12-13T14:51:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
