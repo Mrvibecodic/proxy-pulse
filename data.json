@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:23:25.410331Z",
+  "generated_at": "2026-12-13T15:31:08.869140Z",
   "groups": [
     {
       "id": "cores",
@@ -84,7 +84,7 @@
             "stars": 40876,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-13T15:04:00Z",
+            "pushed_at": "2026-12-13T15:23:55Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
@@ -205,10 +205,10 @@
             }
           ],
           "last_commit": {
-            "sha": "a2a717c",
+            "sha": "af0c8cd",
             "branch": "Alpha",
-            "date": "2026-12-11T15:38:34Z",
-            "url": "https://github.com/MetaCubeX/mihomo/commit/a2a717c49a0dc1961fad26b444633ba07b7ba094"
+            "date": "2026-12-11T16:35:03Z",
+            "url": "https://github.com/MetaCubeX/mihomo/commit/af0c8cd6fe314e01cad8bb6bfbe3df717262a1a0"
           }
         },
         {
@@ -577,6 +577,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash для Android android-v0.1.30-alpha.1",
+              "tag": "android-v0.1.30-alpha.1",
+              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.30-alpha.1",
+              "published_at": "2026-12-13T15:24:25Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\n### Добавлено\n\n- Ссылку на подписку можно вставить из буфера: кнопка в поле ссылки при добавлении подписки.\n- Поиск по журналу: кнопка в шапке оставляет только строки с нужным текстом.\n- Кнопка «Сохранить» внизу экрана подписки — видна всегда, не нужно искать значок в шапке.\n\n### Изменено\n\n- Если отменить установку обновления, следующее «Обновить» ставит его сразу, без повторной загрузки.\n- Подсказка о батарее и постоянном VPN больше не появляется после первого подключения — обе настройки во вкладке «Ещё».\n- Ядро обновлено до mihomo v1.19.35.\n\n### Исправлено\n\n- «Не ограничивать батарею» и «Постоянное соединение» во вкладке «Ещё» показывают текущее состояние.\n- Если VPN запускает сам телефон (постоянный VPN) и запуск не удался, приходит уведомление.\n- Задержка некоторых серверов больше не завышается при проверке.\n- Реже зависают DNS-запросы после смены сети и сбоят прямые UDP-соединения."
+            },
+            {
               "name": "Clod Clash для Android android-v0.1.29",
               "tag": "android-v0.1.29",
               "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.29",
@@ -611,15 +620,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\n### Добавлено\n\n- Новогоднее оформление с 1 декабря по 31 января: робот в колпаке в шторке и на стартовом экране, гирлянда, снег и зимний пейзаж на Главной. Выключается в настройках приложения: «Новогоднее оформление»."
-            },
-            {
-              "name": "Clod Clash для Android android-v0.1.28",
-              "tag": "android-v0.1.28",
-              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.28",
-              "published_at": "2026-12-02T13:59:50Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "\n### Важно для Android 9 и 10\n\n- Если на телефоне с Android 9 или 10 обновление из приложения не проходит, установите эту версию один раз вручную: скачайте APK со страницы релиза на GitHub и установите поверх. Подписки и настройки сохранятся, а следующие версии будут приходить из приложения.\n\n### Ядро Clod Core\n\n- После переключения между Wi-Fi и мобильной сетью сайты открываются сразу: ядро больше не ждёт ответов на запросы, ушедшие ещё по старой сети.\n- Правила для сайтов срабатывают надёжнее: пробные соединения браузера больше не сбивают распознавание сайта, а заглавные буквы в адресе не мешают правилам.\n- Серверы XHTTP больше не пытаются работать через устаревшие соединения, а подключение не падает, если на телефоне сбиты дата и время.\n- Маскировка соединения под Firefox стала ещё ближе к настоящему браузеру.\n- Мелкие исправления для серверов Hysteria и ShadowTLS.\n\n### Исправлено\n\n- Обновление из приложения теперь работает на Android 9 и 10."
             }
           ],
           "last_commit": {
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "1b42ba6",
-            "branch": "main",
-            "date": "2026-12-12T22:41:54Z",
-            "url": "https://github.com/openwrt/openwrt/commit/1b42ba61130a5205599e232881c72858b6470e5d"
+            "sha": "ef2bf4f",
+            "branch": "master",
+            "date": "2026-12-12T22:51:15Z",
+            "url": "https://github.com/openwrt/openwrt/commit/ef2bf4fa74859a370a949ab8c4ec5ce2e4ad7f69"
           }
         },
         {
@@ -4135,7 +4135,7 @@
           "track": "releases",
           "meta": {
             "description": "DPI bypass multi platform",
-            "stars": 17789,
+            "stars": 17791,
             "url": "https://github.com/bol-van/zapret",
             "default_branch": "master",
             "pushed_at": "2026-12-06T15:16:31Z",
@@ -5243,7 +5243,7 @@
             "stars": 68427,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-12-12T22:20:40Z",
+            "pushed_at": "2026-12-13T15:26:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
@@ -5871,7 +5871,7 @@
             "stars": 11016,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-13T15:20:11Z",
+            "pushed_at": "2026-12-13T15:30:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
