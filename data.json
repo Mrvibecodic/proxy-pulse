@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:09:28.956195Z",
+  "generated_at": "2026-12-14T17:14:50.242693Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-14T09:59:16Z",
+            "pushed_at": "2026-12-14T17:14:11Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,41 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "3f21bcb",
+                  "message": "python-lxml: import all modules in test.sh",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-14T17:13:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/3f21bcb744d3cb02ed9df6eda26d5e1ef92d330a"
+                },
+                {
+                  "sha": "08cbea3",
+                  "message": "python-lxml: add missing python3-xml dependency",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-14T17:13:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/08cbea34bcfc6ad184d013cf5b5574f1efb84fb6"
+                },
+                {
+                  "sha": "565f1c0",
+                  "message": "hwdata: bump to 0.414",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-14T17:11:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/565f1c0bbae7f5ccb730106db7bc8ca892866920"
+                },
+                {
+                  "sha": "1529b86",
+                  "message": "csshnpd: bump to c1.2.2 release",
+                  "author": "Chris Swan",
+                  "date": "2026-12-14T17:11:06Z",
+                  "url": "https://github.com/openwrt/packages/commit/1529b86738d1534524e67f93312a1dde95351953"
+                },
+                {
+                  "sha": "4e2639a",
+                  "message": "zlog: bump to 1.2.20",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-14T17:10:48Z",
+                  "url": "https://github.com/openwrt/packages/commit/4e2639ad6b597443df12e9c2bcb4c616fd2a9e4d"
+                },
+                {
                   "sha": "38964b2",
                   "message": "ddns-scripts: validate registered IP before assignment",
                   "author": "Florian Eckert",
@@ -2018,41 +2053,6 @@
                   "author": "Sven Eckelmann",
                   "date": "2026-12-12T08:01:08Z",
                   "url": "https://github.com/openwrt/packages/commit/2fe14d363c0cbfe7f360b41e818dd949adf143ac"
-                },
-                {
-                  "sha": "44a872e",
-                  "message": "ttyd: fix early exit with libwebsockets 5.1",
-                  "author": "Anari Jalakas",
-                  "date": "2026-12-12T07:59:59Z",
-                  "url": "https://github.com/openwrt/packages/commit/44a872e35d51fd81ec82a93bff21411f7c95608c"
-                },
-                {
-                  "sha": "044e989",
-                  "message": "glinet-panel-ui: mark as nonshared",
-                  "author": "Mario Andrés Pérez",
-                  "date": "2026-12-12T07:53:31Z",
-                  "url": "https://github.com/openwrt/packages/commit/044e989ca835a7483b5ea4e1a7904cb1068b08df"
-                },
-                {
-                  "sha": "3ac6bbc",
-                  "message": "bcm27xx-eeprom: update to Git HEAD 2026-12-02",
-                  "author": "Joshua Covington",
-                  "date": "2026-12-12T07:52:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/3ac6bbc2bdb33724297952080d1b8927698ab4e0"
-                },
-                {
-                  "sha": "f44c800",
-                  "message": "libmad: update to 0.16.5",
-                  "author": "James Buren",
-                  "date": "2026-12-12T07:50:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/f44c800cbdc3478208a4add152e48f187615cea6"
-                },
-                {
-                  "sha": "a16a71a",
-                  "message": "iodine: update to 0.9.1",
-                  "author": "Luiz Angelo Daros de Luca",
-                  "date": "2026-12-12T07:48:59Z",
-                  "url": "https://github.com/openwrt/packages/commit/a16a71ad627c513c9712f9f4b4c42a32c32d57b2"
                 }
               ]
             },
@@ -3350,6 +3350,27 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "1b5b465",
+                  "message": "mosquitto: fix mosquitto package hash",
+                  "author": "TeleostNaCl Dai",
+                  "date": "2026-12-14T17:14:10Z",
+                  "url": "https://github.com/openwrt/packages/commit/1b5b465b8e7461668666d08bb06c1563732232cb"
+                },
+                {
+                  "sha": "4cda710",
+                  "message": "boinc: fix can't open /proc/stat",
+                  "author": "Hector Espert",
+                  "date": "2026-12-14T17:12:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/4cda710dd28baa7be10718d3cbedec6020bf57f1"
+                },
+                {
+                  "sha": "99130d7",
+                  "message": "boinc: resolve openwrt release",
+                  "author": "Hector Espert",
+                  "date": "2026-12-14T17:12:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/99130d78e2ba60785189f21c6cfa429a093c35d0"
+                },
+                {
                   "sha": "e4d7f95",
                   "message": "dawn: update to 2026-11-28",
                   "author": "Bram Schellen",
@@ -3537,27 +3558,6 @@
                   "author": "Dirk Brenken",
                   "date": "2026-12-06T15:50:58Z",
                   "url": "https://github.com/openwrt/packages/commit/cc66d967323d021e246f09ca769981f6d0980733"
-                },
-                {
-                  "sha": "e3de1a4",
-                  "message": "dnsdist: update to 2.0.12",
-                  "author": "Remi Gacogne",
-                  "date": "2026-12-06T07:52:28Z",
-                  "url": "https://github.com/openwrt/packages/commit/e3de1a4f4b5cf75b69a614c32c92c84b3f09973d"
-                },
-                {
-                  "sha": "b899cbb",
-                  "message": "udpspeeder: fix remote buffer overflow",
-                  "author": "Nishant Sharma",
-                  "date": "2026-12-06T07:07:00Z",
-                  "url": "https://github.com/openwrt/packages/commit/b899cbb7661d9f23e225a16e70e3818854a6f9bf"
-                },
-                {
-                  "sha": "d421817",
-                  "message": "smartdns: update to version 48.5",
-                  "author": "Rick Kirsti",
-                  "date": "2026-12-05T17:03:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/d4218171e53a4b3d67fd6f54e8083ac35dcc75b4"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95545,
+            "stars": 95546,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-14T15:05:51Z",
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78543,
+            "stars": 78544,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-14T17:08:36Z",
+            "pushed_at": "2026-12-14T17:14:38Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68453,
+            "stars": 68454,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-14T15:25:09Z",
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "2d23f01",
+            "sha": "4334309",
             "branch": "master",
-            "date": "2026-12-14T07:59:03Z",
-            "url": "https://github.com/netdata/netdata/commit/2d23f01139aca46706c6593c636e4496878785d2"
+            "date": "2026-12-13T16:55:22Z",
+            "url": "https://github.com/netdata/netdata/commit/4334309dcdd478097bf0513c0cbd3e31ad035a56"
           }
         },
         {
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18432,
+            "stars": 18431,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-14T16:58:55Z",
