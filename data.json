@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:25:39.882857Z",
+  "generated_at": "2026-12-14T17:30:59.915596Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36646,
+            "stars": 36647,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-12T09:46:44Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-14T17:25:37Z",
+            "pushed_at": "2026-12-14T17:30:58Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,76 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "59d8ed9",
+                  "message": "hiredis: update to 1.5.1",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:30:57Z",
+                  "url": "https://github.com/openwrt/packages/commit/59d8ed9525cb8ca9b913a50c5e1cd2a7bb8d1bdb"
+                },
+                {
+                  "sha": "d559543",
+                  "message": "conserver: update to version 8.4.0",
+                  "author": "Bjørn Mork",
+                  "date": "2026-12-14T17:29:31Z",
+                  "url": "https://github.com/openwrt/packages/commit/d5595435eb79d50963c16d75ef4c01dfd4994699"
+                },
+                {
+                  "sha": "5910a6e",
+                  "message": "netbird: update to v0.85.1",
+                  "author": "John Audia",
+                  "date": "2026-12-14T17:29:16Z",
+                  "url": "https://github.com/openwrt/packages/commit/5910a6ea3a477ff9fe0fad2b4347fb3de903dc57"
+                },
+                {
+                  "sha": "6d6f29a",
+                  "message": "bubblewrap: update to 0.13.1",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:29:06Z",
+                  "url": "https://github.com/openwrt/packages/commit/6d6f29ab765be2fc602a29bc958098f1a1acf729"
+                },
+                {
+                  "sha": "6a2b790",
+                  "message": "cni-plugins: update to 1.10.0",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:28:51Z",
+                  "url": "https://github.com/openwrt/packages/commit/6a2b790794bf1061f5728ea39e5e9d1b4a6ff60d"
+                },
+                {
+                  "sha": "72a5ddb",
+                  "message": "gpgme: update to 2.3.1",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:28:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/72a5ddb169556d6515428c5e778d4304f4bf5a1e"
+                },
+                {
+                  "sha": "1972a61",
+                  "message": "gnupg2: update to 2.5.25",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:28:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/1972a61c598be3f2a0abc59ac80325615fb1bd4f"
+                },
+                {
+                  "sha": "bc70287",
+                  "message": "libksba: update to 1.9.2",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:28:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/bc702877bbd4c2f5873c030e1c0ed29d92772019"
+                },
+                {
+                  "sha": "bf1fbd2",
+                  "message": "debootstrap: update to 1.0.145",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:26:13Z",
+                  "url": "https://github.com/openwrt/packages/commit/bf1fbd2b3899c759afa80f87acd8da673315ffe7"
+                },
+                {
+                  "sha": "902b2ff",
+                  "message": "exfatprogs: update to 1.4.5",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:26:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/902b2ff13e5779e084a9316eaf704ee20bb8f475"
+                },
+                {
                   "sha": "e987a50",
                   "message": "exim: update to 4.100.3",
                   "author": "Daniel Golle",
@@ -1983,76 +2053,6 @@
                   "author": "Mirko Vogt",
                   "date": "2026-12-13T19:04:46Z",
                   "url": "https://github.com/openwrt/packages/commit/b20f690f48b4773da45b0a8123e6d9890205d433"
-                },
-                {
-                  "sha": "96ce40c",
-                  "message": "libldac: add new package",
-                  "author": "Mirko Vogt",
-                  "date": "2026-12-13T19:04:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/96ce40c4288166a769aaee7d65e2869562f2555b"
-                },
-                {
-                  "sha": "8cfc915",
-                  "message": "libfreeaptx: add new package",
-                  "author": "Mirko Vogt",
-                  "date": "2026-12-13T19:04:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/8cfc9154a8c6f57f04bd0303c63da41e5f406413"
-                },
-                {
-                  "sha": "6119c60",
-                  "message": "ddns-scripts: select ASH_BASH_COMPAT in BusyBox",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-13T16:35:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/6119c60dadf3b27ce66916cfaf855875ad93561c"
-                },
-                {
-                  "sha": "fb45527",
-                  "message": "ddns-scripts: check lookup_host and dns_server in the LuCI helper",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-13T16:35:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/fb455277625bcebb4ffed4241257d7590754477a"
-                },
-                {
-                  "sha": "0246bf3",
-                  "message": "usteer: fix gcc15 breakage",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-13T15:19:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/0246bf3f8164b5ac97f5115189c2cbd75400677c"
-                },
-                {
-                  "sha": "ff93401",
-                  "message": "perl-authen-sasl-xs: fix gcc15 breakage with upstream patch",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-13T15:19:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/ff93401122d62afb8110feac47815370b16fdf22"
-                },
-                {
-                  "sha": "41e35c6",
-                  "message": "transmission: update to 4.1.5",
-                  "author": "Peter Polonec",
-                  "date": "2026-12-13T13:56:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/41e35c6a2a4131a0bfd496625eefef99cd31c6b8"
-                },
-                {
-                  "sha": "63c9e45",
-                  "message": "rtpmidid: set the version at build time",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-13T07:55:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/63c9e45d7984dcd63c9281884a74207bc00e7b50"
-                },
-                {
-                  "sha": "ee0e654",
-                  "message": "rtpmidid: fix build with fmt 12",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-13T07:55:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/ee0e654a35c49a5e6ad83dc1575dadee5fd56247"
-                },
-                {
-                  "sha": "5d059ca",
-                  "message": "domoticz: backport the fixes since 2026.4",
-                  "author": "David Woodhouse",
-                  "date": "2026-12-13T07:53:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/5d059ca2c2b57f2a81cd098c36cd4c63f02254cb"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95546,
+            "stars": 95547,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-14T15:05:51Z",
@@ -5175,7 +5175,7 @@
             "stars": 78544,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-14T17:24:41Z",
+            "pushed_at": "2026-12-14T17:29:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5379,7 +5379,7 @@
             "stars": 18431,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-12-14T17:24:35Z",
+            "pushed_at": "2026-12-14T17:26:27Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
@@ -5447,7 +5447,7 @@
             "stars": 29665,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-14T17:24:24Z",
+            "pushed_at": "2026-12-14T17:26:15Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
