@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:30:59.915596Z",
+  "generated_at": "2026-12-14T17:36:24.086191Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-14T17:30:58Z",
+            "pushed_at": "2026-12-14T17:34:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,62 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "e91abc8",
+                  "message": "weechat: allow more relay ports",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-14T17:34:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/e91abc8b01ef375db6f3ed74b3c518430e573594"
+                },
+                {
+                  "sha": "2966746",
+                  "message": "python-pip: drop all patches",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-14T17:34:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/2966746b9cba00eb069d5f1cda9cbdb225e92981"
+                },
+                {
+                  "sha": "1ce10b7",
+                  "message": "python3-package.mk: allow keeping selected source files",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-14T17:34:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/1ce10b7c1e646375985d42d3385b3f9c0e1173ed"
+                },
+                {
+                  "sha": "44051a7",
+                  "message": "lua: build lua5.4 with TARGET_CC",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:33:56Z",
+                  "url": "https://github.com/openwrt/packages/commit/44051a70a7e7095686d8f0fbbb68a29dfffbb91d"
+                },
+                {
+                  "sha": "8a08f12",
+                  "message": "xdg-dbus-proxy: update to 0.1.9",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:33:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/8a08f12b279ffd828c5dacf13f952145397c2956"
+                },
+                {
+                  "sha": "73c0e41",
+                  "message": "ser2net: support optional 'host' parameter for proxy sections",
+                  "author": "Michael Heimpold",
+                  "date": "2026-12-14T17:32:54Z",
+                  "url": "https://github.com/openwrt/packages/commit/73c0e41d22519969956335ef2a97bbd406860780"
+                },
+                {
+                  "sha": "409c09c",
+                  "message": "syslog-ng: update to 4.13.1",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-14T17:32:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/409c09cb76e51f4753e691c949a85afe61855b3b"
+                },
+                {
+                  "sha": "5ac0a51",
+                  "message": "lcms2: update to 2.20",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-14T17:31:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/5ac0a5121d7ea0102d9505ec7b1e48c9ab6ff8f4"
+                },
+                {
                   "sha": "59d8ed9",
                   "message": "hiredis: update to 1.5.1",
                   "author": "Daniel Golle",
@@ -1997,62 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-14T17:15:06Z",
                   "url": "https://github.com/openwrt/packages/commit/225af1d2a5c706c48e7796aa0c380f103343a7e0"
-                },
-                {
-                  "sha": "3f21bcb",
-                  "message": "python-lxml: import all modules in test.sh",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-14T17:13:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/3f21bcb744d3cb02ed9df6eda26d5e1ef92d330a"
-                },
-                {
-                  "sha": "08cbea3",
-                  "message": "python-lxml: add missing python3-xml dependency",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-14T17:13:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/08cbea34bcfc6ad184d013cf5b5574f1efb84fb6"
-                },
-                {
-                  "sha": "565f1c0",
-                  "message": "hwdata: bump to 0.414",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-14T17:11:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/565f1c0bbae7f5ccb730106db7bc8ca892866920"
-                },
-                {
-                  "sha": "1529b86",
-                  "message": "csshnpd: bump to c1.2.2 release",
-                  "author": "Chris Swan",
-                  "date": "2026-12-14T17:11:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/1529b86738d1534524e67f93312a1dde95351953"
-                },
-                {
-                  "sha": "4e2639a",
-                  "message": "zlog: bump to 1.2.20",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-14T17:10:48Z",
-                  "url": "https://github.com/openwrt/packages/commit/4e2639ad6b597443df12e9c2bcb4c616fd2a9e4d"
-                },
-                {
-                  "sha": "38964b2",
-                  "message": "ddns-scripts: validate registered IP before assignment",
-                  "author": "Florian Eckert",
-                  "date": "2026-12-14T09:57:02Z",
-                  "url": "https://github.com/openwrt/packages/commit/38964b237e86f50b710b6784c883f0235d6435dd"
-                },
-                {
-                  "sha": "2cdd213",
-                  "message": "wireplumber: add new package",
-                  "author": "Mirko Vogt",
-                  "date": "2026-12-13T19:04:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/2cdd21341ffaff7d5c3f77776962ab0100c2267f"
-                },
-                {
-                  "sha": "b20f690",
-                  "message": "pipewire: add new package",
-                  "author": "Mirko Vogt",
-                  "date": "2026-12-13T19:04:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/b20f690f48b4773da45b0a8123e6d9890205d433"
                 }
               ]
             },
@@ -5107,7 +5107,7 @@
             "stars": 28110,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
-            "pushed_at": "2026-12-14T17:23:08Z",
+            "pushed_at": "2026-12-14T17:34:23Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/8519632?v=4",
             "owner": "henrygd"
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78544,
+            "stars": 78545,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-14T17:29:56Z",
@@ -5240,10 +5240,10 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68454,
+            "stars": 68455,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-12-14T15:25:09Z",
+            "pushed_at": "2026-12-14T17:35:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
@@ -5311,7 +5311,7 @@
             "stars": 81909,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-14T16:23:17Z",
+            "pushed_at": "2026-12-14T17:31:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
