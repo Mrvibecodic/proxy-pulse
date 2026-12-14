@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:42:22.552781Z",
+  "generated_at": "2026-12-14T15:47:43.313708Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36643,
+            "stars": 36644,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-12T09:46:44Z",
@@ -4863,12 +4863,21 @@
             "stars": 184,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-14T12:12:36Z",
+            "pushed_at": "2026-12-14T15:42:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.2.0",
+              "tag": "v8.2.0",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.2.0",
+              "published_at": "2026-12-14T15:42:54Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.2.0\r\n\r\nfix(service): keep Keenetic WAN in NDMS hook DNS RETURN\r\n- Exclude mode was seeding the LAN hint from the WAN exclude list, so FilterUplinkIfaces dropped eth3 from WANInterfaces and the hook baked WAN_IFS empty. Build the LAN hint from DetectLAN only, with DETECTED_WAN as fallback when live detect is empty.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v8.1.9",
               "tag": "v8.1.9",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v8.1.6\r\n\r\nfix(web): skip Compatible providers when grouping nodes\r\n- Mihomo mirrors each proxy-group as a Compatible provider. The Proxies tab treated those mirrors as sources, so a hand-written node showed under another group's name.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v8.1.5",
-              "tag": "v8.1.5",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.5",
-              "published_at": "2026-12-13T14:51:37Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v8.1.5\r\n\r\nfix(web): unpin auto proxy groups beyond Smart (#75)\r\n- Manual picks in url-test and fallback set fixed with no UI clear path. Expose unpin for non-Selector auto groups, clear fixed on group latency the Mihomo way, and mirror the control on Rules.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78542,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-14T15:41:34Z",
+            "pushed_at": "2026-12-14T15:45:09Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5379,7 +5379,7 @@
             "stars": 18432,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-12-14T15:42:18Z",
+            "pushed_at": "2026-12-14T15:43:26Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
