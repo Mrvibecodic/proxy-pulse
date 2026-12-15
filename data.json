@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:12:50.883754Z",
+  "generated_at": "2026-12-15T20:18:10.082316Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-15T16:52:46Z",
+            "pushed_at": "2026-12-15T20:16:16Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,13 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "35e7821",
+                  "message": "weechat: update to 4.10.6",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T19:28:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/35e782153083daa8e8fc8c3a603cd05c6d2a6693"
+                },
+                {
                   "sha": "c3b93a4",
                   "message": "haproxy: update to v3.0.32",
                   "author": "Josef Schlehofer",
@@ -3336,19 +3343,19 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-11-29T21:03:43Z",
                   "url": "https://github.com/openwrt/packages/commit/079b8812c32aa23f2f4855f896a46a0a1e928611"
-                },
-                {
-                  "sha": "b9a88d5",
-                  "message": "ddns-scripts: apply HTTPS settings to https:// URLs",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T09:38:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/b9a88d58c4caad01a76bc123710b5db209ea72c1"
                 }
               ]
             },
             {
               "name": "openwrt-25.12",
               "commits": [
+                {
+                  "sha": "5608f4d",
+                  "message": "weechat: update to 4.10.6",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T19:28:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/5608f4d6ada6f431788e06d14422cd7956dc5ad0"
+                },
                 {
                   "sha": "bcb94f0",
                   "message": "expat: update to 2.11.0",
@@ -3551,13 +3558,6 @@
                   "author": "Ivan Pavlov",
                   "date": "2026-12-06T16:53:40Z",
                   "url": "https://github.com/openwrt/packages/commit/1284362de8b4e7ef8f8e30e10b5dfdbae8fe8ba0"
-                },
-                {
-                  "sha": "063d213",
-                  "message": "xz: update to 5.8.4",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-06T16:53:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/063d21391ff484fd03c2041ee504cf0dbd8e2be0"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78560,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-15T20:12:36Z",
+            "pushed_at": "2026-12-15T20:15:27Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68381,
+            "stars": 68382,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-15T20:12:41Z",
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "81bd5c9",
-            "branch": "chaudum/lbac-fix-backport-3",
+            "sha": "973eb4a",
+            "branch": "chaudum/lbac-fix-backport-4",
             "date": "2026-12-14T07:14:57Z",
-            "url": "https://github.com/grafana/loki/commit/81bd5c9e7e20b1de23db5bd6c7bef094e9f8c3b1"
+            "url": "https://github.com/grafana/loki/commit/973eb4ad20974ba164a51fed936563584eb0747a"
           }
         }
       ]
