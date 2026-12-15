@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:50:02.083953Z",
+  "generated_at": "2026-12-15T16:55:23.207477Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-15T16:40:07Z",
+            "pushed_at": "2026-12-15T16:52:46Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,20 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "bcb94f0",
+                  "message": "expat: update to 2.11.0",
+                  "author": "Petr Štetiar",
+                  "date": "2026-12-15T16:52:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/bcb94f0fb160024b70c0ed41eb24683d79e86d8c"
+                },
+                {
+                  "sha": "00a427c",
+                  "message": "expat: update to 2.8.5",
+                  "author": "Andreas Redmer",
+                  "date": "2026-12-15T16:52:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/00a427cf0b00b5dc6220c827b1a91534aa6c1a61"
+                },
+                {
                   "sha": "1b5b465",
                   "message": "mosquitto: fix mosquitto package hash",
                   "author": "TeleostNaCl Dai",
@@ -3544,20 +3558,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-06T16:53:40Z",
                   "url": "https://github.com/openwrt/packages/commit/063d21391ff484fd03c2041ee504cf0dbd8e2be0"
-                },
-                {
-                  "sha": "db6ef8a",
-                  "message": "perl: update to 5.40.5",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-06T16:51:25Z",
-                  "url": "https://github.com/openwrt/packages/commit/db6ef8af8628958c6575263cdc0cd32db06030e8"
-                },
-                {
-                  "sha": "cc66d96",
-                  "message": "banip: flush conntrack entries of IPs blocked by the log monitor",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-06T15:50:58Z",
-                  "url": "https://github.com/openwrt/packages/commit/cc66d967323d021e246f09ca769981f6d0980733"
                 }
               ]
             },
@@ -5160,10 +5160,10 @@
             }
           ],
           "last_commit": {
-            "sha": "59dc7fc",
+            "sha": "eb7057b",
             "branch": "main",
-            "date": "2026-12-14T20:15:06Z",
-            "url": "https://github.com/henrygd/beszel/commit/59dc7fc900f869a4c5ee2c4d90ad93e59dd28a0d"
+            "date": "2026-12-14T15:21:35Z",
+            "url": "https://github.com/henrygd/beszel/commit/eb7057b0959bf8488a5e7cea709f7146297741c5"
           }
         },
         {
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78556,
+            "stars": 78557,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-15T16:49:53Z",
+            "pushed_at": "2026-12-15T16:51:14Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "0527e7f",
-            "branch": "main",
-            "date": "2026-12-14T10:25:22Z",
-            "url": "https://github.com/grafana/grafana/commit/0527e7f68be33b8e435df0ea4a2861753d2c949f"
+            "sha": "d1b1a3e",
+            "branch": "renovate/fast-json-patch-3.x",
+            "date": "2026-12-14T09:55:03Z",
+            "url": "https://github.com/grafana/grafana/commit/d1b1a3e78b0bcd903a9ee47e7ed5cb2536389808"
           }
         },
         {
@@ -5447,7 +5447,7 @@
             "stars": 29605,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-15T16:46:05Z",
+            "pushed_at": "2026-12-15T16:55:02Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
