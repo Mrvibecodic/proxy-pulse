@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:00:39.612085Z",
+  "generated_at": "2026-12-15T05:06:54.896213Z",
   "groups": [
     {
       "id": "cores",
@@ -910,7 +910,7 @@
             "stars": 8959,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
-            "pushed_at": "2026-12-14T14:31:57Z",
+            "pushed_at": "2026-12-15T05:04:47Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/220557208?v=4",
             "owner": "throneproj"
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29663,
+            "stars": 29662,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-15T02:11:16Z",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-15T05:00:59Z",
+            "pushed_at": "2026-12-15T05:04:25Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "967aa4a",
+                  "message": "btrfs-progs: add version check override",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T05:04:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/967aa4af3dcc600a79079f89bdaa7b43f5fe0d01"
+                },
+                {
+                  "sha": "71ce00a",
+                  "message": "btrfs-progs: use --disable-programs",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T05:04:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/71ce00a6d31d91658a1a271fe6e1d57d7f9937eb"
+                },
+                {
+                  "sha": "58e694a",
+                  "message": "btrfs-progs: do not export the symbols of the tools",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T05:04:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/58e694a515b87afeca0b8b28c5741fca98687d02"
+                },
+                {
+                  "sha": "367cbe3",
+                  "message": "btrfs-progs: drop unused dependencies",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T05:04:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/367cbe3e7a6967f429f71c6c72dbdf5eeccbfed3"
+                },
+                {
+                  "sha": "7b043f7",
+                  "message": "btrfs-progs: rebuild when the zstd option changes",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T05:04:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/7b043f7e108e800c10c11e5624c1f26d64ba8b9b"
+                },
+                {
+                  "sha": "3a33dba",
+                  "message": "btrfs-progs: update to 7.3",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T05:04:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/3a33dbaa19b0248eb554b5f57534d03c02453fa2"
+                },
+                {
                   "sha": "5cf1228",
                   "message": "tailscale: update to 1.106.5",
                   "author": "Josef Schlehofer",
@@ -2011,48 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-14T17:25:24Z",
                   "url": "https://github.com/openwrt/packages/commit/35a81e9423daa2af33381f09c120976967487778"
-                },
-                {
-                  "sha": "c0d2955",
-                  "message": "stlink: update to 1.9.0",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:24:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/c0d295517a37f188a0de1139084b379880da49cd"
-                },
-                {
-                  "sha": "c56c26e",
-                  "message": "libdeflate: update to 1.27",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:19:01Z",
-                  "url": "https://github.com/openwrt/packages/commit/c56c26ef9ce44a2e2aa6633e53b21a3fd99e5ec0"
-                },
-                {
-                  "sha": "51791ae",
-                  "message": "libevdev: update to 1.14.0",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:18:51Z",
-                  "url": "https://github.com/openwrt/packages/commit/51791ae92acc462102a66e6d712d37cdbec5eef7"
-                },
-                {
-                  "sha": "af39d29",
-                  "message": "libinput: update to 1.32.0",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:18:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/af39d298fbe84627f4517db89653787aa8540596"
-                },
-                {
-                  "sha": "88afb5c",
-                  "message": "libwacom: update to 2.20.1",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:18:22Z",
-                  "url": "https://github.com/openwrt/packages/commit/88afb5c210dbdfeab10956dc960ad8473b422d1a"
-                },
-                {
-                  "sha": "00aa713",
-                  "message": "oci-runtime-tools: update to 1.3.0.20261017",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:17:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/00aa7135d17035cae2fc7641c41e9ad40fbe19e5"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78549,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-15T05:01:24Z",
+            "pushed_at": "2026-12-15T05:06:58Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5432,10 +5432,10 @@
             }
           ],
           "last_commit": {
-            "sha": "7efaabe",
-            "branch": "issue-7146-labelscompressor-rotation",
-            "date": "2026-12-14T07:31:43Z",
-            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/7efaabeb0362434e961ee075e047920f30592dfe"
+            "sha": "a1175e7",
+            "branch": "master",
+            "date": "2026-12-14T08:47:56Z",
+            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/a1175e7bff22a9a000b8a11e04fd380471502e5f"
           }
         },
         {
