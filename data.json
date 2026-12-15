@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:55:20.322476Z",
+  "generated_at": "2026-12-15T05:00:39.612085Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4690,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-15T04:10:37Z",
+            "pushed_at": "2026-12-15T05:00:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "5cf1228",
+                  "message": "tailscale: update to 1.106.5",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-15T05:00:58Z",
+                  "url": "https://github.com/openwrt/packages/commit/5cf122828fe1d4e2c26c7bb74072e614f5470a54"
+                },
+                {
                   "sha": "aceb64b",
                   "message": "collectd: update to 5.12.2",
                   "author": "Hannu Nyman",
@@ -2046,13 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-14T17:17:06Z",
                   "url": "https://github.com/openwrt/packages/commit/00aa7135d17035cae2fc7641c41e9ad40fbe19e5"
-                },
-                {
-                  "sha": "4c304f5",
-                  "message": "libxmp: update to 4.7.4",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:16:45Z",
-                  "url": "https://github.com/openwrt/packages/commit/4c304f5c85b9c8acc46e0c11e16a5a9c5244a5fe"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78549,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-15T04:39:58Z",
+            "pushed_at": "2026-12-15T05:01:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "c34690e",
-            "branch": "main",
-            "date": "2026-12-14T09:05:42Z",
-            "url": "https://github.com/grafana/grafana/commit/c34690e58a0524a08283e066296e82135e4310f5"
+            "sha": "fc44584",
+            "branch": "ryan/secrets-sqlite-migration-tx",
+            "date": "2026-12-14T09:13:39Z",
+            "url": "https://github.com/grafana/grafana/commit/fc445844b7bae7bc9b242e3e4fe3975bb01a4311"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "6af59ed",
-            "branch": "main",
-            "date": "2026-12-14T08:35:40Z",
-            "url": "https://github.com/grafana/loki/commit/6af59ed045c0a4411a2a968a20c85c6f3088596e"
+            "sha": "d27142b",
+            "branch": "chaudum/lbac-fix-backport-9",
+            "date": "2026-12-14T09:13:34Z",
+            "url": "https://github.com/grafana/loki/commit/d27142b6c5f85754f273d761bdf130ebca385ddb"
           }
         }
       ]
