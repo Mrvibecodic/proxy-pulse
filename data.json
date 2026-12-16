@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:47:10.190089Z",
+  "generated_at": "2026-12-16T19:52:29.930024Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4692,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-16T19:22:48Z",
+            "pushed_at": "2026-12-16T19:51:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "0db4383",
+                  "message": "csshnpd: bump to c1.2.3 release",
+                  "author": "Chris Swan",
+                  "date": "2026-12-16T19:49:26Z",
+                  "url": "https://github.com/openwrt/packages/commit/0db4383fdf03e5fbf7a95127aa673b37d792ed44"
+                },
+                {
                   "sha": "8acecb6",
                   "message": "collectd: update to version 5.13.2",
                   "author": "Hannu Nyman",
@@ -2046,13 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-15T14:54:17Z",
                   "url": "https://github.com/openwrt/packages/commit/b5ff32b5a52a84e9a2ec8fa4a8410d2503f94e2f"
-                },
-                {
-                  "sha": "c09585f",
-                  "message": "weechat: update to 4.10.6",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-15T05:49:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/c09585ff96dd0334e9346bdb376c9128d730b5ab"
                 }
               ]
             },
@@ -3350,6 +3350,20 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "f805a3b",
+                  "message": "telegraf: update to 1.41.0",
+                  "author": "Niklas Thorild",
+                  "date": "2026-12-16T19:51:52Z",
+                  "url": "https://github.com/openwrt/packages/commit/f805a3b36ec613faac50f06254f7883c2ae2fad6"
+                },
+                {
+                  "sha": "447b5bb",
+                  "message": "csshnpd: bump to c1.2.2 release",
+                  "author": "Chris Swan",
+                  "date": "2026-12-16T19:51:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/447b5bbc78ed8609d998901e4a321a32d2da2e0e"
+                },
+                {
                   "sha": "3ba957f",
                   "message": "collectd: update to 5.12.3",
                   "author": "Hannu Nyman",
@@ -3544,20 +3558,6 @@
                   "author": "Ming Di Leom",
                   "date": "2026-12-08T16:56:10Z",
                   "url": "https://github.com/openwrt/packages/commit/9c3a7de8bf4fc89ca4f9222aae8a68b5e51d5f39"
-                },
-                {
-                  "sha": "090a1c7",
-                  "message": "uspot: update to Git HEAD (2026-11-29)",
-                  "author": "Thibaut VARÈNE",
-                  "date": "2026-12-08T13:56:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/090a1c77f2b53d00418c9ae11487df9ddcaba90f"
-                },
-                {
-                  "sha": "40d6f1d",
-                  "message": "banip: fix the log term handling of the log monitor",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-07T16:13:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/40d6f1daaf7f79ddf48f049cdcfc20c4b3e501a5"
                 }
               ]
             },
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78569,
+            "stars": 78570,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-16T19:44:56Z",
+            "pushed_at": "2026-12-16T19:51:28Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5296,10 +5296,10 @@
             }
           ],
           "last_commit": {
-            "sha": "2d35696",
-            "branch": "main",
-            "date": "2026-12-16T09:33:12Z",
-            "url": "https://github.com/prometheus/prometheus/commit/2d35696ae4754407aa0571de2f598e2d5f43ef7a"
+            "sha": "6390c4b",
+            "branch": "arve/info-search-docs",
+            "date": "2026-12-16T09:57:43Z",
+            "url": "https://github.com/prometheus/prometheus/commit/6390c4bd550bfc51e535e56cb350a36ea44230fb"
           }
         },
         {
@@ -5432,10 +5432,10 @@
             }
           ],
           "last_commit": {
-            "sha": "5650ee9",
-            "branch": "blockcache-s3-fifo",
-            "date": "2026-12-15T17:41:24Z",
-            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/5650ee9a4abe31e309f10e7375213f2811b08a73"
+            "sha": "72eaf92",
+            "branch": "vmrestore-parallel-part-downloads",
+            "date": "2026-12-15T12:31:11Z",
+            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/72eaf92112ec125c983f5522837b287e176704a4"
           }
         },
         {
@@ -5447,7 +5447,7 @@
             "stars": 29607,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-16T19:38:23Z",
+            "pushed_at": "2026-12-16T19:49:41Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
