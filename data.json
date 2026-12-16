@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:42:44.736758Z",
+  "generated_at": "2026-12-16T13:48:05.456545Z",
   "groups": [
     {
       "id": "cores",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "b2a1d1f",
-            "branch": "master",
-            "date": "2026-12-14T19:29:31Z",
-            "url": "https://github.com/openwrt/openwrt/commit/b2a1d1f628c0eb85e7e06a17483a895c190ccfe3"
+            "sha": "cf4388e",
+            "branch": "main",
+            "date": "2026-12-16T11:13:27Z",
+            "url": "https://github.com/openwrt/openwrt/commit/cf4388e7ff9ee43409cc588d55c5fe74b33e4923"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4693,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-16T11:56:54Z",
+            "pushed_at": "2026-12-16T13:47:37Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,62 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "d55724d",
+                  "message": "cargo-c: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:47:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/d55724d4e34fab8f5e3ccb26e934c51da250307d"
+                },
+                {
+                  "sha": "2adf78b",
+                  "message": "clamav: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:47:12Z",
+                  "url": "https://github.com/openwrt/packages/commit/2adf78bc82da9122c8fa01a9f3a8a59eb6c77b60"
+                },
+                {
+                  "sha": "3e9286e",
+                  "message": "procs: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:46:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/3e9286ed848887cec49b2c86176cdcb59ec67435"
+                },
+                {
+                  "sha": "e26a6ed",
+                  "message": "eza: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:46:29Z",
+                  "url": "https://github.com/openwrt/packages/commit/e26a6edfa09807e8dfca7bfed42758072cb607ac"
+                },
+                {
+                  "sha": "a32aa31",
+                  "message": "lsd: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:46:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/a32aa312ee63a80283c817098c53636ba4fc5ead"
+                },
+                {
+                  "sha": "3aa75fe",
+                  "message": "netavark: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:45:45Z",
+                  "url": "https://github.com/openwrt/packages/commit/3aa75fe3d0627d64a070eb45227a16730e1d7846"
+                },
+                {
+                  "sha": "4578347",
+                  "message": "aardvark-dns: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:45:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/4578347857025a54a812d164df55800ce642e4ad"
+                },
+                {
+                  "sha": "743dec7",
+                  "message": "yggdrasil-jumper: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-16T13:45:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/743dec768a8bcdd610831ff50b1aea1309542c03"
+                },
+                {
                   "sha": "61089c8",
                   "message": "shadow: bump to 4.20.4",
                   "author": "Roberto Andrei Bolda",
@@ -1997,62 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-15T05:04:25Z",
                   "url": "https://github.com/openwrt/packages/commit/3a33dbaa19b0248eb554b5f57534d03c02453fa2"
-                },
-                {
-                  "sha": "5cf1228",
-                  "message": "tailscale: update to 1.106.5",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-15T05:00:58Z",
-                  "url": "https://github.com/openwrt/packages/commit/5cf122828fe1d4e2c26c7bb74072e614f5470a54"
-                },
-                {
-                  "sha": "aceb64b",
-                  "message": "collectd: update to 5.12.2",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-15T04:10:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/aceb64b9aeddc797ceef77ed188f2bfd6fe57c7a"
-                },
-                {
-                  "sha": "81fa527",
-                  "message": "banip: release 2.0.0",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-14T19:18:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/81fa527d63440867c65a8ab7508ea758a835757f"
-                },
-                {
-                  "sha": "e91abc8",
-                  "message": "weechat: allow more relay ports",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-14T17:34:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/e91abc8b01ef375db6f3ed74b3c518430e573594"
-                },
-                {
-                  "sha": "2966746",
-                  "message": "python-pip: drop all patches",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-14T17:34:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/2966746b9cba00eb069d5f1cda9cbdb225e92981"
-                },
-                {
-                  "sha": "1ce10b7",
-                  "message": "python3-package.mk: allow keeping selected source files",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-14T17:34:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/1ce10b7c1e646375985d42d3385b3f9c0e1173ed"
-                },
-                {
-                  "sha": "44051a7",
-                  "message": "lua: build lua5.4 with TARGET_CC",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:33:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/44051a70a7e7095686d8f0fbbb68a29dfffbb91d"
-                },
-                {
-                  "sha": "8a08f12",
-                  "message": "xdg-dbus-proxy: update to 0.1.9",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-14T17:33:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/8a08f12b279ffd828c5dacf13f952145397c2956"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78567,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-16T13:37:43Z",
+            "pushed_at": "2026-12-16T13:43:26Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "01126ea",
-            "branch": "main",
-            "date": "2026-12-15T15:34:17Z",
-            "url": "https://github.com/grafana/grafana/commit/01126eab0246aee69c1edca0213220bb306ed8cb"
+            "sha": "df3f7c2",
+            "branch": "duologic/team-overview",
+            "date": "2026-12-16T12:37:39Z",
+            "url": "https://github.com/grafana/grafana/commit/df3f7c2c292ac93340096c4ff59a3eb1da6490c4"
           }
         },
         {
@@ -5243,7 +5243,7 @@
             "stars": 68391,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-12-16T13:31:48Z",
+            "pushed_at": "2026-12-16T13:45:33Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "068d5af",
-            "branch": "kakfa-require-delayed-attribute-expansion",
-            "date": "2026-12-16T07:04:16Z",
-            "url": "https://github.com/grafana/loki/commit/068d5af009e22fd1f3b1335922b76ebde43f2e5e"
+            "sha": "68c04b4",
+            "branch": "deps-update/main-go.opentelemetry.iocontribinstrumentationnethttphttptraceotelhttptrace",
+            "date": "2026-12-15T00:06:33Z",
+            "url": "https://github.com/grafana/loki/commit/68c04b4ab2c153ebfa157236a29ad67a030b67ec"
           }
         }
       ]
