@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:46:28.937606Z",
+  "generated_at": "2026-12-17T16:51:51.215679Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36744,
+            "stars": 36745,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-16T13:57:30Z",
@@ -3135,6 +3135,20 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "b6e6560",
+                  "message": "mosquitto: adjust to upstream re-release of 2.0.23",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-17T16:51:23Z",
+                  "url": "https://github.com/openwrt/packages/commit/b6e656001711acb08d41db5e857c7e012b396a3a"
+                },
+                {
+                  "sha": "0e36f19",
+                  "message": "mosquitto: fix mosquitto package hash",
+                  "author": "TeleostNaCl Dai",
+                  "date": "2026-12-17T16:51:11Z",
+                  "url": "https://github.com/openwrt/packages/commit/0e36f1919c908754aab3b2654d0dd5be6f271460"
+                },
+                {
                   "sha": "35e7821",
                   "message": "weechat: update to 4.10.6",
                   "author": "Josef Schlehofer",
@@ -3329,20 +3343,6 @@
                   "author": "Hirokazu MORIKAWA",
                   "date": "2026-12-06T16:50:54Z",
                   "url": "https://github.com/openwrt/packages/commit/40fc658635f4b602e273f39d4a4cc0a0d3e591b0"
-                },
-                {
-                  "sha": "8173e5f",
-                  "message": "c-ares: bump to 1.34.8",
-                  "author": "Karen Khachatryan",
-                  "date": "2026-12-06T16:50:54Z",
-                  "url": "https://github.com/openwrt/packages/commit/8173e5f6b5e3ae25dae0278d6059a1133590ced6"
-                },
-                {
-                  "sha": "079b881",
-                  "message": "weechat: update to 4.10.5",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-11-29T21:03:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/079b8812c32aa23f2f4855f896a46a0a1e928611"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78588,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-17T16:46:33Z",
+            "pushed_at": "2026-12-17T16:51:55Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "a980dff",
+            "sha": "485aad5",
             "branch": "main",
-            "date": "2026-12-17T14:29:33Z",
-            "url": "https://github.com/grafana/grafana/commit/a980dff42083f3e150190336dd1951f7af2266e3"
+            "date": "2026-12-17T10:02:26Z",
+            "url": "https://github.com/grafana/grafana/commit/485aad5c5c2b446c6dfae1bd4718e6c43f30415d"
           }
         },
         {
