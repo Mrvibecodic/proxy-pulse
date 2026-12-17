@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:11:14.036094Z",
+  "generated_at": "2026-12-17T14:16:33.910370Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43539,
+            "stars": 43540,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-16T23:51:41Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-17T08:24:42Z",
+            "pushed_at": "2026-12-17T14:16:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "794b319",
+                  "message": "csshnpd: bump to c1.2.3 release",
+                  "author": "Chris Swan",
+                  "date": "2026-12-17T14:16:23Z",
+                  "url": "https://github.com/openwrt/packages/commit/794b319999f48c8f33bacee79a76bb62ff1dc6fe"
+                },
+                {
                   "sha": "eea195a",
                   "message": "travelmate: fix per-uplink vpn setting in vpn handler",
                   "author": "Dirk Brenken",
@@ -3551,13 +3558,6 @@
                   "author": "Sander van Deijck",
                   "date": "2026-12-09T07:02:22Z",
                   "url": "https://github.com/openwrt/packages/commit/f7b1b40e50f8d852d4f113182d8fcf8080239dac"
-                },
-                {
-                  "sha": "e3d8a5a",
-                  "message": "ovpn-dco: update to 7.3.0.2026111400",
-                  "author": "Sander van Deijck",
-                  "date": "2026-12-09T07:02:22Z",
-                  "url": "https://github.com/openwrt/packages/commit/e3d8a5ae9f4edb1dc96a5b11464550f422de5b4a"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78587,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-17T14:04:12Z",
+            "pushed_at": "2026-12-17T14:14:41Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5311,7 +5311,7 @@
             "stars": 81942,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-17T13:32:43Z",
+            "pushed_at": "2026-12-17T14:13:30Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5379,7 +5379,7 @@
             "stars": 18372,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
-            "pushed_at": "2026-12-17T14:08:12Z",
+            "pushed_at": "2026-12-17T14:13:46Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43720803?v=4",
             "owner": "VictoriaMetrics"
@@ -5667,12 +5667,21 @@
             "stars": 105,
             "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware",
             "default_branch": "main",
-            "pushed_at": "2026-12-17T12:58:12Z",
+            "pushed_at": "2026-12-17T14:11:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/288334443?v=4",
             "owner": "Mrvibecodic"
           },
           "releases": [
+            {
+              "name": "v1.14.7",
+              "tag": "v1.14.7",
+              "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware/releases/tag/v1.14.7",
+              "published_at": "2026-12-17T14:12:05Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "Патч: проверка состояния Docker-контейнера проходит через nginx и PHP-FPM.\n\n**🐛 Исправлено**\n- Docker: контейнер считался `healthy`, даже если nginx перестал отвечать, — проверялся только порт PHP-FPM. Теперь проверка идёт HTTP-запросом через nginx и PHP-FPM. Она работает на внутреннем порту контейнера и снаружи недоступна, а зависшая панель на статус не влияет. Спасибо @Leonid-Perkin (#14).\n\n**⬆️ Обновление**\n```\ndocker compose pull \u0026\u0026 docker compose up -d\n```\nили вкладка «Обновление» в админке, для файловой установки — `git fetch \u0026\u0026 git reset --hard v1.14.7` (изменения касаются только Docker-образа). Миграций базы нет, новых прав API-токена нет."
+            },
             {
               "name": "v1.14.6",
               "tag": "v1.14.6",
@@ -5708,15 +5717,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "Патч: плитка «Онлайн сейчас» во вкладке «Пользователи», в карточке пользователя — трафик за сегодня.\n\n**✨ Добавлено**\n- «Пользователи»: плитка «Онлайн сейчас» — сколько пользователей подключались за последние 5 минут, те же, у кого в колонке «Онлайн» зелёная точка. Нажатие оставляет в списке только их. Считается на момент загрузки страницы: если она открыта дольше минуты, подпись показывает, на какое время данные. Плиток стало семь: на узком экране — в два ряда, на телефоне «Всего» во всю ширину.\n- Карточка пользователя, вкладка «Трафик»: группа «Сегодня» — трафик за текущие сутки в сравнении с обычным днём, сколько прошло от суток, остаток до лимита и раскладка по серверам. Сутки — по UTC, как у панели; в заголовке видно, какие это часы по местному времени. Если сутки сменились после открытия карточки, группа предупредит.\n\n**⬆️ Обновление**\n```\ndocker compose pull \u0026\u0026 docker compose up -d\n```\nили вкладка «Обновление» в админке, для файловой установки — `git fetch \u0026\u0026 git reset --hard v1.14.3`. Миграций базы нет, новых прав API-токена нет. При откате на v1.14.2 плитка и группа «Сегодня» пропадут, данные не затрагиваются."
-            },
-            {
-              "name": "v1.14.2",
-              "tag": "v1.14.2",
-              "url": "https://github.com/Mrvibecodic/remnawave-subscription-middleware/releases/tag/v1.14.2",
-              "published_at": "2026-11-23T14:42:43Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "Патч: вторая подписка, отданная обычным списком ссылок, теперь попадает в выдачу со ссылками.\n\n**🐛 Исправлено**\n- Слияние подписок: если вторая подписка отдаёт ссылки обычным текстом (по одной `vless://`, `hysteria2://` и т.п. на строку), а не base64, её серверы не попадали в выдачу со ссылками (base64 — v2rayN, v2rayNG и другие такие клиенты), хотя «Лог запросов» показывал «+N слита». Теперь сливаются оба вида, в том числе с переводами строк Windows и BOM в начале ответа. Выдача Clash, sing-box и Xray JSON не менялась. #10\n- Слияние подписок: из второй подписки в выдачу со ссылками попадают только строки, которые начинаются со схемы (`vless://`, `trojan://` и т.п.). Служебная строка вроде `#support-url: …` больше не уходит клиенту как сервер, а страница вместо подписки (HTML, Clash YAML, текст «Moved to …») ничего не добавляет.\n\n**⬆️ Обновление**\n```\ndocker compose pull \u0026\u0026 docker compose up -d\n```\nили вкладка «Обновление» в админке, для файловой установки — `git fetch \u0026\u0026 git reset --hard v1.14.2`. Миграций базы нет, новых прав API-токена нет. При откате на v1.14.1 вторая подписка обычным текстом снова перестанет попадать в выдачу со ссылками."
             }
           ],
           "last_commit": {
