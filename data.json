@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:44:34.012747Z",
+  "generated_at": "2026-12-17T01:49:54.324582Z",
   "groups": [
     {
       "id": "cores",
@@ -5175,7 +5175,7 @@
             "stars": 78570,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-17T01:43:11Z",
+            "pushed_at": "2026-12-17T01:46:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "5213672",
-            "branch": "idastambuk/remove-mobile-edit-deprecation-toggle-be",
-            "date": "2026-12-15T15:11:20Z",
-            "url": "https://github.com/grafana/grafana/commit/52136729e72daabf486c517dbc46a4316e63f365"
+            "sha": "8464367",
+            "branch": "drew08t/geomap-bundle-lightweight-map",
+            "date": "2026-12-16T23:23:19Z",
+            "url": "https://github.com/grafana/grafana/commit/8464367cb374b2f8159ed25353d29644436f0de5"
           }
         },
         {
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 81933,
+            "stars": 81934,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-17T00:11:33Z",
@@ -5939,12 +5939,21 @@
             "stars": 117,
             "url": "https://github.com/syvlech/remnawave-limiter",
             "default_branch": "master",
-            "pushed_at": "2026-12-17T01:43:24Z",
+            "pushed_at": "2026-12-17T01:47:23Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/69968834?v=4",
             "owner": "syvlech"
           },
           "releases": [
+            {
+              "name": "5.3.1: IPv6 address forms, /64 grouping and Telegram ID in alerts",
+              "tag": "5.3.1",
+              "url": "https://github.com/syvlech/remnawave-limiter/releases/tag/5.3.1",
+              "published_at": "2026-12-17T01:47:23Z",
+              "prerelease": false,
+              "author": "syvlech",
+              "body": "### ⚠️ Перед обновлением\r\n\r\n- **Счёт устройств для IPv6 может уменьшиться.** Один адрес в формах `addr`, `[addr]` и `[addr]:port` теперь считается одним устройством. При `ASN_GROUPING=true` IPv6-адреса без провайдера группируются по подсети /64, а не по одному. Новых настроек нет, поведение меняется сразу после обновления.\r\n- **IP в алертах и webhook приходят в канонической форме**: без квадратных скобок и порта (`2001:db8::1`, а не `[2001:db8::1]:443`). Если ваш обработчик webhook разбирает адрес в скобках, проверьте его.\r\n- Новых ключей Redis и scope токена панели нет.\r\n\r\n### ✨ Новое\r\n\r\n- **✈️ Telegram ID в алертах.** В блоке данных пользователя появилась строка с его Telegram ID, если он задан в панели.\r\n- **📚 Документация переехала в [Wiki](https://github.com/syvlech/remnawave-limiter/wiki)** на трёх языках: установка, конфигурация, режимы, бот, webhook, мониторинг трафика, общий HWID, связанные подписки и частые вопросы. README сокращены до описания, возможностей и быстрого старта.\r\n\r\n### 🐛 Исправления\r\n\r\n- **Один IPv6-адрес в разных формах** (`2001:db8::1`, `[2001:db8::1]`, `[2001:db8::1]:443`) больше не считается за два или три устройства и не даёт ложного превышения лимита (@trierescrisori, #15).\r\n- **IPv6 без провайдера при `ASN_GROUPING`.** Адреса из одной /64 считаются одной группой: у клиента адрес внутри своей подсети часто меняется (privacy extensions), и раньше каждый такой адрес был отдельной группой. IPv4 без провайдера по-прежнему считается отдельной группой.\r\n- **Карточка запросов подписки.** Адрес запроса в форме `addr:port` или `[addr]:port` теперь приводится к обычному виду: провайдер определяется, а строки одного адреса склеиваются.\r\n- **Белый список IP и группировка по подсетям** узнают адрес в скобках или с портом.\r\n\r\n### 🔧 Прочее\r\n\r\n- Зависимости: `go-telegram/bot` 1.32.0, `maxminddb-golang` 2.10.0, Go 1.27.5, образы `alpine` 3.25 и `valkey` 9.2.\r\n- CI: `wiki/` публикуется в GitHub Wiki при каждом пуше в `master`.\r\n- Логотип проекта в README.\r\n\r\n**Full Changelog**: https://github.com/syvlech/remnawave-limiter/compare/5.3.0...5.3.1\r\n\r\n---\r\n\r\n\u003cdetails\u003e\r\n\u003csummary\u003eEnglish\u003c/summary\u003e\r\n\r\n### ⚠️ Before upgrading\r\n\r\n- **The device count for IPv6 may go down.** One address in the forms `addr`, `[addr]` and `[addr]:port` now counts as one device. With `ASN_GROUPING=true`, IPv6 addresses without a provider are grouped by their /64 subnet instead of one by one. There are no new settings: the behavior changes right after the upgrade.\r\n- **IPs in alerts and webhooks come in canonical form**: no square brackets and no port (`2001:db8::1`, not `[2001:db8::1]:443`). If your webhook handler parses a bracketed address, check it.\r\n- No new Redis keys or panel token scopes.\r\n\r\n### ✨ New\r\n\r\n- **✈️ Telegram ID in alerts.** The user block now has a row with the user's Telegram ID when it is set in the panel.\r\n- **📚 The docs moved to the [Wiki](https://github.com/syvlech/remnawave-limiter/wiki)** in three languages: installation, configuration, modes, the bot, webhook, traffic monitoring, shared HWID, linked subscriptions and FAQ. The READMEs are cut down to a description, features and a quick start.\r\n\r\n### 🐛 Fixes\r\n\r\n- **One IPv6 address in different forms** (`2001:db8::1`, `[2001:db8::1]`, `[2001:db8::1]:443`) no longer counts as two or three devices and no longer causes a false limit violation (@trierescrisori, #15).\r\n- **IPv6 without a provider under `ASN_GROUPING`.** Addresses from one /64 count as one group: a client's address often changes inside its own subnet (privacy extensions), and each such address used to be a separate group. An IPv4 address without a provider still counts as its own group.\r\n- **Subscription request card.** A request address in the form `addr:port` or `[addr]:port` is now brought to the plain form, so the provider is found and rows of the same address are merged.\r\n- **The IP whitelist and subnet grouping** recognize an address in brackets or with a port.\r\n\r\n### 🔧 Other\r\n\r\n- Dependencies: `go-telegram/bot` 1.32.0, `maxminddb-golang` 2.10.0, Go 1.27.5, `alpine` 3.25 and `valkey` 9.2 images.\r\n- CI: `wiki/` is published to the GitHub Wiki on every push to `master`.\r\n- A project logo in the README.\r\n\r\n\u003c/details\u003e\r\n\r\n\u003cdetails\u003e\r\n\u003csummary\u003e中文\u003c/summary\u003e\r\n\r\n### ⚠️ 升级前须知\r\n\r\n- **IPv6 的设备计数可能减少**：同一地址的 `addr`、`[addr]` 和 `[addr]:port` 三种形式现在计为一台设备。开启 `ASN_GROUPING=true` 时，无服务商的 IPv6 地址按 /64 子网分组，而不再逐个计数。没有新增设置，升级后立即生效。\r\n- **告警和 webhook 中的 IP 采用规范形式**：不带方括号和端口（`2001:db8::1`，而不是 `[2001:db8::1]:443`）。如果你的 webhook 处理程序会解析带方括号的地址，请检查。\r\n- 没有新的 Redis 键，也不需要新的面板令牌权限。\r\n\r\n### ✨ 新功能\r\n\r\n- **✈️ 告警中显示 Telegram ID**：用户信息中新增一行，显示面板中设置的 Telegram ID。\r\n- **📚 文档已迁移到 [Wiki](https://github.com/syvlech/remnawave-limiter/wiki)**，提供三种语言：安装、配置、模式、机器人、webhook、流量监控、共用 HWID、关联订阅和常见问题。README 精简为简介、功能和快速开始。\r\n\r\n### 🐛 修复\r\n\r\n- **同一 IPv6 地址的不同形式**（`2001:db8::1`、`[2001:db8::1]`、`[2001:db8::1]:443`）不再被计为两三台设备，也不再误报超限（@trierescrisori，#15）。\r\n- **`ASN_GROUPING` 下无服务商的 IPv6**：同一 /64 内的地址计为一个分组。客户端地址常在自己的子网内变化（隐私扩展），以前每个这样的地址都是独立分组。无服务商的 IPv4 地址仍各自计为一个分组。\r\n- **订阅请求卡片**：`addr:port` 或 `[addr]:port` 形式的请求地址现在会转换为普通形式，可以正确识别服务商，同一地址的多行也会合并。\r\n- **IP 白名单和子网分组**可以识别带方括号或端口的地址。\r\n\r\n### 🔧 其他\r\n\r\n- 依赖：`go-telegram/bot` 1.32.0、`maxminddb-golang` 2.10.0、Go 1.27.5，镜像 `alpine` 3.25 和 `valkey` 9.2。\r\n- CI：每次推送到 `master` 时将 `wiki/` 发布到 GitHub Wiki。\r\n- README 中新增项目标志。\r\n\r\n\u003c/details\u003e"
+            },
             {
               "name": "5.3.0: shared-HWID action modes and linked subscription group ban",
               "tag": "5.3.0",
@@ -5980,15 +5989,6 @@
               "prerelease": false,
               "author": "syvlech",
               "body": "### ⚠️ Перед обновлением\r\n\r\n- **Новые значения по умолчанию** (только для параметров, которых нет в `.env` и в боте; в `.env.example` они уже такие): `CHECK_INTERVAL` 30 → 60, `ACTIVE_IP_WINDOW` 300 → 120, `VIOLATION_THRESHOLD` 1 → 3, `AUTO_DISABLE_DURATION` 0 → 15, `DAILY_REPORT` → true, `DAILY_REPORT_TIME` 09:00 → 21:00.\r\n- **Мониторинг трафика и проверка обновлений включены по умолчанию.** Для трафика нужен scope `bandwidth-stats:node-usage`, для признаков раздачи — `users:subscription-request-history` и `hwid-user-devices:list-by-user`. Все необязательны: без них лимитер один раз предупредит в логе.\r\n- **Логи на языке `LANGUAGE`.** Алерты по тексту логов переведите на структурные поля.\r\n- **Строже проверка конфига:** запуск останавливается при ошибке в `.env`, при сбое чтения настроек бота из Redis и при невалидных значениях. `.env` читается только при старте.\r\n- **Редиректы 301/302 на POST** к панели и webhook больше не выполняются.\r\n- **Valkey 9.1** в `docker-compose.yml`. Лимитер работает и с 8.1, но с тем же томом на 8.1 уже не откатиться.\r\n\r\n### ✨ Новое\r\n\r\n- **📈 Мониторинг трафика.** Алерт, когда суточный трафик в 10 раз выше личной нормы пользователя и не меньше 150 ГБ, или когда 5 из 7 суток трафик от 200 ГБ. Только уведомляет, никого не отключает. Один запрос к панели раз в 30 минут при любом числе подписок. Пороги — в `/settings` → «📈 Трафик».\r\n- **🔎 Признаки раздачи в алертах:** запросы подписки по IP и приложениям и HWID-устройства пользователя.\r\n- **🇨🇳 Китайский язык** (`LANGUAGE=zh`), логи и ошибки переведены на все три языка. Спасибо @avsba001.\r\n- **🆕 Проверка обновлений:** раз в сутки, о каждой новой версии сообщает один раз.\r\n- **📊 Ежедневный отчёт:** раздел «Постоянно высокий трафик».\r\n- **🚀 Стартовое сообщение:** дата сборки базы MaxMind и кнопка ⭐ на GitHub.\r\n\r\n### 🐞 Главные исправления\r\n\r\n- Пользователь мог остаться отключённым навсегда: таймер восстановления терялся при остановке процесса или включал обратно отключённого навсегда.\r\n- Сбой Redis или API выглядел как успешная проверка, `/healthz` отвечал `ok`.\r\n- Алерты и отключения повторялись каждый цикл при ошибке записи в Redis или пока IP отключённого оставались в окне.\r\n- Пароли из URL больше не попадают в лог.\r\n- `/settings`: огромные значения роняли цикл; в группе число одного админа могло примениться к настройке другого.\r\n- `REMNAWAVE_HEADERS` не режет User-Agent, `Retry-After` соблюдается, нет дублей задач опроса нод.\r\n- База MaxMind не обновлялась при частых перезапусках.\r\n\r\nОбновлены зависимости, образ arm64 собирается без QEMU, в CI добавлены тесты.\r\n\r\n**Full Changelog**: https://github.com/syvlech/remnawave-limiter/compare/4.5.0...5.0.0\r\n\r\n---\r\n\r\n\u003cdetails\u003e\r\n\u003csummary\u003eEnglish\u003c/summary\u003e\r\n\r\n### ⚠️ Before upgrading\r\n\r\n- **New defaults** (only for settings set neither in `.env` nor in the bot; `.env.example` already has them): `CHECK_INTERVAL` 30 → 60, `ACTIVE_IP_WINDOW` 300 → 120, `VIOLATION_THRESHOLD` 1 → 3, `AUTO_DISABLE_DURATION` 0 → 15, `DAILY_REPORT` → true, `DAILY_REPORT_TIME` 09:00 → 21:00.\r\n- **Traffic monitoring and the update check are on by default.** Traffic needs the `bandwidth-stats:node-usage` scope, sharing signs need `users:subscription-request-history` and `hwid-user-devices:list-by-user`. All optional: without them the limiter logs one warning.\r\n- **Logs use the `LANGUAGE` language.** Switch alerts on log text to structured fields.\r\n- **Stricter config checks:** startup stops on a broken `.env`, on a failure to read bot settings from Redis and on invalid values. `.env` is read only at startup.\r\n- **301/302 redirects on POST** to the panel and the webhook are no longer followed.\r\n- **Valkey 9.1** in `docker-compose.yml`. The limiter also works with 8.1, but the same volume cannot go back to 8.1.\r\n\r\n### ✨ New\r\n\r\n- **📈 Traffic monitoring.** An alert when a user's daily traffic is 10× their own usual volume and at least 150 GB, or 200 GB or more on 5 of 7 days. It only notifies and never disables anyone. One panel request every 30 minutes regardless of the number of subscriptions. Thresholds are in `/settings` → \"📈 Traffic\".\r\n- **🔎 Signs of sharing in alerts:** subscription requests by IP and app, and the user's HWID devices.\r\n- **🇨🇳 Chinese** (`LANGUAGE=zh`); logs and errors are translated into all three languages. Thanks to @avsba001.\r\n- **🆕 Update check:** once a day, each new version is announced once.\r\n- **📊 Daily report:** a \"Persistently high traffic\" section.\r\n- **🚀 Startup message:** the MaxMind database build date and a ⭐ GitHub button.\r\n\r\n### 🐞 Main fixes\r\n\r\n- A user could stay disabled forever: the restore timer was lost when the process stopped, or re-enabled a user disabled permanently.\r\n- A Redis or API failure looked like a successful check, and `/healthz` answered `ok`.\r\n- Alerts and disables repeated every cycle on a Redis write error or while a disabled user's IPs stayed in the window.\r\n- Passwords from URLs no longer reach the log.\r\n- `/settings`: huge values crashed the loop; in a group, one admin's number could be applied to another admin's setting.\r\n- `REMNAWAVE_HEADERS` no longer cuts the User-Agent, `Retry-After` is respected, no duplicate node polling jobs.\r\n- The MaxMind database was not updated with frequent restarts.\r\n\r\nDependencies updated, the arm64 image is built without QEMU, tests added to CI.\r\n\r\n\u003c/details\u003e\r\n\r\n\u003cdetails\u003e\r\n\u003csummary\u003e中文\u003c/summary\u003e\r\n\r\n### ⚠️ 升级前须知\r\n\r\n- **新的默认值**（仅影响 `.env` 和机器人中都未设置的参数；`.env.example` 中已是这些值）：`CHECK_INTERVAL` 30 → 60，`ACTIVE_IP_WINDOW` 300 → 120，`VIOLATION_THRESHOLD` 1 → 3，`AUTO_DISABLE_DURATION` 0 → 15，`DAILY_REPORT` → true，`DAILY_REPORT_TIME` 09:00 → 21:00。\r\n- **流量监控和更新检查默认开启**。流量监控需要 `bandwidth-stats:node-usage` 权限，共享迹象需要 `users:subscription-request-history` 和 `hwid-user-devices:list-by-user`。均为可选：缺少时限制器只在日志中警告一次。\r\n- **日志使用 `LANGUAGE` 指定的语言**。按日志文本匹配的告警请改为匹配结构化字段。\r\n- **配置校验更严格**：`.env` 有错误、无法从 Redis 读取机器人设置或参数值无效时，启动会失败。`.env` 只在启动时读取。\r\n- **POST 请求不再跟随 301/302 重定向**，包括面板和 webhook。\r\n- `docker-compose.yml` 改用 **Valkey 9.1**。限制器也"
-            },
-            {
-              "name": "4.5.0",
-              "tag": "4.5.0",
-              "url": "https://github.com/syvlech/remnawave-limiter/releases/tag/4.5.0",
-              "published_at": "2026-11-02T21:13:25Z",
-              "prerelease": false,
-              "author": "syvlech",
-              "body": "## What's Changed\r\n* dependency update\r\n\r\n* fix(telegram): request callback_query in getUpdates allowed_updates by @smediainfo in https://github.com/syvlech/remnawave-limiter/pull/10\r\n\r\n## New Contributors\r\n* @smediainfo made their first contribution in https://github.com/syvlech/remnawave-limiter/pull/10\r\n\r\n**Full Changelog**: https://github.com/syvlech/remnawave-limiter/compare/4.4.0...4.5.0"
             }
           ],
           "last_commit": {
