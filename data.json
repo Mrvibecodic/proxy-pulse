@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:02:59.715276Z",
+  "generated_at": "2026-12-17T21:08:21.337129Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-17T19:42:51Z",
+            "pushed_at": "2026-12-17T21:04:18Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,55 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "48ff0e0",
+                  "message": "darkstat: add version test override",
+                  "author": "Paul Doran",
+                  "date": "2026-12-17T21:04:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/48ff0e09cb003bd1a7a8af649d58ad7bd595d6a2"
+                },
+                {
+                  "sha": "ffc60c7",
+                  "message": "darkstat: refresh 100-do-not-use-NI_IDN.patch",
+                  "author": "Paul Doran",
+                  "date": "2026-12-17T21:04:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/ffc60c7484b484fc7a946b9732264e35d2c47bcc"
+                },
+                {
+                  "sha": "163ffa3",
+                  "message": "darkstat: remove 101-allow-multiple-local-interfaces.patch",
+                  "author": "Paul Doran",
+                  "date": "2026-12-17T21:04:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/163ffa3673c779b764ca3b45cdfc679c1294af20"
+                },
+                {
+                  "sha": "8138339",
+                  "message": "darkstat: bump to 3.0.722, replace maintainer",
+                  "author": "Paul Doran",
+                  "date": "2026-12-17T21:04:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/813833998a59c22492af9562982bca1bcb50b734"
+                },
+                {
+                  "sha": "29fdc74",
+                  "message": "darkstat: fix chroot directory permissions",
+                  "author": "Paul Doran",
+                  "date": "2026-12-17T21:04:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/29fdc7457c87b3999c011f0b04988b0ed03d992f"
+                },
+                {
+                  "sha": "08d2362",
+                  "message": "darkstat: add missing hosts_keep and ports_max options",
+                  "author": "Paul Doran",
+                  "date": "2026-12-17T21:04:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/08d23627f743595fcbba63dcff9fe3bcc03f21d5"
+                },
+                {
+                  "sha": "d40dc12",
+                  "message": "darkstat: uncomment export, import, and daylog file options",
+                  "author": "Paul Doran",
+                  "date": "2026-12-17T21:04:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/d40dc128533e5d07a6a39c2b77e3c6f52917a9b6"
+                },
+                {
                   "sha": "aa43fc8",
                   "message": "mstflint: update to 4.38.1-1",
                   "author": "Til Kaiser",
@@ -2004,55 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-16T13:45:18Z",
                   "url": "https://github.com/openwrt/packages/commit/743dec768a8bcdd610831ff50b1aea1309542c03"
-                },
-                {
-                  "sha": "61089c8",
-                  "message": "shadow: bump to 4.20.4",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-16T11:56:54Z",
-                  "url": "https://github.com/openwrt/packages/commit/61089c8c2994f9eddfc8bfd2e982e4dd03580b61"
-                },
-                {
-                  "sha": "7068835",
-                  "message": "augeas: drop package",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-16T09:04:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/7068835a15e3e1b75fac3d7327416cd3ee22cc1b"
-                },
-                {
-                  "sha": "eaaaffa",
-                  "message": "python-augeas: drop package",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-16T09:04:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/eaaaffaf3a4b9d03044eca1a46101f424cc8b6db"
-                },
-                {
-                  "sha": "29bbd04",
-                  "message": "modemmanager: add PKG_CONFIG_DEPENDS",
-                  "author": "Christian Korber",
-                  "date": "2026-12-16T08:27:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/29bbd049c379b5078fa2b1e957fefac09477656a"
-                },
-                {
-                  "sha": "2404ffb",
-                  "message": "collectd: update to 5.12.3",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-15T21:00:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/2404ffb92ef3bc0aee45b434369a4a686f2a3af4"
-                },
-                {
-                  "sha": "ac7a53f",
-                  "message": "expat: update to 2.11.0",
-                  "author": "Petr Štetiar",
-                  "date": "2026-12-15T16:40:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/ac7a53fc679d98bc5f8ccfcb838ede0b772d63e0"
-                },
-                {
-                  "sha": "ffb7cf8",
-                  "message": "telegraf: update to 1.41.0",
-                  "author": "Niklas Thorild",
-                  "date": "2026-12-15T15:10:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/ffb7cf8b14037238e6701ef30bb875bba298ff79"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95670,
+            "stars": 95671,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-17T00:04:30Z",
@@ -5175,7 +5175,7 @@
             "stars": 78592,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-17T20:59:38Z",
+            "pushed_at": "2026-12-17T21:03:16Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "871f974",
-            "branch": "jotasolano/statv2-08-presets",
-            "date": "2026-12-17T15:58:47Z",
-            "url": "https://github.com/grafana/grafana/commit/871f974fad7badc4652910bde727d52805120a94"
+            "sha": "9e1ce2a",
+            "branch": "justinrandell/datasource-per-tenant-sql",
+            "date": "2026-12-17T13:49:48Z",
+            "url": "https://github.com/grafana/grafana/commit/9e1ce2ad3fdf0a630914bcb1f8e569af259dc091"
           }
         },
         {
