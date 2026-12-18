@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:33:40.510561Z",
+  "generated_at": "2026-12-18T19:39:01.344195Z",
   "groups": [
     {
       "id": "cores",
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1856,
+            "stars": 1857,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-12-15T12:07:10Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9058,
+            "stars": 9059,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-18T01:15:47Z",
@@ -1122,7 +1122,7 @@
             "stars": 29712,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-18T18:04:01Z",
+            "pushed_at": "2026-12-18T19:35:54Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4692,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-18T18:49:32Z",
+            "pushed_at": "2026-12-18T19:35:10Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "581b933",
+                  "message": "usteer: update to Git HEAD (2026-12-16)",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-18T19:34:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/581b933afaa3da3819d1859b93f9f70aa49a0927"
+                },
+                {
                   "sha": "7c5cced",
                   "message": "snowflake: update to 2.15.4",
                   "author": "Daniel Golle",
@@ -2046,13 +2053,6 @@
                   "author": "Etienne Champetier",
                   "date": "2026-12-17T03:48:18Z",
                   "url": "https://github.com/openwrt/packages/commit/1125e74643382394956346e956ae8b6bb33dcae1"
-                },
-                {
-                  "sha": "ace45e9",
-                  "message": "cloudflared: update to 2026.12.1",
-                  "author": "Alex Rybonka",
-                  "date": "2026-12-17T03:47:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/ace45e911ba12830a981a2fcc4b37b4723e639ea"
                 }
               ]
             },
@@ -3350,6 +3350,20 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "68f46d5",
+                  "message": "usteer: update to Git HEAD (2026-12-16)",
+                  "author": "Hauke Mehrtens",
+                  "date": "2026-12-18T19:35:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/68f46d5b72031fee03fb43cce1ec09899c4e7dc2"
+                },
+                {
+                  "sha": "eda9e33",
+                  "message": "usteer: update to Git HEAD (2026-05-19)",
+                  "author": "Jan Froch",
+                  "date": "2026-12-18T19:35:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/eda9e3345aedd65333ce8d0ec01c4548b6bf547c"
+                },
+                {
                   "sha": "5fb0cce",
                   "message": "pbr: update to 1.2.4-4",
                   "author": "Stan Grishin",
@@ -3544,20 +3558,6 @@
                   "author": "Nick Hainke",
                   "date": "2026-12-13T18:10:22Z",
                   "url": "https://github.com/openwrt/packages/commit/3c02a6184af3073a026b359303bbdf0c92db2809"
-                },
-                {
-                  "sha": "40286ea",
-                  "message": "collectd: update to 5.12.1",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-12T19:18:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/40286ea3956f78b151b33fe030e9ca6397ebae54"
-                },
-                {
-                  "sha": "e785895",
-                  "message": "collectd: fix plugin configuration filenames",
-                  "author": "Mikhail Gusarov",
-                  "date": "2026-12-12T19:18:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/e7858956979e0c7bd41807ebea843715ef495828"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78609,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-18T19:26:55Z",
+            "pushed_at": "2026-12-18T19:36:42Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29620,
+            "stars": 29621,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-18T19:07:41Z",
@@ -5588,7 +5588,7 @@
           "track": "releases",
           "meta": {
             "description": "Система для продажи подписок в тг и вебе с вебадминкой интегрированный c Remnawave 3.0.0+ (https://docs.rw)",
-            "stars": 1205,
+            "stars": 1206,
             "url": "https://github.com/BEDOLAGA-DEV/remnawave-bedolaga-telegram-bot",
             "default_branch": "main",
             "pushed_at": "2026-12-18T19:06:58Z",
@@ -5871,7 +5871,7 @@
             "stars": 11113,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-18T19:24:13Z",
+            "pushed_at": "2026-12-18T19:37:00Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
