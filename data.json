@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:22:21.248843Z",
+  "generated_at": "2026-12-18T06:27:40.579661Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4692,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-18T06:17:41Z",
+            "pushed_at": "2026-12-18T06:22:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,27 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "1cd9b4a",
+                  "message": "nano: update to 9.4",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-18T06:21:53Z",
+                  "url": "https://github.com/openwrt/packages/commit/1cd9b4ae718f0fbdd9797819e8668e009dfc9d3e"
+                },
+                {
+                  "sha": "6d50ddb",
+                  "message": "nano: add missing CONFLICTS between variants",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-18T06:20:44Z",
+                  "url": "https://github.com/openwrt/packages/commit/6d50ddb64e94f5669b328115bca327954e30e0c3"
+                },
+                {
+                  "sha": "7b97c3f",
+                  "message": "nano: enable uci syntax highlighting by default",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-18T06:20:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/7b97c3fccfd5e0d6b163b13208336b2f974ee81e"
+                },
+                {
                   "sha": "868c80a",
                   "message": "uradvd: add adv_link_mtu and pref64 UCI options",
                   "author": "Florian Maurer",
@@ -3537,27 +3558,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-12T15:47:55Z",
                   "url": "https://github.com/openwrt/packages/commit/0ed30f981d0dc49539120af3d808e1fc901c1781"
-                },
-                {
-                  "sha": "5c60c70",
-                  "message": "golang: bump 1.27 to 1.27.5",
-                  "author": "George Sapkin",
-                  "date": "2026-12-12T15:47:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/5c60c706cacd88bbb592c081bf792e1c72bfa0c5"
-                },
-                {
-                  "sha": "c1d96c2",
-                  "message": "golang: bump 1.26 to 1.26.12",
-                  "author": "George Sapkin",
-                  "date": "2026-12-12T15:47:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/c1d96c2087d9e9f8ac0178c38626f2ed159e098b"
-                },
-                {
-                  "sha": "fd1711d",
-                  "message": "hev-socks5-tunnel: update to 2.21.0",
-                  "author": "Ray Wang",
-                  "date": "2026-12-11T21:10:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/fd1711d4ac35f5495a244760ed11730692785ef9"
                 }
               ]
             },
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "62c9d0d",
+            "sha": "d8b6c10",
             "branch": "master",
-            "date": "2026-12-17T15:23:00Z",
-            "url": "https://github.com/netdata/netdata/commit/62c9d0daba968ffb872894d803186e5131739884"
+            "date": "2026-12-17T11:34:09Z",
+            "url": "https://github.com/netdata/netdata/commit/d8b6c104f2b940e7fb97112f72ff9fd29c2be4d8"
           }
         },
         {
@@ -5520,7 +5520,7 @@
           "track": "releases",
           "meta": {
             "description": "Легковесный и функциональный Telegram-бот для Remnawave",
-            "stars": 38,
+            "stars": 39,
             "url": "https://github.com/Mrvibecodic/chill-remna-bot",
             "default_branch": "main",
             "pushed_at": "2026-12-14T12:06:18Z",
