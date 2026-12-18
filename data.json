@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:59:38.555878Z",
+  "generated_at": "2026-12-18T07:04:56.597779Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4692,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-18T06:22:59Z",
+            "pushed_at": "2026-12-18T07:04:26Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "f65e2d1",
+                  "message": "ddns-scripts: validate registered IP before assignment",
+                  "author": "Florian Eckert",
+                  "date": "2026-12-18T07:04:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/f65e2d10a4d503ed01c39835c507987d80512194"
+                },
+                {
                   "sha": "1cd9b4a",
                   "message": "nano: update to 9.4",
                   "author": "Hannu Nyman",
@@ -3551,13 +3558,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-12T15:47:55Z",
                   "url": "https://github.com/openwrt/packages/commit/d33fa56ad6977cd17aa9c8176542e58fad243456"
-                },
-                {
-                  "sha": "0ed30f9",
-                  "message": "golang: improve CI test script",
-                  "author": "George Sapkin",
-                  "date": "2026-12-12T15:47:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/0ed30f981d0dc49539120af3d808e1fc901c1781"
                 }
               ]
             },
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 81947,
+            "stars": 81948,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-18T00:12:00Z",
