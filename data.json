@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:40:12.369065Z",
+  "generated_at": "2026-12-18T18:45:32.139418Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4692,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-18T18:03:15Z",
+            "pushed_at": "2026-12-18T18:45:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "75a691e",
+                  "message": "openal-soft: fix build with GCC 15",
+                  "author": "Roberto Andrei Bolda",
+                  "date": "2026-12-18T18:44:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/75a691eec419a9a03959c5044f142a55dc9d98ad"
+                },
+                {
                   "sha": "6a363fe",
                   "message": "banip: release 2.0.1",
                   "author": "Dirk Brenken",
@@ -2046,13 +2053,6 @@
                   "author": "Hannu Nyman",
                   "date": "2026-12-16T18:21:06Z",
                   "url": "https://github.com/openwrt/packages/commit/8acecb6345035df53ee63fdc577d173a5f6fd08c"
-                },
-                {
-                  "sha": "30bfcf4",
-                  "message": "memtest: update to v9.20",
-                  "author": "John Audia",
-                  "date": "2026-12-16T18:18:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/30bfcf4b52da7b0430c468e80e8d510ba9078f5e"
                 }
               ]
             },
@@ -3135,6 +3135,13 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "0dcca5f",
+                  "message": "php8: update to 8.3.38",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-18T18:45:31Z",
+                  "url": "https://github.com/openwrt/packages/commit/0dcca5fd11d6cc12f4739a66830b678cdfdc1790"
+                },
+                {
                   "sha": "cde4806",
                   "message": "uspot: update to Git HEAD (2026-11-29)",
                   "author": "Thibaut VARÈNE",
@@ -3336,19 +3343,19 @@
                   "author": "Aleksey Vasilenko",
                   "date": "2026-12-06T16:53:00Z",
                   "url": "https://github.com/openwrt/packages/commit/728f8df3748d7e62cdbbf632f8bf649f0c4b5978"
-                },
-                {
-                  "sha": "be9efbc",
-                  "message": "xz: update to 5.8.5",
-                  "author": "Ivan Pavlov",
-                  "date": "2026-12-06T16:51:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/be9efbcd3820968137f977f84df5274ae2bc74dd"
                 }
               ]
             },
             {
               "name": "openwrt-25.12",
               "commits": [
+                {
+                  "sha": "acc6ba0",
+                  "message": "php8: update to 8.4.29",
+                  "author": "Michael Heimpold",
+                  "date": "2026-12-18T18:45:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/acc6ba0d0bd6c62484478b7fe3c1330bf7892c7a"
+                },
                 {
                   "sha": "9d4dd54",
                   "message": "hev-socks5-server: update to 2.15.0",
@@ -3551,13 +3558,6 @@
                   "author": "Jo-Philipp Wich",
                   "date": "2026-12-12T19:18:55Z",
                   "url": "https://github.com/openwrt/packages/commit/9f3561e94de2ec0bd7d091fcb519f297c7cfe098"
-                },
-                {
-                  "sha": "f4a2ee3",
-                  "message": "treewide: bump Go packages to be rebuilt",
-                  "author": "George Sapkin",
-                  "date": "2026-12-12T15:47:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/f4a2ee32746efea41c4cbd9ccbb9384fe445fc43"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95698,
+            "stars": 95699,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-18T07:27:35Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "6898b30",
-            "branch": "main",
-            "date": "2026-12-17T23:57:21Z",
-            "url": "https://github.com/grafana/grafana/commit/6898b306cce66c28df6f9ce49a8c6b8d58144944"
+            "sha": "5e79fd6",
+            "branch": "jotasolano/statv2-12-type-scale",
+            "date": "2026-12-17T17:34:23Z",
+            "url": "https://github.com/grafana/grafana/commit/5e79fd6196aa4050e58bfe21143d20127adee07a"
           }
         },
         {
