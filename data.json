@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:40:49.169701Z",
+  "generated_at": "2026-12-18T08:46:11.744774Z",
   "groups": [
     {
       "id": "cores",
@@ -84,12 +84,21 @@
             "stars": 41037,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-18T08:28:53Z",
+            "pushed_at": "2026-12-18T08:42:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
           },
           "releases": [
+            {
+              "name": "1.15.0-beta.2",
+              "tag": "v1.15.0-beta.2",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.2",
+              "published_at": "2026-12-18T08:42:44Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Introducing our new native Windows client **1**\n* Add SSTP client and server support **2**\n* Add per-user address pools for VPN servers **3**\n* Add `gateway_mac_address` rule item **4**\n* Add `disorder` TLS fragmentation method **5**\n* Support CIDR prefixes in bind addresses **6**\n* Fixes and improvements\n\n**1**:\n\nOur new native [Windows client](https://sing-box.sagernet.org/clients/desktop/) is developed in its own [repository](https://github.com/SagerNet/sing-box-for-windows) and distributed alongside sing-box on [GitHub Releases](https://github.com/SagerNet/sing-box/releases).\n\n**2**:\n\nSee [SSTP Client](https://sing-box.sagernet.org/configuration/endpoint/sstp-client/), [SSTP Server](https://sing-box.sagernet.org/configuration/endpoint/sstp-server/) and [SSTP DNS Server](https://sing-box.sagernet.org/configuration/dns/server/sstp/).\n\n**3**:\n\n`users.address` reserves IP prefixes within the server's address pool for individual users.\n\nSee [OpenVPN Server](https://sing-box.sagernet.org/configuration/endpoint/openvpn-server/#usersaddress), [IKEv2 Server](https://sing-box.sagernet.org/configuration/endpoint/ikev2-server/#usersaddress), [MASQUE Server](https://sing-box.sagernet.org/configuration/endpoint/masque-server/#usersaddress) and [SSTP Server](https://sing-box.sagernet.org/configuration/endpoint/sstp-server/#usersaddress).\n\n**4**:\n\nSee [Route Rule](https://sing-box.sagernet.org/configuration/route/rule/#gateway_mac_address) and [DNS Rule](https://sing-box.sagernet.org/configuration/dns/rule/#gateway_mac_address).\n\n**5**:\n\n`disorder` fragments the TLS handshake into multiple TCP segments with out-of-order delivery.\n\n[`fragment`](https://sing-box.sagernet.org/configuration/shared/tls/#fragment) and [`tls_fragment`](https://sing-box.sagernet.org/configuration/route/rule_action/#tls_fragment) now accept `segment`, `disorder` or `record`.\n\nBoolean values for `fragment` and `tls_fragment`, as well as `record_fragment` and `tls_record_fragment`, are deprecated and will be removed in sing-box 1.17.0. See [Migration](https://sing-box.sagernet.org/migration/#migrate-tls-fragmentation-options).\n\n**6**:\n\n[`inet4_bind_address`](https://sing-box.sagernet.org/configuration/shared/dial/#inet4_bind_address) and [`inet6_bind_address`](https://sing-box.sagernet.org/configuration/shared/dial/#inet6_bind_address) now accept CIDR prefixes to select a matching local address.\n"
+            },
             {
               "name": "1.14.10",
               "tag": "v1.14.10",
@@ -125,15 +134,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "## :memo: Release Notes\n\n* iOS/tvOS: Reject `tun.loopback_address` in App Store builds\n* Fixes and improvements"
-            },
-            {
-              "name": "1.15.0-alpha.17",
-              "tag": "v1.15.0-alpha.17",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-alpha.17",
-              "published_at": "2026-12-06T05:58:18Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Update tailscale to v1.106.3\n* Fixes and improvements"
             }
           ],
           "last_commit": {
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95682,
+            "stars": 95683,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-18T07:27:35Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28213,
+            "stars": 28214,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-18T08:39:02Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "e017322",
-            "branch": "jotasolano/statv2-13-medium-badge",
-            "date": "2026-12-17T20:14:23Z",
-            "url": "https://github.com/grafana/grafana/commit/e01732251fd74c79712bd1ced0b9eaced07742ef"
+            "sha": "bf2edf9",
+            "branch": "juanicabanas/notebook-comments-panel",
+            "date": "2026-12-17T18:25:02Z",
+            "url": "https://github.com/grafana/grafana/commit/bf2edf95cbb174aea68dc8e7e9df215a10cde10a"
           }
         },
         {
@@ -5447,7 +5447,7 @@
             "stars": 29620,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-18T08:17:03Z",
+            "pushed_at": "2026-12-18T08:41:30Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
