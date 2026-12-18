@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:45:32.139418Z",
+  "generated_at": "2026-12-18T18:50:52.799466Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41046,
+            "stars": 41047,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-18T08:42:40Z",
@@ -220,7 +220,7 @@
             "stars": 84,
             "url": "https://github.com/Jolymmiles/Xray-core",
             "default_branch": "main",
-            "pushed_at": "2026-11-19T19:46:53Z",
+            "pushed_at": "2026-12-18T18:47:06Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/75259437?v=4",
             "owner": "Jolymmiles"
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1855,
+            "stars": 1856,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-12-15T12:07:10Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9057,
+            "stars": 9058,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-18T01:15:47Z",
@@ -1190,7 +1190,7 @@
             "stars": 4692,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-18T18:45:32Z",
+            "pushed_at": "2026-12-18T18:49:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "7c5cced",
+                  "message": "snowflake: update to 2.15.4",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-18T18:49:31Z",
+                  "url": "https://github.com/openwrt/packages/commit/7c5cced29b222fe33bbcaed0535df80ce7ea6312"
+                },
+                {
+                  "sha": "f1c0771",
+                  "message": "fluidsynth: update to 2.6.3",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-18T18:48:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/f1c077126afbe4c4b68f9f893c4513d568b95a06"
+                },
+                {
+                  "sha": "d3ac3a7",
+                  "message": "libcamera: update to 0.8.0",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-18T18:48:10Z",
+                  "url": "https://github.com/openwrt/packages/commit/d3ac3a7f38ca638f7df4081fe469a833b9423739"
+                },
+                {
                   "sha": "75a691e",
                   "message": "openal-soft: fix build with GCC 15",
                   "author": "Roberto Andrei Bolda",
@@ -2032,27 +2053,6 @@
                   "author": "Alex Rybonka",
                   "date": "2026-12-17T03:47:56Z",
                   "url": "https://github.com/openwrt/packages/commit/ace45e911ba12830a981a2fcc4b37b4723e639ea"
-                },
-                {
-                  "sha": "6bf4706",
-                  "message": "ripgrep: use the build system's Rust support",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-17T02:18:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/6bf4706f4a30c67df930b54a4a3c1d59bbba3d1e"
-                },
-                {
-                  "sha": "0db4383",
-                  "message": "csshnpd: bump to c1.2.3 release",
-                  "author": "Chris Swan",
-                  "date": "2026-12-16T19:49:26Z",
-                  "url": "https://github.com/openwrt/packages/commit/0db4383fdf03e5fbf7a95127aa673b37d792ed44"
-                },
-                {
-                  "sha": "8acecb6",
-                  "message": "collectd: update to version 5.13.2",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-16T18:21:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/8acecb6345035df53ee63fdc577d173a5f6fd08c"
                 }
               ]
             },
@@ -3135,6 +3135,20 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "5294b9c",
+                  "message": "ovpn-dco: update to 0.2.20261112",
+                  "author": "Sander van Deijck",
+                  "date": "2026-12-18T18:46:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/5294b9cf09fce1df324185ca0991602ad1f4d118"
+                },
+                {
+                  "sha": "ce78a77",
+                  "message": "openvpn: update to 2.6.24",
+                  "author": "Sander van Deijck",
+                  "date": "2026-12-18T18:46:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/ce78a7738f7c480e6477ae81bfba5e791d473cb3"
+                },
+                {
                   "sha": "0dcca5f",
                   "message": "php8: update to 8.3.38",
                   "author": "Josef Schlehofer",
@@ -3329,26 +3343,26 @@
                   "author": "Chad Monroe",
                   "date": "2026-12-06T16:55:45Z",
                   "url": "https://github.com/openwrt/packages/commit/f502c7fc6c31aa69e5c5c830ea273284840fc2e2"
-                },
-                {
-                  "sha": "de8cdc5",
-                  "message": "nghttp2: bump to 1.70.0",
-                  "author": "Hirokazu MORIKAWA",
-                  "date": "2026-12-06T16:53:00Z",
-                  "url": "https://github.com/openwrt/packages/commit/de8cdc5b28191b872b9e28975f754340421b1a44"
-                },
-                {
-                  "sha": "728f8df",
-                  "message": "nghttp2: update to 1.66.0",
-                  "author": "Aleksey Vasilenko",
-                  "date": "2026-12-06T16:53:00Z",
-                  "url": "https://github.com/openwrt/packages/commit/728f8df3748d7e62cdbbf632f8bf649f0c4b5978"
                 }
               ]
             },
             {
               "name": "openwrt-25.12",
               "commits": [
+                {
+                  "sha": "5fb0cce",
+                  "message": "pbr: update to 1.2.4-4",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-18T18:45:38Z",
+                  "url": "https://github.com/openwrt/packages/commit/5fb0cce29bcfa1a5304dc6ec1c469c698a5e0782"
+                },
+                {
+                  "sha": "754ff75",
+                  "message": "pbr: update to 1.2.4-2",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-18T18:45:38Z",
+                  "url": "https://github.com/openwrt/packages/commit/754ff75debf74a3aacaf401473fea079a87362b2"
+                },
                 {
                   "sha": "acc6ba0",
                   "message": "php8: update to 8.4.29",
@@ -3544,20 +3558,6 @@
                   "author": "Mikhail Gusarov",
                   "date": "2026-12-12T19:18:55Z",
                   "url": "https://github.com/openwrt/packages/commit/e7858956979e0c7bd41807ebea843715ef495828"
-                },
-                {
-                  "sha": "fec7885",
-                  "message": "collect: add missing configuration options to collectd df plugin config",
-                  "author": "Mikhail Gusarov",
-                  "date": "2026-12-12T19:18:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/fec7885c9e9af38aabc6055984c57f12c103f0d7"
-                },
-                {
-                  "sha": "9f3561e",
-                  "message": "treewide: remove myself as maintainer",
-                  "author": "Jo-Philipp Wich",
-                  "date": "2026-12-12T19:18:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/9f3561e94de2ec0bd7d091fcb519f297c7cfe098"
                 }
               ]
             },
