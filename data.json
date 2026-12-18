@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:29:09.413042Z",
+  "generated_at": "2026-12-18T05:34:28.061611Z",
   "groups": [
     {
       "id": "cores",
@@ -137,10 +137,10 @@
             }
           ],
           "last_commit": {
-            "sha": "f73b027",
-            "branch": "testing",
-            "date": "2026-12-17T10:49:50Z",
-            "url": "https://github.com/SagerNet/sing-box/commit/f73b027809df0e7c4fc07534172fbc2236ec4ce7"
+            "sha": "0504d72",
+            "branch": "stable",
+            "date": "2026-12-17T11:03:48Z",
+            "url": "https://github.com/SagerNet/sing-box/commit/0504d723e1849c746faec1c00e90415612c761b2"
           }
         },
         {
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9040,
+            "stars": 9041,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-18T01:15:47Z",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29704,
+            "stars": 29703,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-18T00:46:02Z",
@@ -1190,7 +1190,7 @@
             "stars": 4692,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-18T05:24:17Z",
+            "pushed_at": "2026-12-18T05:32:28Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "11df324",
+                  "message": "apfree-wifidog: update to 9.12.2983",
+                  "author": "Dengfeng Liu",
+                  "date": "2026-12-18T05:32:27Z",
+                  "url": "https://github.com/openwrt/packages/commit/11df3241777a5e5e64b04320f8df5087ace8ea72"
+                },
+                {
+                  "sha": "7be49f7",
+                  "message": "arp-scan: only suggest the database when it is missing",
+                  "author": "Andrew Sim",
+                  "date": "2026-12-18T05:31:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/7be49f78f2128d2a87dfad679db7a7b0fa5ea854"
+                },
+                {
+                  "sha": "c50c509",
+                  "message": "arp-scan: add arp-scan-update-oui",
+                  "author": "Andrew Sim",
+                  "date": "2026-12-18T05:31:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/c50c509ab43e90c88d4f2e203d6dc4b391a883f4"
+                },
+                {
+                  "sha": "1ab6f4d",
+                  "message": "arp-scan: update to 2025-03-08 git snapshot",
+                  "author": "Andrew Sim",
+                  "date": "2026-12-18T05:31:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/1ab6f4d64d3b707ca72b0127882db0d20fb8b6cd"
+                },
+                {
                   "sha": "89016d6",
                   "message": "nsutils: fix configure with CMake 4.5",
                   "author": "Roberto Andrei Bolda",
@@ -2025,34 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-16T13:47:36Z",
                   "url": "https://github.com/openwrt/packages/commit/d55724d4e34fab8f5e3ccb26e934c51da250307d"
-                },
-                {
-                  "sha": "2adf78b",
-                  "message": "clamav: use the build system's Rust support",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-16T13:47:12Z",
-                  "url": "https://github.com/openwrt/packages/commit/2adf78bc82da9122c8fa01a9f3a8a59eb6c77b60"
-                },
-                {
-                  "sha": "3e9286e",
-                  "message": "procs: use the build system's Rust support",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-16T13:46:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/3e9286ed848887cec49b2c86176cdcb59ec67435"
-                },
-                {
-                  "sha": "e26a6ed",
-                  "message": "eza: use the build system's Rust support",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-16T13:46:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/e26a6edfa09807e8dfca7bfed42758072cb607ac"
-                },
-                {
-                  "sha": "a32aa31",
-                  "message": "lsd: use the build system's Rust support",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-16T13:46:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/a32aa312ee63a80283c817098c53636ba4fc5ead"
                 }
               ]
             },
