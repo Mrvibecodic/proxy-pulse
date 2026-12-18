@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:24:50.273272Z",
+  "generated_at": "2026-12-18T08:30:08.779353Z",
   "groups": [
     {
       "id": "cores",
@@ -84,12 +84,21 @@
             "stars": 41034,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-18T06:48:29Z",
+            "pushed_at": "2026-12-18T08:28:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
           },
           "releases": [
+            {
+              "name": "1.14.10",
+              "tag": "v1.14.10",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.10",
+              "published_at": "2026-12-18T08:28:58Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Remove CCM and OCM services **1**\n* Drop 32-bit builds of the desktop clients **2**\n* Fixes and improvements\n\n**1**:\n\nThis usage has no value; use ADE instead. Both services have long been unable to work properly and carry risks.\n\nSee [Deprecated](https://sing-box.sagernet.org/deprecated/#ccm-and-ocm-services).\n\n**2**:\n\nDesktop client builds for Windows x86 and Linux armv7l are no longer provided because Electron has dropped support for both platforms.\n"
+            },
             {
               "name": "1.15.0-beta.1",
               "tag": "v1.15.0-beta.1",
@@ -125,15 +134,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "## :memo: Release Notes\n\n* Update tailscale to v1.106.3\n* Fixes and improvements"
-            },
-            {
-              "name": "1.14.8",
-              "tag": "v1.14.8",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.8",
-              "published_at": "2026-12-06T05:54:34Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Fixes and improvements"
             }
           ],
           "last_commit": {
@@ -771,7 +771,7 @@
           "track": "releases",
           "meta": {
             "description": null,
-            "stars": 457,
+            "stars": 456,
             "url": "https://github.com/legiz-ru/Prizrak-Box",
             "default_branch": "dev_21",
             "pushed_at": "2026-12-18T05:46:20Z",
@@ -975,7 +975,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern proxy client for mihomo (Meta) core with intuitive UI for Windows, macOS, and Linux",
-            "stars": 66,
+            "stars": 65,
             "url": "https://github.com/flowvy/desktop",
             "default_branch": "main",
             "pushed_at": "2026-12-16T20:57:25Z",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29706,
+            "stars": 29707,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-18T07:09:11Z",
@@ -4265,7 +4265,7 @@
           "track": "releases",
           "meta": {
             "description": "Transparent Proxy with Mihomo on OpenWrt.",
-            "stars": 5598,
+            "stars": 5599,
             "url": "https://github.com/nikkinikki-org/OpenWrt-nikki",
             "default_branch": "main",
             "pushed_at": "2026-12-17T00:18:14Z",
@@ -5175,7 +5175,7 @@
             "stars": 78600,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-18T08:20:39Z",
+            "pushed_at": "2026-12-18T08:29:47Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
