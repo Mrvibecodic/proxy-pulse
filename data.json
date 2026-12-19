@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:09:23.410986Z",
+  "generated_at": "2026-12-19T01:14:42.302932Z",
   "groups": [
     {
       "id": "cores",
@@ -1053,13 +1053,13 @@
           },
           "releases": [
             {
-              "name": "v1.5.1",
+              "name": "🦥 ClashFest v1.5.1",
               "tag": "v1.5.1",
               "url": "https://github.com/Nemu-x/ClashFest/releases/tag/v1.5.1",
               "published_at": "2026-12-19T01:09:06Z",
               "prerelease": false,
               "author": "github-actions[bot]",
-              "body": "## What's Changed\n* fix(groups): never list hidden proxy groups by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/316\n* fix(profiles): profile list race and active profile on deletion by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/317\n* feat(subscription): name mihomo and the Citrus release in the User-Agent by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/318\n* feat(tun): TCP congestion control for the mips stack by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/315\n* chore(release): 1.5.1 by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/319\n\n\n**Full Changelog**: https://github.com/Nemu-x/ClashFest/compare/v1.5.0...v1.5.1"
+              "body": "TCP tuning for the MIPS stack, hidden groups that stay hidden, and a User-Agent more panels recognize.\n\n## ⚡ New — TCP congestion control for the MIPS stack\n\n- **Settings → Network → TCP congestion control:** Auto, CUBIC, Reno, BBR or BBRv3. The row is shown only while the MIPS stack is in use.\n- **Auto follows the config.** It uses `tun.congestion-controller` from your subscription, and CUBIC when there is none. Your own pick wins over the config.\n\n## 🛰️ User-Agent\n\nSubscriptions are now requested as\n\n`clash.meta/v1.19.35 mihomo/v1.19.35 citrus/v1.0.0-beta.4 ClashFest/1.5.1`\n\n- **More panels recognize the app,** including those that look only for `mihomo`.\n- **Citrus is named by release** instead of a list of features in brackets.\n- **For panels:** the string used to start with `mihomo/`. If you match it, look for `ClashFest/` and the core version wherever they stand.\n\n## 🛠️ Fixes\n\n- **Hidden groups stay hidden.** Some groups with `hidden: true` were still listed on their own. You can still pick them inside the groups that include them.\n- **Profile cards no longer mix up** when the list refreshes twice in a row.\n- **Deleting the active profile switches to the next one right away,** with no moment without an active profile.\n\n---\n\n🧪 Tested on-device, Moto razr 40 (Android 15): congestion control, hidden groups with the VPN on and off, deleting the active profile while connected, and the new User-Agent against a test server.\n\n📖 Request headers are in the wiki: [Operator API headers](https://github.com/Nemu-x/ClashFest/wiki/Operator-API-Headers).\n\n## What's Changed\n* fix(groups): never list hidden proxy groups by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/316\n* fix(profiles): profile list race and active profile on deletion by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/317\n* feat(subscription): name mihomo and the Citrus release in the User-Agent by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/318\n* feat(tun): TCP congestion control for the mips stack by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/315\n* chore(release): 1.5.1 by @Nemu-x in https://github.com/Nemu-x/ClashFest/pull/319\n\n\n**Full Changelog**: https://github.com/Nemu-x/ClashFest/compare/v1.5.0...v1.5.1\n"
             },
             {
               "name": "🦥 ClashFest v1.5.0",
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 81949,
+            "stars": 81948,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-19T00:16:28Z",
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "6f80965",
-            "branch": "implement-get-and-replace",
-            "date": "2026-12-18T16:18:39Z",
-            "url": "https://github.com/grafana/loki/commit/6f80965c5d77affce563de55032a82c4dc9ac3ae"
+            "sha": "3f14a38",
+            "branch": "backport-27218-to-release-4.0.0",
+            "date": "2026-12-17T14:33:18Z",
+            "url": "https://github.com/grafana/loki/commit/3f14a38a14d1c7dc8aa02a17b107a4f4624b79a7"
           }
         }
       ]
