@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:55:37.816668Z",
+  "generated_at": "2026-12-19T18:00:57.174833Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9089,
+            "stars": 9090,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-19T10:49:32Z",
@@ -1190,7 +1190,7 @@
             "stars": 4693,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-19T17:32:21Z",
+            "pushed_at": "2026-12-19T17:58:06Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,48 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "f1950b0",
+                  "message": "collectd: update to 5.12.3",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-19T17:56:50Z",
+                  "url": "https://github.com/openwrt/packages/commit/f1950b034e44ccbf704078f1237b07f0d9932a84"
+                },
+                {
+                  "sha": "d9c12ca",
+                  "message": "collectd: update to 5.12.2",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-19T17:56:33Z",
+                  "url": "https://github.com/openwrt/packages/commit/d9c12cac7d5452983b699abda58ba9345f6c2a18"
+                },
+                {
+                  "sha": "26a6b9b",
+                  "message": "collectd: update to 5.12.1",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-19T17:56:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/26a6b9b1ca2e98aee0621776b4eb756064c59ab8"
+                },
+                {
+                  "sha": "2099c7d",
+                  "message": "collectd: fix plugin configuration filenames",
+                  "author": "Mikhail Gusarov",
+                  "date": "2026-12-19T17:56:05Z",
+                  "url": "https://github.com/openwrt/packages/commit/2099c7d9c69d872c2348e752580a5c0a64db4fd3"
+                },
+                {
+                  "sha": "b911a7b",
+                  "message": "collect: add missing configuration options to collectd df plugin config",
+                  "author": "Mikhail Gusarov",
+                  "date": "2026-12-19T17:55:52Z",
+                  "url": "https://github.com/openwrt/packages/commit/b911a7b3e695e3b79d8b12666ffc0c98435a9c91"
+                },
+                {
+                  "sha": "abe7469",
+                  "message": "treewide: remove myself as maintainer",
+                  "author": "Jo-Philipp Wich",
+                  "date": "2026-12-19T17:55:31Z",
+                  "url": "https://github.com/openwrt/packages/commit/abe74695f002f4c60b665780d18b6229dde0f759"
+                },
+                {
                   "sha": "5294b9c",
                   "message": "ovpn-dco: update to 0.2.20261112",
                   "author": "Sander van Deijck",
@@ -3301,48 +3343,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-09T03:08:07Z",
                   "url": "https://github.com/openwrt/packages/commit/1e6c315d38f263a998fefd308e457dbbe53c4e31"
-                },
-                {
-                  "sha": "81f58ac",
-                  "message": "perl: update to 5.40.5",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-07T07:38:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/81f58ac8f7308a97aec382c8f682d8049a98c856"
-                },
-                {
-                  "sha": "35db14a",
-                  "message": "python-urllib3: update to 2.6.3",
-                  "author": "Wei-Ting Yang",
-                  "date": "2026-12-07T07:38:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/35db14a3e5a7ecc3e72a3ff69d62d1f3aa53a181"
-                },
-                {
-                  "sha": "d6f4114",
-                  "message": "python-urllib3: update to 2.6.1",
-                  "author": "Wei-Ting Yang",
-                  "date": "2026-12-07T07:38:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/d6f4114a0eb21043d2d3a24298b5793ea65a6291"
-                },
-                {
-                  "sha": "a42e6a4",
-                  "message": "python-urllib3: fix builds with setuptools-scm 9.x",
-                  "author": "Austin Lane",
-                  "date": "2026-12-07T07:38:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/a42e6a4b56eba74ab16980621cfaa8306be451e0"
-                },
-                {
-                  "sha": "a765000",
-                  "message": "postgresql: update to 15.20",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-07T07:38:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/a765000e0b0cb68f9bb0e2804cbc910a19897df3"
-                },
-                {
-                  "sha": "f502c7f",
-                  "message": "wget: update to 1.25.0",
-                  "author": "Chad Monroe",
-                  "date": "2026-12-06T16:55:45Z",
-                  "url": "https://github.com/openwrt/packages/commit/f502c7fc6c31aa69e5c5c830ea273284840fc2e2"
                 }
               ]
             },
@@ -4792,7 +4792,7 @@
           "track": "releases",
           "meta": {
             "description": "OpenWrt packages of https://github.com/bol-van/zapret",
-            "stars": 1420,
+            "stars": 1421,
             "url": "https://github.com/remittor/zapret-openwrt",
             "default_branch": "zap1",
             "pushed_at": "2026-08-06T18:17:36Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "4f14b08",
-            "branch": "moustafab/1797-state-by-rule-uid",
-            "date": "2026-12-18T00:12:47Z",
-            "url": "https://github.com/grafana/grafana/commit/4f14b08272e033424d67c3d691f7fcbcfa65f26c"
+            "sha": "340a2f1",
+            "branch": "main",
+            "date": "2026-12-18T18:30:30Z",
+            "url": "https://github.com/grafana/grafana/commit/340a2f16a7b3d5b7f28552be0051d5c4416201cc"
           }
         },
         {
