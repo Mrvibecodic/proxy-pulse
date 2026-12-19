@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:15:20.481185Z",
+  "generated_at": "2026-12-19T08:20:38.629568Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43564,
+            "stars": 43565,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-16T23:51:41Z",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41059,
+            "stars": 41060,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-19T04:42:37Z",
@@ -1122,7 +1122,7 @@
             "stars": 29717,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-19T07:51:16Z",
+            "pushed_at": "2026-12-19T08:17:33Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "e277c69",
-            "branch": "main",
-            "date": "2026-12-19T07:51:07Z",
-            "url": "https://github.com/openwrt/openwrt/commit/e277c6947434395c6ecc870005320ade582d4fcb"
+            "sha": "57b35bd",
+            "branch": "master",
+            "date": "2026-12-18T10:34:45Z",
+            "url": "https://github.com/openwrt/openwrt/commit/57b35bdda8ceced87486bd98d39f8d91b57f8d9f"
           }
         },
         {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "fdbb9af",
-            "branch": "nic/sqlexpr-input-notices",
-            "date": "2026-12-18T20:36:53Z",
-            "url": "https://github.com/grafana/grafana/commit/fdbb9aff1d3eaa4b9aa2e2ffbd1c67e5a575f1c6"
+            "sha": "4cdee1f",
+            "branch": "ryan/app-sdk-appadapter",
+            "date": "2026-12-18T13:44:12Z",
+            "url": "https://github.com/grafana/grafana/commit/4cdee1f9fc300fcfa2945a582c186276ebae28a8"
           }
         },
         {
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68425,
+            "stars": 68426,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-18T18:11:50Z",
@@ -5878,6 +5878,15 @@
           },
           "releases": [
             {
+              "name": "v3.4.1",
+              "tag": "v3.4.1",
+              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.4.1",
+              "published_at": "2026-12-19T08:15:39Z",
+              "prerelease": false,
+              "author": "arcane-github-automation[bot]",
+              "body": "\u003e [!NOTE]\n\u003e This release fixes GitOps sync limits, secret provider refreshes, image update checks, log viewing, S3 uploads, and several platform issues, and it adds a broad set of performance improvements to lists, logs, and database queries.\n\n### GitOps and Secrets\n\n- Apply configured sync limits to existing syncs (#5458) (@kmendell)\n- Refresh secret providers on a schedule (#5462) (@kmendell)\n- Add a \"refresh all providers\" button to the secrets page (#5468) (@kmendell)\n\n### Images and Updates\n\n- Check every local image tag alias for updates (#5473) (@kmendell)\n- Allow selecting the tools image version (#5471) (@kmendell)\n\n### Logs and Frontend\n\n- Virtualize operation watch log lines to cap memory use (#5476) (@kmendell)\n- Resume project watch logs after reconnect (#5477) (@kmendell)\n- Hide recovered repeated failures from the attention list (#5464) (@kmendell)\n\n### Agents, Storage, and Platform\n\n- Resync agent variables immediately on tunnel reconnect (#5467) (@kmendell)\n- Reclaim leftover actor host registration on startup (#5459) (@kmendell)\n- Send MD5 checksums for S3 uploads to support Object Lock (#5470) (@kmendell)\n- Report volume workspace ACFS check failures as 503 (#5472) (@kmendell)\n- Disable disk usage and stats by default on QNAP Docker (#5466) (@kmendell)\n- Copy the scanned map when replacing the compose name cache (#5463) (@kmendell)\n\n### Performance\n\nBackend:\n\n- Add an activity list order index (#5480) (@kmendell)\n- Stream vulnerability risk rows instead of loading them all (#5478) (@kmendell)\n- Cache slim inspect metrics for container resources (#5481) (@kmendell)\n- Bound project runtime image inspections across projects (#5483) (@kmendell)\n- Batch user list role, group, and permission queries (#5482) (@kmendell)\n- Load image update records for the current page only (#5484) (@kmendell)\n- Decode Rustic snapshot listings in a single pass (#5485) (@kmendell)\n- Return volume container names in the detail response (#5486) (@kmendell)\n- Batch role and group count queries in list endpoints (#5488) (@kmendell)\n- Batch image update notified writes (#5489) (@kmendell)\n- Reuse the known total when paginating GitOps syncs (#5490) (@kmendell)\n\nFrontend:\n\n- Build log viewer display entries incrementally (#5479) (@kmendell)\n- Derive environment store values once (#5487) (@kmendell)\n\n"
+            },
+            {
               "name": "v3.4.0",
               "tag": "v3.4.0",
               "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.4.0",
@@ -5912,15 +5921,6 @@
               "prerelease": false,
               "author": "arcane-github-automation[bot]",
               "body": "\u003e [!NOTE]\n\u003e This release fixes security hardening across auth, agents, and project paths, along with backup reliability, GitOps redeploys, and frontend responsiveness. It also includes performance work and removes dead code.\n\n## Security\n\n- Block self password changes through the user update endpoint (#5083) (@kmendell)\n- Rate limit password change, reauth, OIDC device code, and token endpoints (#5093, #5119) (@kmendell)\n- Sign OIDC state and require a nonce on callback (#5104) (@kmendell)\n- Compare cached agent tokens in constant time (#5089) (@kmendell)\n- Limit unauthenticated agent tunnel register message size (#5084) (@kmendell)\n- Keep Rustic secrets out of the container environment (#5085) (@kmendell)\n- Enforce the upload size limit on legacy multipart uploads (#5088) (@kmendell)\n- Reject git repository URLs with embedded passwords (#5090) (@kmendell)\n- Reject project paths outside configured roots (#5135) (@kmendell)\n- Refuse to remove the projects root when destroying a project (#5133) (@kmendell)\n- Close websockets when their session is revoked (#5120) (@kmendell)\n- Answer invalid proxy actions with 400 instead of 403 (#5050) (@WTFitsmemyself)\n- Answer 404 or 405 for unmapped proxied routes instead of 403 (#5109) (@kmendell)\n\n## Backups\n\n- Exclude buildx volumes from volume backup schedules (#5063) (@neurekadev)\n- Let global project backup schedules exclude volumes (#5057) (@neurekadev)\n- Bump Rustic to v0.12.0 for its prune data-loss fix (#5077) (@neurekadev)\n- Pass OPENDAL_ENABLE_VIRTUAL_HOST_STYLE to Rustic (#5108) (@aloneangel45)\n- Apply the SELinux label=disable fallback to the system recovery helper (#5145) (@aloneangel45)\n- Time out env restore after a cancelled validation (#5087) (@kmendell)\n- Run global project backups on remote environments (#5106) (@kmendell)\n\n## Agents and Environments\n\n- Serve the agent health check over a unix socket (#5072) (@kmendell)\n- Show agents that fail requests as not responding (#5126) (@kmendell)\n- Keep the first agent disconnect reason and record lost connections (#5130) (@kmendell)\n- Stop the websocket fallback on agent registration rejection (#5142) (@kmendell)\n- Include all containers in environment automations (#5160) (@kmendell)\n- Mark row environment fields read-only in the API schema (#5170) (@jmrplens)\n- Warn when the projects directory is not mounted into the container (#5173) (@kmendell)\n\n## Projects, GitOps, and Scheduling\n\n- Resolve ECR registry credentials for the image update check (#5053) (@btajuddin)\n- Try every matching registry credential when pulling images (#5080) (@kmendell)\n- Respect the pull policy when redeploying projects (#5116) (@kmendell)\n- Redeploy GitOps projects after pushing local compose edits (#5110) (@kmendell)\n- Skip disabled repositories in GitOps syncs (#5172) (@kmendell)\n- Finish project rollback when the request is cancelled (#5132) (@kmendell)\n- Delete project image updates when destroying a project (#5098) (@kmendell)\n- Skip auto-heal restarts for containers being updated (#5095) (@kmendell)\n- Validate cron schedules the way the scheduler parses them (#5086) (@kmendell)\n- Reschedule cleanup jobs when their intervals change (#5094) (@kmendell)\n- Prune old image patch history during event cleanup (#5099) (@kmendell)\n- Allow dot-prefixed file names in git path validation (#5100) (@kmendell)\n- Record local activity tracking and align project update permissions in webhooks (#5049) (@aloneangel45)\n- Report compose load errors in the project update check (#5169) (@jmrplens)\n- Store explicit zero sync limits and backupOnSave on create (#5168) (@jmrplens)\n\n## Frontend\n\n- Defer and frame-budget table row mounting to cut navigation and click lag (#5105, #5113) (@kmendell)\n- Open backups pages without waiting for backup history (#5061) (@neurekadev)\n- Match the markdown preview toggle to editor controls (#5079) (@neurekadev)\n- Allow deleting binary files in workspaces (#5125) (@neurekadev)\n- Keep a later edit from being hidden by a deleted new file (#5137) (@neurekadev)\n- Keep an edit to a file renamed into a deleted path (#5157) (@fuadsn)\n- Stage edited text on every overwrite upload of a file (#5158) (@fuadsn)\n- Show a message when a log stream has no output yet (#5162) (@kmendell)\n- Warn when image patching lacks the containerd store (#5174) (@kmendell)\n\n## Performance\n\n- Dedupe compose file and env reads in project details (#5144) (@kmendell)\n- Batch container icon metadata and update info per page (#5152) (@kmendell)\n- Remove the stale topology cache and batch volume and sync lookups (#5153) (@kmendell)\n- Speed up slow e2e tests (#5151) (@kmendell)\n\n## Refactors, Tests, and Docs\n\n- Remove dead auth, environment, OIDC, and agent tunnel code (#5103, #5140) (@kmendell)\n- Remove unused scheduler Reschedule methods (#5101) (@kmendell)\n- Remove unused CLI client and endpoint helpers (#5102) (@kmendell)\n- Remove unused ExtractRegistryHost and reuse retention days (#5118) (@kmendell)\n- Remove unused failure messages from project operations (#5143) (@kmendell)\n- Build project metadata env once per request (#5141) (@kmendell)\n- Embed the manager URL in agent enrollment tokens (#5131) (@kmendell)\n- Split timeouts into individual settings (#5161) (@kmendell)\n- Move the compose diagnostics helper into test utils (#5149) (@kmendell)\n- Consolidate shared frontend editors and byte formatting (#5148) (@kmendell)\n- Back up and restore volumes, projects, and the system with exact file checks in e2e tests (#5092) (@neurekadev)\n- Have agents read the contributing guidelines (#5117) (@neurekadev)\n\n"
-            },
-            {
-              "name": "v3.2.0",
-              "tag": "v3.2.0",
-              "url": "https://github.com/getarcaneapp/arcane/releases/tag/v3.2.0",
-              "published_at": "2026-11-27T02:56:48Z",
-              "prerelease": false,
-              "author": "arcane-github-automation[bot]",
-              "body": "\u003e [!NOTE]\n\u003e This release adds project and system backups that include volumes, group-based RBAC with resource-level permissions, and an opt-in mode for auto-update and auto-heal. It also fixes bugs across image updates, GitOps sync, and permission checks, and improves performance for image update scans and page loads.\n\n### Backups\n- Back up and restore projects with their volumes (#4995) by @neurekadev\n- Export and import projects with their volumes (#4888) by @neurekadev\n- Schedule project backups per project or globally (#4996) by @neurekadev\n- Back up Arcane only in system backups (#4997) by @neurekadev\n- Discover local backups after Arcane's data volume is lost (#4966) by @neurekadev\n- Retry locked project snapshots during GitOps backup (#5044) by @kmendell\n- Route project export, import, and transfer through the shared backup capture (#4999) by @neurekadev\n- Route volume backup and restore through the shared backup engine (#5000) by @neurekadev\n- Route Arcane backup and restore through the shared backup engine (#5001) by @neurekadev\n- Keep all backup schedules in the shared policy table (#5002) by @neurekadev\n\n### Access Control\n- Add user groups and group role assignments (#5028) by @kmendell\n- Add resource-level permissions and edge forwarding (#5029) by @kmendell\n- Add OIDC/LDAP group claim mappings and a project picker (#5030) by @kmendell\n- Check upgrade permission in every environment an upgrade job targets (#4979) by @kmendell\n- Require permission in every environment for multi-environment actions (#4980) by @kmendell\n- Explain permission errors when project files are not writable (#5043) by @kmendell\n\n### Image Updates and Registries\n- Add opt-in mode for auto-update and auto-heal (#4947) by @Tim-Sc\n- Speed up image update scanning across registries (#4970) by @kmendell\n- Reuse digests and cache registry auth during update checks (#4972) by @kmendell\n- Skip update tags that have no matching platform (#4991) by @kmendell\n- Update projects from webhooks and the CLI only when a new image exists (#4982, #4985) by @neurekadev\n- Cap the daemon digest fallback to half the remaining deadline (#5023) by @kmendell\n- Report rejected registry credentials as bad requests (#4968) by @kmendell\n- Skip pulling images that Compose builds produce (#4953) by @kmendell\n- Update image tag variables in .env instead of rewriting compose.yaml (#5009) by @neurekadev\n- Update follower services when an image variable changes (e93232a) by @kmendell\n\n### GitOps and Projects\n- Harden webhook pagination, volume restores, and sync error handling (#4912) by @kmendell\n- Skip GitOps sync runs when the remote branch is unchanged (#4969) by @kmendell\n- Allow bidirectional GitOps sync without an existing project (#4987) by @kmendell\n- Clone build git refs, including tags, custom refs, and SHAs (#4950) by @kmendell\n- Support labeled project URLs in x-arcane.urls (#4931) by @kmendell\n- Create .env and override files from the file dialog (#4956) by @kmendell\n- Send only changed project files on save (#5008) by @TRPostma\n- Stop blocking Compose updates on schema validation errors (#5019) by @kmendell\n- Include restart dependents when namespacing Compose projects (#5046) by @kmendell\n- Render markdown files in workspace views (#5011) by @neurekadev\n\n### Containers and UI\n- Add container terminal user and automatic shell selection (#4936) by @kmendell\n- Pretty-print well-known container and service labels (#4941) by @kmendell\n- Show Swarm task hostnames in the container list (#5012) by @martincortina\n- Add a build history shortcut to the build image page (#5014) by @huzky-v\n- Add missing bulk image pull and project destroy actions (#4914) by @kmendell\n- Show one summary toast for batched update results (#4937) by @kmendell\n- Show the first error in bulk action toasts (#5022) by @kmendell\n- Send Slack notifications through the shoutrrr service (#4938) by @kmendell\n- Move the update banner click handler to the tooltip trigger (#4935) by @kmendell\n- Stop project and container pages from reading stale route data (#4939) by @kmendell\n- Restore container-backed \"used by\" display for images (#4951) by @ahlner\n- Show processes on Podman when ps is missing (#4986) by @kralonur\n- Disambiguate duplicate PIDs in process table rows (#4976) by @kralonur\n- Skip running container sizes when loading disk usage (#4957) by @kmendell\n- Keep code editor text selection usable on touch devices (#4958) by @kmendell\n- Size the environments widget for the cards board view (#5027) by @kmendell\n- Detect the Arcane container on TrueNAS via mountinfo (#4959) by @kmendell\n\n### Platform and Performance\n- Let the manager run without its own Docker with ARCANE_LOCAL_DOCKER_ENABLED (#4993) by @DominikZublasing\n- Harden Postgres schema timestamps and API key uniqueness (#4960) by @kmendell\n- Skip manager-only middleware, routes, and services on agents (#4992) by @kmendell\n- Lazy load editor language packs and split frontend chunks (#4973) by @kmendell\n- Batch image update activity messages and release links (#4978) by @kmendell\n- Reduce job status memory allocation spikes (#5041) by @kmendell\n- Cache disk usage and skip redundant Compose tag reconciliation (#5042) by @kmendell\n- Parallelize page loads and patch target inspection (#5048) by @kmendell\n\n### Dependencies and Refactors\n- Bump copacetic to v0.3.0 (#4934) and v0.3.1 (#4961) by @kmendell\n- Remove duplicate function wrappers and update dependencies (7417206) by @kmendell\n- Use the kits semver module (0de0f9b) by @kmendell\n- Clean up UI elements (695d770) by @kmendell\n\n"
             }
           ],
           "last_commit": {
