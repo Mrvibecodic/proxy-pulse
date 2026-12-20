@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:32:42.988652Z",
+  "generated_at": "2026-12-20T16:38:02.980003Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41124,
+            "stars": 41125,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-19T15:55:24Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9114,
+            "stars": 9115,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-20T02:03:11Z",
@@ -1122,7 +1122,7 @@
             "stars": 29745,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T14:27:45Z",
+            "pushed_at": "2026-12-20T16:37:46Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-20T16:20:02Z",
+            "pushed_at": "2026-12-20T16:37:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "caaec54",
+                  "message": "adguardhome: restart on upgrade",
+                  "author": "George Sapkin",
+                  "date": "2026-12-20T16:37:39Z",
+                  "url": "https://github.com/openwrt/packages/commit/caaec54f179b4108f8074598cbab065683e53b82"
+                },
+                {
+                  "sha": "f236785",
+                  "message": "adguardhome: add ujail guard",
+                  "author": "George Sapkin",
+                  "date": "2026-12-20T16:37:39Z",
+                  "url": "https://github.com/openwrt/packages/commit/f236785163efed15737e196a208291744aaff980"
+                },
+                {
                   "sha": "7a36a6a",
                   "message": "git: add a header to the imap-send patch",
                   "author": "Josef Schlehofer",
@@ -2039,20 +2053,6 @@
                   "author": "Andrew Sim",
                   "date": "2026-12-18T05:31:34Z",
                   "url": "https://github.com/openwrt/packages/commit/7be49f78f2128d2a87dfad679db7a7b0fa5ea854"
-                },
-                {
-                  "sha": "c50c509",
-                  "message": "arp-scan: add arp-scan-update-oui",
-                  "author": "Andrew Sim",
-                  "date": "2026-12-18T05:31:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/c50c509ab43e90c88d4f2e203d6dc4b391a883f4"
-                },
-                {
-                  "sha": "1ab6f4d",
-                  "message": "arp-scan: update to 2025-03-08 git snapshot",
-                  "author": "Andrew Sim",
-                  "date": "2026-12-18T05:31:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/1ab6f4d64d3b707ca72b0127882db0d20fb8b6cd"
                 }
               ]
             },
