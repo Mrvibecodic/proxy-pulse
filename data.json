@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:59:22.962849Z",
+  "generated_at": "2026-12-20T17:04:41.650282Z",
   "groups": [
     {
       "id": "cores",
@@ -137,10 +137,10 @@
             }
           ],
           "last_commit": {
-            "sha": "d84a67c",
-            "branch": "testing",
-            "date": "2026-12-19T12:36:31Z",
-            "url": "https://github.com/SagerNet/sing-box/commit/d84a67ca518d48f03b5ddfb4da34f7c169a09020"
+            "sha": "cb12b6a",
+            "branch": "renovate/major-github-actions",
+            "date": "2026-12-19T12:37:18Z",
+            "url": "https://github.com/SagerNet/sing-box/commit/cb12b6a973550d63fc220c6bc95e4f3d922a330a"
           }
         },
         {
@@ -152,7 +152,7 @@
             "stars": 36830,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T16:31:02Z",
+            "pushed_at": "2026-12-20T17:02:08Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
@@ -165,7 +165,7 @@
               "published_at": "2024-08-12T17:01:02Z",
               "prerelease": true,
               "author": "github-actions[bot]",
-              "body": "Release created at  Sun Dec 20 20:13:53 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3638\n* feat: support `advertise-tags` for Tailscale outbound by @ppanphper in https://github.com/MetaCubeX/mihomo/pull/3632\n* feat(route): support preserving fixed selection in group delay test by @wangdiandao in https://github.com/MetaCubeX/mihomo/pull/3626\n* fix: fall back to KERN_PROCARGS2 for process path on macOS by @Kernel-Hunter in https://github.com/MetaCubeX/mihomo/pull/3630\n* feat: add sudoku v2 (tsudoku) support by @saba-futai in https://github.com/MetaCubeX/mihomo/pull/3643\n\n## New Contributors\n* @ppanphper made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3632\n* @wangdiandao made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3626\n* @Kernel-Hunter made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3630\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.35...Prerelease-Alpha"
+              "body": "Release created at  Mon Dec 21 01:02:08 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3638\n* feat: support `advertise-tags` for Tailscale outbound by @ppanphper in https://github.com/MetaCubeX/mihomo/pull/3632\n* feat(route): support preserving fixed selection in group delay test by @wangdiandao in https://github.com/MetaCubeX/mihomo/pull/3626\n* fix: fall back to KERN_PROCARGS2 for process path on macOS by @Kernel-Hunter in https://github.com/MetaCubeX/mihomo/pull/3630\n* feat: add sudoku v2 (tsudoku) support by @saba-futai in https://github.com/MetaCubeX/mihomo/pull/3643\n\n## New Contributors\n* @ppanphper made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3632\n* @wangdiandao made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3626\n* @Kernel-Hunter made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3630\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.35...Prerelease-Alpha"
             },
             {
               "name": "v1.19.35",
@@ -1122,7 +1122,7 @@
             "stars": 29745,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T16:51:40Z",
+            "pushed_at": "2026-12-20T17:02:05Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-20T16:37:40Z",
+            "pushed_at": "2026-12-20T17:04:18Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,13 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "a4972a3",
+                  "message": "boost: build libquadmath only on some archs",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-20T17:04:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/a4972a3a3ac1e24c3ae9264d281706a33321b988"
+                },
+                {
                   "sha": "f71e04c",
                   "message": "python-curl: bump to version 7.45.7",
                   "author": "Alexandru Ardelean",
@@ -3336,13 +3343,6 @@
                   "author": "Andreas Redmer",
                   "date": "2026-12-13T06:24:43Z",
                   "url": "https://github.com/openwrt/packages/commit/033584496cd8e874aa620fdf1bfc18998964b371"
-                },
-                {
-                  "sha": "df19289",
-                  "message": "tor: update to 0.4.9.16 stable",
-                  "author": "Rui Salvaterra",
-                  "date": "2026-12-13T06:24:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/df1928964d9d478967aa9204a123a52af420eb65"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95753,
+            "stars": 95754,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-20T00:04:39Z",
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68464,
+            "stars": 68465,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-20T08:18:12Z",
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "70234bf",
+            "sha": "98f5efd",
             "branch": "master",
-            "date": "2026-12-18T12:39:21Z",
-            "url": "https://github.com/netdata/netdata/commit/70234bf5394b7fa9719c3369b13cec9d3c61e348"
+            "date": "2026-12-19T00:16:29Z",
+            "url": "https://github.com/netdata/netdata/commit/98f5efd5c06e42e24d2733ee7dfb5b53c318e847"
           }
         },
         {
