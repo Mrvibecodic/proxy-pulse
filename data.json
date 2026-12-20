@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:29:52.715648Z",
+  "generated_at": "2026-12-20T18:35:12.767151Z",
   "groups": [
     {
       "id": "cores",
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1873,
+            "stars": 1874,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-12-19T15:47:30Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-20T17:46:03Z",
+            "pushed_at": "2026-12-20T18:33:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,62 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "b44273f",
+                  "message": "igmpproxy: add Alexandru Ardelean as maintainer",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-20T18:33:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/b44273f0485a3572784abc3eb96ed3d3282dd870"
+                },
+                {
+                  "sha": "c9e9ee1",
+                  "message": "igmpproxy: update to 0.5",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-20T18:33:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/c9e9ee1e62254c32665bb35b063d2f7569b9db59"
+                },
+                {
+                  "sha": "ff0961e",
+                  "message": "igmpproxy: publish generated configuration atomically",
+                  "author": "Huajin Wang",
+                  "date": "2026-12-20T18:33:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/ff0961e5a7078b45ba8631d67d0f8e24c477f9cb"
+                },
+                {
+                  "sha": "73b543c",
+                  "message": "igmpproxy: default to altnet 0.0.0.0/0",
+                  "author": "Valentin Berezhnoy",
+                  "date": "2026-12-20T18:33:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/73b543cccbb29f280a0cfe0eb25d6e594f049afc"
+                },
+                {
+                  "sha": "2dc5864",
+                  "message": "igmpproxy: support new phyint options in init script",
+                  "author": "Ivan Klichenko",
+                  "date": "2026-12-20T18:33:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/2dc5864ddedd9bb0a4df18ac66c34b2f0767a18b"
+                },
+                {
+                  "sha": "c342170",
+                  "message": "Revert \"igmpproxy: add support for ACL (whitelist/blacklist) in UCI\"",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-20T18:33:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/c3421708c0edfec616b9e0e57d3c8b9d7196e406"
+                },
+                {
+                  "sha": "332460a",
+                  "message": "python-curl: update to 7.49.1",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-20T18:33:10Z",
+                  "url": "https://github.com/openwrt/packages/commit/332460a0b89b8b5749a1939d88c18ceb65d2cd76"
+                },
+                {
+                  "sha": "9a158db",
+                  "message": "python-meshtastic: add new package",
+                  "author": "Austin Lane",
+                  "date": "2026-12-20T18:32:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/9a158db4f4de6e0b50a70c52f8e6485c87f8fb93"
+                },
+                {
                   "sha": "be94477",
                   "message": "utf8proc: add new package",
                   "author": "Valeriy Kosikhin",
@@ -1997,62 +2053,6 @@
                   "author": "Alexandru Ardelean",
                   "date": "2026-12-19T06:23:33Z",
                   "url": "https://github.com/openwrt/packages/commit/e44b2171cf789ca2ae85cb9df3ddfaaee8851eb8"
-                },
-                {
-                  "sha": "581b933",
-                  "message": "usteer: update to Git HEAD (2026-12-16)",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-18T19:34:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/581b933afaa3da3819d1859b93f9f70aa49a0927"
-                },
-                {
-                  "sha": "7c5cced",
-                  "message": "snowflake: update to 2.15.4",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-18T18:49:31Z",
-                  "url": "https://github.com/openwrt/packages/commit/7c5cced29b222fe33bbcaed0535df80ce7ea6312"
-                },
-                {
-                  "sha": "f1c0771",
-                  "message": "fluidsynth: update to 2.6.3",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-18T18:48:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/f1c077126afbe4c4b68f9f893c4513d568b95a06"
-                },
-                {
-                  "sha": "d3ac3a7",
-                  "message": "libcamera: update to 0.8.0",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-18T18:48:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/d3ac3a7f38ca638f7df4081fe469a833b9423739"
-                },
-                {
-                  "sha": "75a691e",
-                  "message": "openal-soft: fix build with GCC 15",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-18T18:44:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/75a691eec419a9a03959c5044f142a55dc9d98ad"
-                },
-                {
-                  "sha": "6a363fe",
-                  "message": "banip: release 2.0.1",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-18T16:43:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/6a363fe6e9037f089f9ce5598593ddf9f1fea635"
-                },
-                {
-                  "sha": "807d3b2",
-                  "message": "collectd: package the write_homeassistant and connectivity plugins",
-                  "author": "David Woodhouse",
-                  "date": "2026-12-18T16:34:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/807d3b2a31314feef0b4a7aaded084c9e48fef12"
-                },
-                {
-                  "sha": "8ebc872",
-                  "message": "dnscrypt-proxy2: update to 2.1.22",
-                  "author": "Paul Lipps",
-                  "date": "2026-12-18T07:50:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/8ebc872df7b43eda12852c6685620a7b447bef9d"
                 }
               ]
             },
@@ -5871,7 +5871,7 @@
             "stars": 11163,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T18:27:29Z",
+            "pushed_at": "2026-12-20T18:34:16Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
