@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:37:10.962769Z",
+  "generated_at": "2026-12-20T13:42:29.461064Z",
   "groups": [
     {
       "id": "cores",
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1871,
+            "stars": 1872,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-12-19T15:47:30Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-20T12:43:36Z",
+            "pushed_at": "2026-12-20T13:40:22Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3135,6 +3135,13 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "6f4a28b",
+                  "message": "bind: bump to 9.20.31",
+                  "author": "Noah Meyerhans",
+                  "date": "2026-12-20T13:40:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/6f4a28bef33e62bc068ad9afadfc937331edbc9c"
+                },
+                {
                   "sha": "4976979",
                   "message": "unbound: update to 1.26.3",
                   "author": "Tyrel M. McQueen",
@@ -3336,13 +3343,6 @@
                   "author": "Rui Salvaterra",
                   "date": "2026-12-13T06:24:43Z",
                   "url": "https://github.com/openwrt/packages/commit/24d59bad5f5cfcdb317617a045b84fb4f7bdbb40"
-                },
-                {
-                  "sha": "3b3b1ae",
-                  "message": "strongswan: add version check override",
-                  "author": "George Sapkin",
-                  "date": "2026-12-09T03:08:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/3b3b1aef1154de75e36604f3ed4cea514b85febb"
                 }
               ]
             },
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "96399a6",
-            "branch": "perf/gitops-pagination-reuse-total",
-            "date": "2026-12-19T07:50:29Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/96399a6eeb150186c818ff90b53918aa5f35f404"
+            "sha": "e0464a2",
+            "branch": "main",
+            "date": "2026-12-19T01:36:16Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/e0464a2b2512f007a711e4015712a52b34ef3a3b"
           }
         },
         {
