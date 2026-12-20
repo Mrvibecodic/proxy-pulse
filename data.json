@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:18:41.356282Z",
+  "generated_at": "2026-12-20T22:24:02.541019Z",
   "groups": [
     {
       "id": "cores",
@@ -4863,12 +4863,21 @@
             "stars": 187,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T21:49:44Z",
+            "pushed_at": "2026-12-20T22:22:11Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.2.3",
+              "tag": "v8.2.3",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.2.3",
+              "published_at": "2026-12-20T22:22:11Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.2.3\r\n\r\nfix(web): keep pinned bars from growing and show the pinned node\r\n- The unpin control reused the 32px circular toolbar button, so pinning stretched the Smart bar and the group head. The Smart bar also omitted the pinned proxy name.\r\n\r\nfix(settings): default OpenWrt DNS intercept to firewall redirect\r\n- Missing DNS keys now enable LAN :53 redirect on every platform. Saved ENABLE_DNS_UPSTREAM and ENABLE_DNS_REDIRECT values stay unchanged.\r\n\r\nchore: remove unused leftover code, locale keys, and UI assets\r\n\r\nchore(install): drop unused Linux unit template and meta-backup cleanup\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v8.2.2",
               "tag": "v8.2.2",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v8.1.9\r\n\r\nfix(firewall): re-pin WAN DNS RETURN above catch-all REDIRECT\r\n- Presence alone left a buried WAN RETURN under DNS REDIRECT after NDMS repair, so WAN :53 still hit Mihomo. Always delete-and-insert the RETURN rules at the head and fail validation when REDIRECT is first.\r\n\r\nfix(remote): stop /mihomo fallback from breaking router DNS\r\n- Primary HTTP errors no longer fall back to Remnawave /mihomo, so a temporary outage keeps the last working profile. Add an opt-out for the 2xx non-YAML fallback, and reject remote YAML that drops dns.listen on 7874 while DNS interception is active.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v8.1.8",
-              "tag": "v8.1.8",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.1.8",
-              "published_at": "2026-12-13T19:26:21Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v8.1.8\r\n\r\nfix(firewall): restore WAN DNS RETURN after Keenetic NDMS rebuilds\r\n- Catch-all DNS redirect in nat PREROUTING was re-inserted without the WAN RETURN that Apply puts above it, so WAN :53 hit Mihomo. Bake WAN ifaces into the ndm hook and fail validation when that RETURN is gone.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95757,
+            "stars": 95758,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-20T00:04:39Z",
@@ -5447,7 +5447,7 @@
             "stars": 29624,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T22:17:07Z",
+            "pushed_at": "2026-12-20T22:22:55Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
