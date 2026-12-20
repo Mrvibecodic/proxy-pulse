@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:16:42.600107Z",
+  "generated_at": "2026-12-20T16:22:02.245157Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43583,
+            "stars": 43584,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-16T23:51:41Z",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41122,
+            "stars": 41123,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-19T15:55:24Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-20T16:16:42Z",
+            "pushed_at": "2026-12-20T16:20:02Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "7a36a6a",
+                  "message": "git: add a header to the imap-send patch",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-20T16:20:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/7a36a6ad4e92c865feefd6a1c06fa8685e9bc51b"
+                },
+                {
+                  "sha": "b54aa4a",
+                  "message": "python3: update to 3.14.11",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-20T16:17:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/b54aa4ae421bf347dd6cbdea417bbd3b92b6a10c"
+                },
+                {
                   "sha": "3a9f8b5",
                   "message": "rust: remove the Rust toolchain",
                   "author": "Daniel Golle",
@@ -2039,20 +2053,6 @@
                   "author": "Andrew Sim",
                   "date": "2026-12-18T05:31:34Z",
                   "url": "https://github.com/openwrt/packages/commit/1ab6f4d64d3b707ca72b0127882db0d20fb8b6cd"
-                },
-                {
-                  "sha": "89016d6",
-                  "message": "nsutils: fix configure with CMake 4.5",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-18T05:21:38Z",
-                  "url": "https://github.com/openwrt/packages/commit/89016d6eba86ccb537139f4cea3e27c60e482547"
-                },
-                {
-                  "sha": "0eb8854",
-                  "message": "easyloggingpp: remove package",
-                  "author": "Yanase Yuki",
-                  "date": "2026-12-18T00:03:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/0eb88549aab255624684f2dafbfe97ad4035dfe2"
                 }
               ]
             },
@@ -3135,6 +3135,13 @@
               "name": "openwrt-24.10",
               "commits": [
                 {
+                  "sha": "f71e04c",
+                  "message": "python-curl: bump to version 7.45.7",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-20T16:17:45Z",
+                  "url": "https://github.com/openwrt/packages/commit/f71e04c4518147f5b7b08bbc0ba0cf169f5b5616"
+                },
+                {
                   "sha": "6f4a28b",
                   "message": "bind: bump to 9.20.31",
                   "author": "Noah Meyerhans",
@@ -3336,13 +3343,6 @@
                   "author": "Rui Salvaterra",
                   "date": "2026-12-13T06:24:43Z",
                   "url": "https://github.com/openwrt/packages/commit/df1928964d9d478967aa9204a123a52af420eb65"
-                },
-                {
-                  "sha": "24d59ba",
-                  "message": "tor: update to 0.4.9.14 stable",
-                  "author": "Rui Salvaterra",
-                  "date": "2026-12-13T06:24:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/24d59bad5f5cfcdb317617a045b84fb4f7bdbb40"
                 }
               ]
             },
@@ -5447,7 +5447,7 @@
             "stars": 29625,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T13:28:51Z",
+            "pushed_at": "2026-12-20T16:18:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11157,
+            "stars": 11158,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-20T15:47:58Z",
