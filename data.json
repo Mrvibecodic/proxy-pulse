@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:11:23.194165Z",
+  "generated_at": "2026-12-20T16:16:42.600107Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29744,
+            "stars": 29745,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-20T14:27:45Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-20T15:26:43Z",
+            "pushed_at": "2026-12-20T16:16:42Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,55 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "3a9f8b5",
+                  "message": "rust: remove the Rust toolchain",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-20T16:16:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/3a9f8b5d422b2f1f9913b1f4411b22cb9fd12cb4"
+                },
+                {
+                  "sha": "54a8cd9",
+                  "message": "python: drop the dependencies on rust/host",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-20T16:16:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/54a8cd9fc5496dc330ee8c080c486e6cb498d229"
+                },
+                {
+                  "sha": "a4c6102",
+                  "message": "ruby: take rustc for YJIT and ZJIT from the build system",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-20T16:16:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/a4c6102eec6b587091d9f895b2a2132a6da34591"
+                },
+                {
+                  "sha": "8ff4a67",
+                  "message": "arp-whisper: use the build system's Rust support",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-20T16:16:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/8ff4a674d3d55b543581d7d0db98caf57855c595"
+                },
+                {
+                  "sha": "cb6ceb7",
+                  "message": "ffmpeg: decode AV1 with libdav1d",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-20T16:16:27Z",
+                  "url": "https://github.com/openwrt/packages/commit/cb6ceb713f96535dd63efb4b8601bc2c7dcfee87"
+                },
+                {
+                  "sha": "de05032",
+                  "message": "rav1d: add new package",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-20T16:16:27Z",
+                  "url": "https://github.com/openwrt/packages/commit/de05032362a3ba7f6ba96551c5714eff4455161b"
+                },
+                {
+                  "sha": "0adceb5",
+                  "message": "dav1d: add new package",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-20T16:16:27Z",
+                  "url": "https://github.com/openwrt/packages/commit/0adceb5a93ac648543b4f3f30157e0a4dd52178a"
+                },
+                {
                   "sha": "dc9ec3d",
                   "message": "igmpproxy: fix use after free in internAgeRoute()",
                   "author": "Puppy Wang",
@@ -2004,55 +2053,6 @@
                   "author": "Yanase Yuki",
                   "date": "2026-12-18T00:03:09Z",
                   "url": "https://github.com/openwrt/packages/commit/0eb88549aab255624684f2dafbfe97ad4035dfe2"
-                },
-                {
-                  "sha": "de43701",
-                  "message": "pbr: update to 1.2.4-4",
-                  "author": "Stan Grishin",
-                  "date": "2026-12-17T23:57:59Z",
-                  "url": "https://github.com/openwrt/packages/commit/de437014da376782a6e9bfe7dd7e68379fdd73b3"
-                },
-                {
-                  "sha": "48ff0e0",
-                  "message": "darkstat: add version test override",
-                  "author": "Paul Doran",
-                  "date": "2026-12-17T21:04:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/48ff0e09cb003bd1a7a8af649d58ad7bd595d6a2"
-                },
-                {
-                  "sha": "ffc60c7",
-                  "message": "darkstat: refresh 100-do-not-use-NI_IDN.patch",
-                  "author": "Paul Doran",
-                  "date": "2026-12-17T21:04:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/ffc60c7484b484fc7a946b9732264e35d2c47bcc"
-                },
-                {
-                  "sha": "163ffa3",
-                  "message": "darkstat: remove 101-allow-multiple-local-interfaces.patch",
-                  "author": "Paul Doran",
-                  "date": "2026-12-17T21:04:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/163ffa3673c779b764ca3b45cdfc679c1294af20"
-                },
-                {
-                  "sha": "8138339",
-                  "message": "darkstat: bump to 3.0.722, replace maintainer",
-                  "author": "Paul Doran",
-                  "date": "2026-12-17T21:04:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/813833998a59c22492af9562982bca1bcb50b734"
-                },
-                {
-                  "sha": "29fdc74",
-                  "message": "darkstat: fix chroot directory permissions",
-                  "author": "Paul Doran",
-                  "date": "2026-12-17T21:04:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/29fdc7457c87b3999c011f0b04988b0ed03d992f"
-                },
-                {
-                  "sha": "08d2362",
-                  "message": "darkstat: add missing hosts_keep and ports_max options",
-                  "author": "Paul Doran",
-                  "date": "2026-12-17T21:04:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/08d23627f743595fcbba63dcff9fe3bcc03f21d5"
                 }
               ]
             },
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78633,
+            "stars": 78634,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-20T16:06:18Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ad99df9",
-            "branch": "a11y/2098-alert-rules-filter-labels",
-            "date": "2026-12-18T14:58:22Z",
-            "url": "https://github.com/grafana/grafana/commit/ad99df931942f7b5e8dde94d3a31e45da419aab7"
+            "sha": "ed88835",
+            "branch": "justinrandell/datasource-per-tenant-sql",
+            "date": "2026-12-18T15:15:36Z",
+            "url": "https://github.com/grafana/grafana/commit/ed8883593c958bae863d1d75fd89903eca33b9d4"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "5fac82f",
-            "branch": "main",
-            "date": "2026-12-18T10:04:15Z",
-            "url": "https://github.com/grafana/loki/commit/5fac82f86813c19eb5c4df9e8ce293e3bc3f5f0d"
+            "sha": "ade4df2",
+            "branch": "implement-get-and-replace",
+            "date": "2026-12-18T14:13:32Z",
+            "url": "https://github.com/grafana/loki/commit/ade4df231de3fa0a652c8a70137f4dee787ea99a"
           }
         }
       ]
