@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:34:39.605404Z",
+  "generated_at": "2026-12-20T22:39:59.285779Z",
   "groups": [
     {
       "id": "cores",
@@ -4876,7 +4876,7 @@
               "published_at": "2026-12-20T22:22:11Z",
               "prerelease": false,
               "author": "zerolabnet",
-              "body": "## SSClash v8.2.3\r\n\r\nfix(web): keep pinned bars from growing and show the pinned node\r\n- The unpin control reused the 32px circular toolbar button, so pinning stretched the Smart bar and the group head. The Smart bar also omitted the pinned proxy name.\r\n\r\nfix(settings): default OpenWrt DNS intercept to firewall redirect\r\n- Missing DNS keys now enable LAN :53 redirect on every platform. Saved ENABLE_DNS_UPSTREAM and ENABLE_DNS_REDIRECT values stay unchanged.\r\n\r\nchore: remove unused leftover code, locale keys, and UI assets\r\n\r\nchore(install): drop unused Linux unit template and meta-backup cleanup\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+              "body": "## SSClash v8.2.3\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.2.3).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
             },
             {
               "name": "v8.2.2",
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68471,
+            "stars": 68472,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-20T08:18:12Z",
@@ -5871,7 +5871,7 @@
             "stars": 11164,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-20T22:04:07Z",
+            "pushed_at": "2026-12-20T22:36:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
