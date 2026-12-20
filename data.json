@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:23:28.301015Z",
+  "generated_at": "2026-12-20T15:28:48.914629Z",
   "groups": [
     {
       "id": "cores",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29744,
+            "stars": 29743,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-20T14:27:45Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-20T15:20:18Z",
+            "pushed_at": "2026-12-20T15:26:43Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "dc9ec3d",
+                  "message": "igmpproxy: fix use after free in internAgeRoute()",
+                  "author": "Puppy Wang",
+                  "date": "2026-12-20T15:26:42Z",
+                  "url": "https://github.com/openwrt/packages/commit/dc9ec3daa8450de635e68fcebae83145043d825b"
+                },
+                {
                   "sha": "a54400c",
                   "message": "igmpproxy: add support for ACL (whitelist/blacklist) in UCI",
                   "author": "Foster Snowhill",
@@ -2046,13 +2053,6 @@
                   "author": "Paul Doran",
                   "date": "2026-12-17T21:04:18Z",
                   "url": "https://github.com/openwrt/packages/commit/08d23627f743595fcbba63dcff9fe3bcc03f21d5"
-                },
-                {
-                  "sha": "d40dc12",
-                  "message": "darkstat: uncomment export, import, and daylog file options",
-                  "author": "Paul Doran",
-                  "date": "2026-12-17T21:04:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/d40dc128533e5d07a6a39c2b77e3c6f52917a9b6"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "1ace990",
-            "branch": "main",
-            "date": "2026-12-18T13:13:25Z",
-            "url": "https://github.com/grafana/grafana/commit/1ace990ae4fb0cfd6a4dca6edfee7565dce3bad7"
+            "sha": "79e8fcd",
+            "branch": "ryan/app-sdk-appadapter",
+            "date": "2026-12-18T13:46:00Z",
+            "url": "https://github.com/grafana/grafana/commit/79e8fcd93ef23fd853a1c31eb178d23a1f109cef"
           }
         },
         {
