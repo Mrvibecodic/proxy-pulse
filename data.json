@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:56:52.682194Z",
+  "generated_at": "2026-12-21T20:02:11.608133Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36844,
+            "stars": 36845,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-21T02:56:06Z",
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1878,
+            "stars": 1879,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-12-21T05:53:22Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9147,
+            "stars": 9148,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-20T02:03:11Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-21T16:21:37Z",
+            "pushed_at": "2026-12-21T20:00:43Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "a5f5116",
+                  "message": "netifyd: fix SIGSEGV on 32-bit MIPS when connecting to Unix socket",
+                  "author": "Rongliang Hu",
+                  "date": "2026-12-21T20:00:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/a5f51165695e871400e9c436d97facd8d19137a5"
+                },
+                {
                   "sha": "65c8595",
                   "message": "nano: fix build with glibc",
                   "author": "Michael Pfeifroth",
@@ -2046,13 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-20T17:43:11Z",
                   "url": "https://github.com/openwrt/packages/commit/de8472f460725d86443abdd9dda96ee1025ba616"
-                },
-                {
-                  "sha": "caaec54",
-                  "message": "adguardhome: restart on upgrade",
-                  "author": "George Sapkin",
-                  "date": "2026-12-20T16:37:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/caaec54f179b4108f8074598cbab065683e53b82"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95775,
+            "stars": 95776,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-21T00:04:29Z",
