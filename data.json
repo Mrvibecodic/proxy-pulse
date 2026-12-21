@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:20:59.899852Z",
+  "generated_at": "2026-12-21T16:26:19.929458Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41152,
+            "stars": 41153,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-21T11:45:01Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9142,
+            "stars": 9143,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-20T02:03:11Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-21T15:45:20Z",
+            "pushed_at": "2026-12-21T16:21:37Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "65c8595",
+                  "message": "nano: fix build with glibc",
+                  "author": "Michael Pfeifroth",
+                  "date": "2026-12-21T16:21:37Z",
+                  "url": "https://github.com/openwrt/packages/commit/65c85959586b3e2cd6c8eb2fa3966ce16ba67390"
+                },
+                {
                   "sha": "8b3ef4a",
                   "message": "keepalived: add dynamic_interfaces global option",
                   "author": "Jan Havelka",
@@ -2046,13 +2053,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-20T16:37:39Z",
                   "url": "https://github.com/openwrt/packages/commit/caaec54f179b4108f8074598cbab065683e53b82"
-                },
-                {
-                  "sha": "f236785",
-                  "message": "adguardhome: add ujail guard",
-                  "author": "George Sapkin",
-                  "date": "2026-12-20T16:37:39Z",
-                  "url": "https://github.com/openwrt/packages/commit/f236785163efed15737e196a208291744aaff980"
                 }
               ]
             },
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "791203b",
+            "sha": "ba7c3dc",
             "branch": "master",
-            "date": "2026-12-21T10:24:58Z",
-            "url": "https://github.com/netdata/netdata/commit/791203baa3a8ca66b818672e7ba801fcd06f3e7b"
+            "date": "2026-12-20T10:19:28Z",
+            "url": "https://github.com/netdata/netdata/commit/ba7c3dce452cc877a20f97c2e636f76b4f957ff1"
           }
         },
         {
@@ -5868,10 +5868,10 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11182,
+            "stars": 11183,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-21T15:54:25Z",
+            "pushed_at": "2026-12-21T16:23:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
