@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:43:41.406718Z",
+  "generated_at": "2026-12-21T15:49:01.146941Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-21T14:59:57Z",
+            "pushed_at": "2026-12-21T15:45:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,20 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "3f99037",
+                  "message": "snort3: fix manual mode startup in init script",
+                  "author": "John Audia",
+                  "date": "2026-12-21T15:45:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/3f99037d1a0bccb30adcf0e134bacd91b73c8f0d"
+                },
+                {
+                  "sha": "a7efdd4",
+                  "message": "snort3: update to 3.13.3.0",
+                  "author": "John Audia",
+                  "date": "2026-12-21T15:45:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/a7efdd4589de82953129174a6759a83e25be1280"
+                },
+                {
                   "sha": "ffc41f7",
                   "message": "dbus: create /etc/dbus-1/system.d",
                   "author": "Josef Schlehofer",
@@ -3544,20 +3558,6 @@
                   "author": "Petr Štetiar",
                   "date": "2026-12-15T16:52:46Z",
                   "url": "https://github.com/openwrt/packages/commit/bcb94f0fb160024b70c0ed41eb24683d79e86d8c"
-                },
-                {
-                  "sha": "00a427c",
-                  "message": "expat: update to 2.8.5",
-                  "author": "Andreas Redmer",
-                  "date": "2026-12-15T16:52:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/00a427cf0b00b5dc6220c827b1a91534aa6c1a61"
-                },
-                {
-                  "sha": "1b5b465",
-                  "message": "mosquitto: fix mosquitto package hash",
-                  "author": "TeleostNaCl Dai",
-                  "date": "2026-12-14T17:14:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/1b5b465b8e7461668666d08bb06c1563732232cb"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78647,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-21T15:22:07Z",
+            "pushed_at": "2026-12-21T15:44:09Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68479,
+            "stars": 68480,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-21T04:55:27Z",
