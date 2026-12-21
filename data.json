@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:24:36.613194Z",
+  "generated_at": "2026-12-21T05:29:54.709717Z",
   "groups": [
     {
       "id": "cores",
@@ -293,7 +293,7 @@
           "track": "releases",
           "meta": {
             "description": "A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease of use.",
-            "stars": 5484,
+            "stars": 5485,
             "url": "https://github.com/remnawave/panel",
             "default_branch": "main",
             "pushed_at": "2026-11-19T03:59:59Z",
@@ -4876,7 +4876,7 @@
               "published_at": "2026-12-20T22:22:11Z",
               "prerelease": false,
               "author": "zerolabnet",
-              "body": "## SSClash v8.2.3\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.2.3).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+              "body": "## SSClash v8.2.3\r\n\r\nfix(web): keep pinned bars from growing and show the pinned node\r\n- The unpin control reused the 32px circular toolbar button, so pinning stretched the Smart bar and the group head. The Smart bar also omitted the pinned proxy name.\r\n\r\nfix(settings): default OpenWrt DNS intercept to firewall redirect\r\n- Missing DNS keys now enable LAN :53 redirect on every platform. Saved ENABLE_DNS_UPSTREAM and ENABLE_DNS_REDIRECT values stay unchanged.\r\n\r\nchore: remove unused leftover code, locale keys, and UI assets\r\n\r\nchore(install): drop unused Linux unit template and meta-backup cleanup\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             },
             {
               "name": "v8.2.2",
