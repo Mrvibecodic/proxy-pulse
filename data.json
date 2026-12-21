@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:39:35.416924Z",
+  "generated_at": "2026-12-21T14:44:55.541616Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-21T14:20:34Z",
+            "pushed_at": "2026-12-21T14:42:15Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "1724be7",
+                  "message": "ffmpeg: enable VA-API with the video feed's libva",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-21T14:42:14Z",
+                  "url": "https://github.com/openwrt/packages/commit/1724be794e3ea17cb09c9a568edca1b501033664"
+                },
+                {
+                  "sha": "7bad70e",
+                  "message": "ffmpeg: let applications choose the V4L2 Request layout",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-21T14:42:14Z",
+                  "url": "https://github.com/openwrt/packages/commit/7bad70ede1b6d2f344e05f38f1df97e8471a7345"
+                },
+                {
+                  "sha": "7ead125",
+                  "message": "ffmpeg: pass the compilers to make",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-21T14:42:14Z",
+                  "url": "https://github.com/openwrt/packages/commit/7ead12508c9e114b6713123589bc3d99bed5033e"
+                },
+                {
                   "sha": "1f2ec62",
                   "message": "davfs2: install mount.davfs into /sbin",
                   "author": "Daniel Golle",
@@ -2032,27 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-20T16:20:02Z",
                   "url": "https://github.com/openwrt/packages/commit/7a36a6ad4e92c865feefd6a1c06fa8685e9bc51b"
-                },
-                {
-                  "sha": "b54aa4a",
-                  "message": "python3: update to 3.14.11",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-20T16:17:32Z",
-                  "url": "https://github.com/openwrt/packages/commit/b54aa4ae421bf347dd6cbdea417bbd3b92b6a10c"
-                },
-                {
-                  "sha": "3a9f8b5",
-                  "message": "rust: remove the Rust toolchain",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-20T16:16:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/3a9f8b5d422b2f1f9913b1f4411b22cb9fd12cb4"
-                },
-                {
-                  "sha": "54a8cd9",
-                  "message": "python: drop the dependencies on rust/host",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-20T16:16:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/54a8cd9fc5496dc330ee8c080c486e6cb498d229"
                 }
               ]
             },
@@ -5296,10 +5296,10 @@
             }
           ],
           "last_commit": {
-            "sha": "032e10b",
-            "branch": "main",
-            "date": "2026-12-18T17:13:03Z",
-            "url": "https://github.com/prometheus/prometheus/commit/032e10b20723050d460ef9c273c4321e5af207b5"
+            "sha": "9ac0fa1",
+            "branch": "deps-update/react-resize-detector-12.x",
+            "date": "2026-12-20T08:18:03Z",
+            "url": "https://github.com/prometheus/prometheus/commit/9ac0fa113c27ae9bdfb5722c1301a2fc0168e65a"
           }
         },
         {
