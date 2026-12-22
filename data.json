@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:22:49.423561Z",
+  "generated_at": "2026-12-22T14:28:11.695552Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T14:15:44Z",
+            "pushed_at": "2026-12-22T14:25:25Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "a52a4a1",
+                  "message": "nano: fix build with glibc",
+                  "author": "Michael Pfeifroth",
+                  "date": "2026-12-22T14:24:45Z",
+                  "url": "https://github.com/openwrt/packages/commit/a52a4a1fd0b625d6d244e298f6523105d4425c6c"
+                },
+                {
                   "sha": "8d8d073",
                   "message": "dawn: update to 2026-12-20",
                   "author": "Nick Hainke",
@@ -3551,13 +3558,6 @@
                   "author": "Hannu Nyman",
                   "date": "2026-12-16T19:20:23Z",
                   "url": "https://github.com/openwrt/packages/commit/3ba957fc0de7ad7a26f2027c64ed37114366c515"
-                },
-                {
-                  "sha": "232b3d7",
-                  "message": "collectd: update to 5.12.2",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-16T19:20:13Z",
-                  "url": "https://github.com/openwrt/packages/commit/232b3d72653d968ac92b3daf1de65359465381a0"
                 }
               ]
             },
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78682,
+            "stars": 78683,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T14:20:56Z",
+            "pushed_at": "2026-12-22T14:28:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
