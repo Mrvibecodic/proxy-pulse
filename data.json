@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:22:33.991263Z",
+  "generated_at": "2026-12-22T21:27:54.505752Z",
   "groups": [
     {
       "id": "cores",
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1890,
+            "stars": 1891,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-12-21T05:53:22Z",
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29823,
+            "stars": 29824,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-22T20:50:45Z",
@@ -1190,7 +1190,7 @@
             "stars": 4695,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T20:58:34Z",
+            "pushed_at": "2026-12-22T21:25:02Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "7db660c",
+                  "message": "gnutls: update to 3.8.14",
+                  "author": "John Audia",
+                  "date": "2026-12-22T21:25:01Z",
+                  "url": "https://github.com/openwrt/packages/commit/7db660c4fa820eb2ce250557f51602c16f8004d5"
+                },
+                {
+                  "sha": "c7d37f0",
+                  "message": "libarchive: update to 3.8.12",
+                  "author": "John Audia",
+                  "date": "2026-12-22T21:24:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/c7d37f072f3f3f0d18ab8698fac021ed0fac42dd"
+                },
+                {
+                  "sha": "0afd3f5",
+                  "message": "libseccomp: update to 2.6.2",
+                  "author": "John Audia",
+                  "date": "2026-12-22T21:23:51Z",
+                  "url": "https://github.com/openwrt/packages/commit/0afd3f517a1932a5b8c4183423bae8be9d9ba93e"
+                },
+                {
+                  "sha": "f3dc0ac",
+                  "message": "libjpeg-turbo: update to 3.2.2",
+                  "author": "James Buren",
+                  "date": "2026-12-22T21:23:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/f3dc0ac155e8d8d8bd339c3d23ec35f3cfa2c36c"
+                },
+                {
+                  "sha": "dec8b34",
+                  "message": "libpam: update to 1.7.4",
+                  "author": "John Audia",
+                  "date": "2026-12-22T21:23:17Z",
+                  "url": "https://github.com/openwrt/packages/commit/dec8b3490b9e7eb298170b6caaff13fecb70224a"
+                },
+                {
+                  "sha": "47dcfa5",
+                  "message": "libtasn1: update to 4.21.0",
+                  "author": "John Audia",
+                  "date": "2026-12-22T21:23:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/47dcfa5f9fea6e157e07282f027ab16e08f29f21"
+                },
+                {
                   "sha": "49292a0",
                   "message": "libtirpc: update to 1.3.8",
                   "author": "John Audia",
@@ -2011,48 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-21T14:42:14Z",
                   "url": "https://github.com/openwrt/packages/commit/1724be794e3ea17cb09c9a568edca1b501033664"
-                },
-                {
-                  "sha": "7bad70e",
-                  "message": "ffmpeg: let applications choose the V4L2 Request layout",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-21T14:42:14Z",
-                  "url": "https://github.com/openwrt/packages/commit/7bad70ede1b6d2f344e05f38f1df97e8471a7345"
-                },
-                {
-                  "sha": "7ead125",
-                  "message": "ffmpeg: pass the compilers to make",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-21T14:42:14Z",
-                  "url": "https://github.com/openwrt/packages/commit/7ead12508c9e114b6713123589bc3d99bed5033e"
-                },
-                {
-                  "sha": "1f2ec62",
-                  "message": "davfs2: install mount.davfs into /sbin",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-21T14:10:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/1f2ec623b208f5ad5601e71188ece771e12bc397"
-                },
-                {
-                  "sha": "bca2e16",
-                  "message": "fuse3: install mount.fuse3 into /sbin",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-21T14:10:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/bca2e16e21bbd5ab0a77c6367ab739f1dac80252"
-                },
-                {
-                  "sha": "2f0ab54",
-                  "message": "cifs-utils: install mount.cifs into /sbin",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-21T14:10:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/2f0ab540a5142bde1df4516dbfaa860e832605ef"
-                },
-                {
-                  "sha": "ec67bda",
-                  "message": "dawn: update to 2026-12-20",
-                  "author": "Nick Hainke",
-                  "date": "2026-12-21T12:38:56Z",
-                  "url": "https://github.com/openwrt/packages/commit/ec67bda9109832135b59c79b76655bc5058d16e6"
                 }
               ]
             },
@@ -4742,7 +4742,7 @@
           "track": "releases",
           "meta": {
             "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-            "stars": 2500,
+            "stars": 2501,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
             "pushed_at": "2026-12-21T16:39:39Z",
@@ -5039,7 +5039,7 @@
             "stars": 95847,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T21:19:57Z",
+            "pushed_at": "2026-12-22T21:27:57Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
             "owner": "louislam"
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78685,
+            "stars": 78686,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-22T21:14:00Z",
@@ -5311,7 +5311,7 @@
             "stars": 82015,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T21:20:28Z",
+            "pushed_at": "2026-12-22T21:25:00Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5868,10 +5868,10 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11221,
+            "stars": 11222,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T21:20:40Z",
+            "pushed_at": "2026-12-22T21:24:51Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
