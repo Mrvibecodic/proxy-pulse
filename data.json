@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:11:15.587079Z",
+  "generated_at": "2026-12-22T10:16:39.245954Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T09:30:38Z",
+            "pushed_at": "2026-12-22T10:13:29Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "8aa2a4c",
+                  "message": "umurmur: update to 0.6.0",
+                  "author": "Martin Johansson",
+                  "date": "2026-12-22T10:13:28Z",
+                  "url": "https://github.com/openwrt/packages/commit/8aa2a4c4e1b30ffe12d54a700d28d754921f3ade"
+                },
+                {
+                  "sha": "37f0606",
+                  "message": "adguardhome: bump to 1.0.3",
+                  "author": "George Sapkin",
+                  "date": "2026-12-22T10:12:42Z",
+                  "url": "https://github.com/openwrt/packages/commit/37f0606fc7fdc4618f8f07d63a23e66ee2b285f1"
+                },
+                {
                   "sha": "287bcb0",
                   "message": "treewide: update my maintainer email address",
                   "author": "Nick Hainke",
@@ -2039,20 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-20T18:33:10Z",
                   "url": "https://github.com/openwrt/packages/commit/332460a0b89b8b5749a1939d88c18ceb65d2cd76"
-                },
-                {
-                  "sha": "9a158db",
-                  "message": "python-meshtastic: add new package",
-                  "author": "Austin Lane",
-                  "date": "2026-12-20T18:32:25Z",
-                  "url": "https://github.com/openwrt/packages/commit/9a158db4f4de6e0b50a70c52f8e6485c87f8fb93"
-                },
-                {
-                  "sha": "be94477",
-                  "message": "utf8proc: add new package",
-                  "author": "Valeriy Kosikhin",
-                  "date": "2026-12-20T17:46:02Z",
-                  "url": "https://github.com/openwrt/packages/commit/be944778dd616f60387321d8c5f031832573d3db"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "8d8d073",
+                  "message": "dawn: update to 2026-12-20",
+                  "author": "Nick Hainke",
+                  "date": "2026-12-22T10:12:59Z",
+                  "url": "https://github.com/openwrt/packages/commit/8d8d073edea29e4a70a71fd567d4c0f8c2b70084"
+                },
+                {
                   "sha": "f04dbe6",
                   "message": "tvheadend: update to 2026-12-21",
                   "author": "Josef Schlehofer",
@@ -3551,13 +3558,6 @@
                   "author": "Hannu Nyman",
                   "date": "2026-12-16T19:20:13Z",
                   "url": "https://github.com/openwrt/packages/commit/232b3d72653d968ac92b3daf1de65359465381a0"
-                },
-                {
-                  "sha": "5608f4d",
-                  "message": "weechat: update to 4.10.6",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-15T19:28:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/5608f4d6ada6f431788e06d14422cd7956dc5ad0"
                 }
               ]
             },
@@ -4135,7 +4135,7 @@
           "track": "releases",
           "meta": {
             "description": "DPI bypass multi platform",
-            "stars": 17879,
+            "stars": 17880,
             "url": "https://github.com/bol-van/zapret",
             "default_branch": "master",
             "pushed_at": "2026-12-06T15:16:31Z",
@@ -5311,7 +5311,7 @@
             "stars": 82000,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T10:04:07Z",
+            "pushed_at": "2026-12-22T10:12:28Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5376,7 +5376,7 @@
           "track": "releases",
           "meta": {
             "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
-            "stars": 18393,
+            "stars": 18394,
             "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
             "default_branch": "master",
             "pushed_at": "2026-12-21T17:39:08Z",
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11213,
+            "stars": 11212,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-22T06:55:59Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ab2d6b1",
-            "branch": "fix/issue-5595",
-            "date": "2026-12-21T20:37:18Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/ab2d6b16f7ff6cdd57b2a65fff1b45f5b48ac5f1"
+            "sha": "f3656fb",
+            "branch": "main",
+            "date": "2026-12-22T06:10:34Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/f3656fb8b4e11c100330197e9ddcd179f836e141"
           }
         },
         {
