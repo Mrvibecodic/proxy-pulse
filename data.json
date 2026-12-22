@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:12:07.875879Z",
+  "generated_at": "2026-12-22T14:17:28.875519Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T13:24:42Z",
+            "pushed_at": "2026-12-22T14:15:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "94f7e98",
+                  "message": "openthread-br: enable reset to bootloader",
+                  "author": "Christian Glombek",
+                  "date": "2026-12-22T14:15:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/94f7e98d52298b5cd6c542f57619bafabc6f10cc"
+                },
+                {
+                  "sha": "59d3e28",
+                  "message": "ddns-scripts: restore ddnss.de",
+                  "author": "Erk Struwe",
+                  "date": "2026-12-22T14:12:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/59d3e28ace019806ea40a8b793c77be29235c932"
+                },
+                {
                   "sha": "03d6f96",
                   "message": "bmx7: report the packaged revision",
                   "author": "Josef Schlehofer",
@@ -2039,20 +2053,6 @@
                   "author": "Alexandru Ardelean",
                   "date": "2026-12-20T18:33:20Z",
                   "url": "https://github.com/openwrt/packages/commit/b44273f0485a3572784abc3eb96ed3d3282dd870"
-                },
-                {
-                  "sha": "c9e9ee1",
-                  "message": "igmpproxy: update to 0.5",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-20T18:33:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/c9e9ee1e62254c32665bb35b063d2f7569b9db59"
-                },
-                {
-                  "sha": "ff0961e",
-                  "message": "igmpproxy: publish generated configuration atomically",
-                  "author": "Huajin Wang",
-                  "date": "2026-12-20T18:33:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/ff0961e5a7078b45ba8631d67d0f8e24c477f9cb"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78680,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T14:06:43Z",
+            "pushed_at": "2026-12-22T14:14:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68520,
+            "stars": 68522,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-22T14:06:37Z",
