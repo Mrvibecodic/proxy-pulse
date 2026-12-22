@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:32:39.563983Z",
+  "generated_at": "2026-12-22T10:37:59.979368Z",
   "groups": [
     {
       "id": "cores",
@@ -502,7 +502,7 @@
             "stars": 20,
             "url": "https://github.com/Mrvibecodic/clod-clash",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T10:25:01Z",
+            "pushed_at": "2026-12-22T10:37:55Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/288334443?v=4",
             "owner": "Mrvibecodic"
@@ -577,6 +577,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash для Android android-v0.1.31-alpha.1",
+              "tag": "android-v0.1.31-alpha.1",
+              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.31-alpha.1",
+              "published_at": "2026-12-22T10:37:35Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\n### Изменено\n\n- Если в подписке большие наборы правил, при её обновлении и смене настроек новые соединения прерываются на меньшее время."
+            },
+            {
               "name": "Clod Clash для Android android-v0.1.30",
               "tag": "android-v0.1.30",
               "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.30",
@@ -611,15 +620,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\n### Добавлено\n\n- Ссылку на подписку можно вставить из буфера: кнопка в поле ссылки при добавлении подписки.\n- Поиск по журналу: кнопка в шапке оставляет только строки с нужным текстом.\n- Кнопка «Сохранить» внизу экрана подписки — видна всегда, не нужно искать значок в шапке.\n\n### Изменено\n\n- Если отменить установку обновления, следующее «Обновить» ставит его сразу, без повторной загрузки.\n- Подсказка о батарее и постоянном VPN больше не появляется после первого подключения — обе настройки во вкладке «Ещё».\n- Ядро обновлено до mihomo v1.19.35.\n\n### Исправлено\n\n- «Не ограничивать батарею» и «Постоянное соединение» во вкладке «Ещё» показывают текущее состояние.\n- Если VPN запускает сам телефон (постоянный VPN) и запуск не удался, приходит уведомление.\n- Задержка некоторых серверов больше не завышается при проверке.\n- Реже зависают DNS-запросы после смены сети и сбоят прямые UDP-соединения."
-            },
-            {
-              "name": "Clod Clash для Android android-v0.1.29",
-              "tag": "android-v0.1.29",
-              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.29",
-              "published_at": "2026-12-07T12:38:53Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "\n### Добавлено\n\n- Новогоднее оформление с 1 декабря по 31 января: робот в колпаке в шторке и на стартовом экране, гирлянда, звёзды и зимний пейзаж с домиками и ёлками на Главной. Выключается в настройках: «Новогоднее оформление».\n- Компактные группы: все группы на вкладке «Серверы» видны одной строкой, без выпадающего списка; если названия не помещаются, группы сжимаются до кружков со значком. Включены по умолчанию, отключаются в «Ещё → Внешний вид и поведение».\n- На вкладке «Серверы» над списком виден выбранный сервер группы, когда его строка за пределами экрана; нажатие прокручивает к нему. Отключается в «Ещё → Внешний вид и поведение → Выбранный сервер над списком».\n- Метка «Мало трафика» на карточке подписки, когда трафик почти израсходован.\n\n### Изменено\n\n- Новая карточка подписки: значок и цвет из логотипа провайдера или эмодзи в названии, крупно остаток трафика и дни до конца срока, а кнопки «Личный кабинет» и «Поддержка» появляются прямо на карточке, когда с подпиской что-то не так.\n- В шапке Главной видно, сколько трафика осталось; при малом остатке там написано «Мало трафика», у истёкшей подписки — «Истекла».\n- Всплывающие сообщения теперь по ширине текста и по центру экрана, на телефоне и планшете.\n- Если провайдер включил приём, приложение отправляет ему служебную статистику о работе серверов — подробнее в политике конфиденциальности.\n\n### Исправлено\n\n- Раздача интернета с телефона (точка доступа) идёт через VPN и при включённой настройке «Игнорировать частные сети».\n- Значок приложения в шторке уведомлений такой же, как на рабочем столе, — без ножек."
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78665,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T10:31:53Z",
+            "pushed_at": "2026-12-22T10:36:45Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "61a2b65",
+            "sha": "5d03c69",
             "branch": "main",
-            "date": "2026-12-22T10:23:17Z",
-            "url": "https://github.com/grafana/grafana/commit/61a2b65bd82ad7d94c881b08cc934bb8fa76fe9d"
+            "date": "2026-12-22T10:34:23Z",
+            "url": "https://github.com/grafana/grafana/commit/5d03c6997802cac5045bd6f629c6226f50db14f6"
           }
         },
         {
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68505,
+            "stars": 68506,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-22T10:32:43Z",
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 82000,
+            "stars": 82001,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-22T10:12:28Z",
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29651,
+            "stars": 29652,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-22T10:32:23Z",
