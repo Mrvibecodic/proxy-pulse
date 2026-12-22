@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:33:33.102469Z",
+  "generated_at": "2026-12-22T14:38:54.905182Z",
   "groups": [
     {
       "id": "cores",
@@ -910,7 +910,7 @@
             "stars": 9168,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
-            "pushed_at": "2026-12-22T13:49:53Z",
+            "pushed_at": "2026-12-22T14:38:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/220557208?v=4",
             "owner": "throneproj"
@@ -1119,7 +1119,7 @@
           "track": "releases",
           "meta": {
             "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-            "stars": 29813,
+            "stars": 29814,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
             "pushed_at": "2026-12-22T14:00:33Z",
@@ -5039,7 +5039,7 @@
             "stars": 95833,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T00:04:37Z",
+            "pushed_at": "2026-12-22T14:35:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
             "owner": "louislam"
@@ -5092,10 +5092,10 @@
             }
           ],
           "last_commit": {
-            "sha": "40e3957",
+            "sha": "3e3de9a",
             "branch": "master",
-            "date": "2026-12-18T07:27:35Z",
-            "url": "https://github.com/louislam/uptime-kuma/commit/40e3957cdcfda5ae4e32750d8f723bfa664123d3"
+            "date": "2026-12-22T14:35:24Z",
+            "url": "https://github.com/louislam/uptime-kuma/commit/3e3de9a9b58b91e7412e7188b4e53c4689c280f7"
           }
         },
         {
@@ -5175,12 +5175,39 @@
             "stars": 78683,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T14:33:04Z",
+            "pushed_at": "2026-12-22T14:38:25Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
           },
           "releases": [
+            {
+              "name": "13.4.1",
+              "tag": "v13.4.1",
+              "url": "https://github.com/grafana/grafana/releases/tag/v13.4.1",
+              "published_at": "2026-12-22T14:37:00Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "[Download page](https://grafana.com/grafana/download/13.4.1)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621\n\n### Features and enhancements\n\n- **Git Sync:** Keep user annotations in files and report the ones it ignores [#140177](https://github.com/grafana/grafana/pull/140177), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n- **Provisioning:** Stop requesting branches when the branch can't be changed [#140114](https://github.com/grafana/grafana/pull/140114), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n\n### Bug fixes\n\n- **Dashboards:** Fix crash when a constant variable references itself [#140829](https://github.com/grafana/grafana/pull/140829), [@ivanortegaalba](https://github.com/ivanortegaalba)\n- **Dashboards:** Keep row and tab variables working after undoing a layout switch [#140297](https://github.com/grafana/grafana/pull/140297), [@jackeddisciple](https://github.com/jackeddisciple)\n- **Dashboards:** Reject v2 specs on v0 and v1 updates [#140663](https://github.com/grafana/grafana/pull/140663), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n- **Public dashboards:** Fix rendering across organizations [#140559](https://github.com/grafana/grafana/pull/140559), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
+            },
+            {
+              "name": "13.3.4",
+              "tag": "v13.3.4",
+              "url": "https://github.com/grafana/grafana/releases/tag/v13.3.4",
+              "published_at": "2026-12-22T14:37:02Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "[Download page](https://grafana.com/grafana/download/13.3.4)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111023\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621\n\n### Bug fixes\n\n- **OpenFeature:** Return 404 for undefined flags on the static OFREP endpoint [#140450](https://github.com/grafana/grafana/pull/140450), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n- **Public dashboards:** Fix rendering across organizations [#140564](https://github.com/grafana/grafana/pull/140564), [@macabu](https://github.com/macabu)"
+            },
+            {
+              "name": "13.2.9",
+              "tag": "v13.2.9",
+              "url": "https://github.com/grafana/grafana/releases/tag/v13.2.9",
+              "published_at": "2026-12-22T14:36:49Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "[Download page](https://grafana.com/grafana/download/13.2.9)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111023\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621\n\n### Bug fixes\n\n- **Azure Monitor:** Fix metrics queries skipping the Batch API after picking a metric namespace [#140864](https://github.com/grafana/grafana/pull/140864), [@bossinc](https://github.com/bossinc)\n- **Public dashboards:** Fix rendering across organizations [#140563](https://github.com/grafana/grafana/pull/140563), [@macabu](https://github.com/macabu)"
+            },
             {
               "name": "13.0.16",
               "tag": "v13.0.16",
@@ -5198,33 +5225,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "[Download page](https://grafana.com/grafana/download/12.4.18)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111019\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-142621"
-            },
-            {
-              "name": "13.4.0",
-              "tag": "v13.4.0",
-              "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
-              "published_at": "2026-12-08T15:30:18Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "[Download page](https://grafana.com/grafana/download/13.4.0)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-88965\n\n### Features and enhancements\n\n- **Alerting:** Ignore Threshold expression evaluators in rule fingerprint [#136385](https://github.com/grafana/grafana/pull/136385), [@yuri-tceretian](https://github.com/yuri-tceretian)\n- **AuthN:** Fetch tenant quota settings (Enterprise)\n- **BrowseDashboards:** Stop the request per selected search result [#139695](https://github.com/grafana/grafana/pull/139695), [@Clarity-89](https://github.com/Clarity-89)\n- **Combobox:** Truncate clipped values with an ellipsis [#135856](https://github.com/grafana/grafana/pull/135856), [@Clarity-89](https://github.com/Clarity-89)\n- **Command palette:** Ignore Shift+Enter for result activation [#137579](https://github.com/grafana/grafana/pull/137579), [@Clarity-89](https://github.com/Clarity-89)\n- **Dashboards:** Keep ad hoc multi-value operators after a version restore, JSON save or discard [#137380](https://github.com/grafana/grafana/pull/137380), [@nicwestvold](https://github.com/nicwestvold)\n- **Dashboards:** Restore deleted dashboards when their legacy ID was taken [#138152](https://github.com/grafana/grafana/pull/138152), [@Clarity-89](https://github.com/Clarity-89)\n- **Data Source:** Add series_limit option to fail Prometheus queries with too many series [#137921](https://github.com/grafana/grafana/pull/137921), [@adamyeats](https://github.com/adamyeats)\n- **Folders:** Enable starred folders for all users [#136846](https://github.com/grafana/grafana/pull/136846), [@Clarity-89](https://github.com/Clarity-89)\n- **Folders:** Remove the foldersAppPlatformAPI feature toggle [#136936](https://github.com/grafana/grafana/pull/136936), [@Clarity-89](https://github.com/Clarity-89)\n- **Git Sync:** Track queue entries separately and exclude retry backoff [#134741](https://github.com/grafana/grafana/pull/134741), [@ferruvich](https://github.com/ferruvich)\n- **Home:** Show your next on-call shift up to six months ahead [#139206](https://github.com/grafana/grafana/pull/139206), [@Clarity-89](https://github.com/Clarity-89)\n- **Homepage:** Show the redesigned homepage to all users [#136272](https://github.com/grafana/grafana/pull/136272), [@Clarity-89](https://github.com/Clarity-89)\n- **Log Details Stack Trace:** Add support to display full screen [#137088](https://github.com/grafana/grafana/pull/137088), [@matyax](https://github.com/matyax)\n- **Log Details:** Fully deprecate displayed fields controls - #136291 [#136332](https://github.com/grafana/grafana/pull/136332), [@matyax](https://github.com/matyax)\n- **Log Line:** Show in the list when a log line containts log-related fields or a stack trace [#136039](https://github.com/grafana/grafana/pull/136039), [@matyax](https://github.com/matyax)\n- **Logs Panel:** Extract infinite scroll log line renderer for better performance [#136345](https://github.com/grafana/grafana/pull/136345), [@matyax](https://github.com/matyax)\n- **Logs Table:** Show in the list when a log line containts log-related fields or a stack trace [#136161](https://github.com/grafana/grafana/pull/136161), [@matyax](https://github.com/matyax)\n- **Logs:** Add support for infinite scrolling in the top direction [#138121](https://github.com/grafana/grafana/pull/138121), [@matyax](https://github.com/matyax)\n- **Middleware:** Stop logging gzip warnings for 304 and 204 responses [#136097](https://github.com/grafana/grafana/pull/136097), [@lazerg](https://github.com/lazerg)\n- **Notebooks:** Open a new notebook from the kind registry in edit mode [#139573](https://github.com/grafana/grafana/pull/139573), [@Clarity-89](https://github.com/Clarity-89)\n- **Playlists:** Add per-dashboard interval support [#137146](https://github.com/grafana/grafana/pull/137146), [@evictorero](https://github.com/evictorero)\n- **Plugins:** Preinstall Grafana Assistant Onboarding app [#139549](https://github.com/grafana/grafana/pull/139549), [@svennergr](https://github.com/svennergr)\n- **Plugins:** add callAppPluginProxy [#137300](https://github.com/grafana/grafana/pull/137300), [@hugohaggmark](https://github.com/hugohaggmark)\n- **Plugins:** add getAppPluginHealth [#136816](https://github.com/grafana/grafana/pull/136816), [@hugohaggmark](https://github.com/hugohaggmark)\n- **Provisioning:** Always create and maintain folder metadata [#134727](https://github.com/grafana/grafana/pull/134727), [@ferruvich](https://github.com/ferruvich)\n- **Provisioning:** Don't prompt about unsaved changes when deleting a repository [#139311](https://github.com/grafana/grafana/pull/139311), [@Clarity-89](https://github.com/Clarity-89)\n- **Provisioning:** Filter repository resources by type [#137985](https://github.com/grafana/grafana/pull/137985), [@amalavet](https://github.com/amalavet)\n- **Provisioning:** Preserve existing folder identities when creating children [#137429](https://github.com/grafana/grafana/pull/137429), [@ferruvich](https://github.com/ferruvich)\n- **Provisioning:** Remove obsolete folder metadata flag plumbing [#134728](https://github.com/grafana/grafana/pull/134728), [@ferruvich](https://github.com/ferruvich)\n- **Provisioning:** Retire provisioningFolderMetadata feature flag [#134729](https://github.com/grafana/grafana/pull/134729), [@ferruvich](https://github.com/ferruvich)\n- **Provisioning:** Show live resource summary during initial sync [#137553](https://github.com/grafana/grafana/pull/137553), [@ferruvich](https://github.com/ferruvich)\n- **Provisioning:** Stop the unsaved changes prompt after saving a new dashboard [#139378](https://github.com/grafana/grafana/pull/139378), [@amalavet](https://github.com/amalavet)\n- **Provisioning:** allow same-host URL change on connection-backed repositories [#137070](https://github.com/grafana/grafana/pull/137070), [@MissingRoberto](https://github.com/MissingRoberto)\n- **Query Editor:** Promote queryEditorNext to GA [#137627](https://github.com/grafana/grafana/pull/137627), [@Develer](https://github.com/Develer)\n- **Server:** Prefer the system time zone database over a bundled copy [#139395](https://github.com/grafana/grafana/pull/139395), [@hairyhenderson](https://github.com/hairyhenderson)\n- **Stars:** Expose the stars service and star button to plugins [#138612](https://github.com/grafana/grafana/pull/138612), [@Clarity-89](https://github.com/Clarity-89)\n- **Stars:** Show starred objects of other app platform kinds [#136105](https://github.com/grafana/grafana/pull/136105), [@Clarity-89](https://github.com/Clarity-89)\n- **Trace view:** Show a collapsible summary for the erroring span [#135276](https://github.com/grafana/grafana/pull/135276), [@joey-grafana](https://github.com/joey-grafana)\n- **Tracing:** Deprecate Jaeger text-map propagation [#139747](https://github.com/grafana/grafana/pull/139747), [@AshrithaSB](https://github.com/AshrithaSB)\n- **Tracing:** Deprecate the Jaeger exporter [#139739](https://github.com/grafana/grafana/pull/139739), [@hairyhenderson](https://github.com/hairyhenderson)\n\n### Bug fixes\n\n- **(fix) Provisioning:** Original dashboard should not be overriden after save as copy [#139556](https://github.com/grafana/grafana/pull/139556), [@floriecai](https://github.com/floriecai)\n- **API server:** Fix frontend crash when a discovery version has no resources [#138984](https://github.com/grafana/grafana/pull/138984), [@Clarity-89](https://github.com/Clarity-89)\n- **Dashboard Import:** Fix importing v2 dashboards by Grafana.com ID [#137389](https://github.com/grafana/grafana/pull/137389), [@nicwestvold](https://github.com/nicwestvold)\n- **Dashboards:** Fix panic in v2 conversion for group by variables without a data source type [#137555](https://github.com/grafana/grafana/pull/137555), [@leventebalogh](https://github.com/leventebalogh)\n- **Expressions:** Set `X-Grafana-From-Expr` on data source requests [#136342](https://github.com/grafana/grafana/pull/136342), [@nicwest"
-            },
-            {
-              "name": "13.3.3",
-              "tag": "v13.3.3",
-              "url": "https://github.com/grafana/grafana/releases/tag/v13.3.3",
-              "published_at": "2026-12-08T15:26:47Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "[Download page](https://grafana.com/grafana/download/13.3.3)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n\n### Bug fixes\n\n- **Homepage:** Fix firing alerts failing to load for users in many teams [#139098](https://github.com/grafana/grafana/pull/139098), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
-            },
-            {
-              "name": "13.2.8",
-              "tag": "v13.2.8",
-              "url": "https://github.com/grafana/grafana/releases/tag/v13.2.8",
-              "published_at": "2026-12-08T15:20:54Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "[Download page](https://grafana.com/grafana/download/13.2.8)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n\n### Bug fixes\n\n- **Dashboards:** Keep tags set on a new dashboard when saving it [#131499](https://github.com/grafana/grafana/pull/131499), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
             }
           ],
           "last_commit": {
@@ -5243,7 +5243,7 @@
             "stars": 68524,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T14:30:21Z",
+            "pushed_at": "2026-12-22T14:35:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
@@ -5296,10 +5296,10 @@
             }
           ],
           "last_commit": {
-            "sha": "25687b5",
+            "sha": "d9c9308",
             "branch": "main",
-            "date": "2026-12-22T14:01:11Z",
-            "url": "https://github.com/prometheus/prometheus/commit/25687b532d364d5c0e4ccbe716267a75c6908297"
+            "date": "2026-12-22T14:35:12Z",
+            "url": "https://github.com/prometheus/prometheus/commit/d9c9308bb7207e0ad4eaa1591d6eb3bacdace140"
           }
         },
         {
@@ -5871,7 +5871,7 @@
             "stars": 11221,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T14:32:43Z",
+            "pushed_at": "2026-12-22T14:33:57Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
