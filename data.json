@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:16:50.662904Z",
+  "generated_at": "2026-12-22T17:22:10.223407Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43633,
+            "stars": 43634,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-22T15:39:30Z",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41195,
+            "stars": 41196,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-22T10:32:46Z",
@@ -205,10 +205,10 @@
             }
           ],
           "last_commit": {
-            "sha": "60d4370",
+            "sha": "1e82044",
             "branch": "Alpha",
-            "date": "2026-12-20T07:01:53Z",
-            "url": "https://github.com/MetaCubeX/mihomo/commit/60d4370996a3dab54c1d737be6c04bafbcfb9e49"
+            "date": "2026-12-22T15:18:17Z",
+            "url": "https://github.com/MetaCubeX/mihomo/commit/1e8204494fd9d32100c44924284b1976230dc730"
           }
         },
         {
@@ -220,7 +220,7 @@
             "stars": 83,
             "url": "https://github.com/Jolymmiles/Xray-core",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T16:40:02Z",
+            "pushed_at": "2026-12-22T17:17:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/75259437?v=4",
             "owner": "Jolymmiles"
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T17:16:19Z",
+            "pushed_at": "2026-12-22T17:19:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,41 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "c31c071",
+                  "message": "radicale3: bump to version v3.9.3 (major review,security)",
+                  "author": "Daniel F. Dickinson",
+                  "date": "2026-12-22T17:19:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/c31c07115bd8e7b9281e42e823d7371b59b7885c"
+                },
+                {
+                  "sha": "0280e25",
+                  "message": "passlib: update for takeover by libpass",
+                  "author": "Daniel F. Dickinson",
+                  "date": "2026-12-22T17:19:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/0280e2599a6de77d13f9526606eb84664c2da11b"
+                },
+                {
+                  "sha": "0318d3f",
+                  "message": "radicale3: bump to 3.9.2",
+                  "author": "Daniel F. Dickinson",
+                  "date": "2026-12-22T17:19:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/0318d3f6d17f6665437483a2b9fe637efd566c22"
+                },
+                {
+                  "sha": "8b3202d",
+                  "message": "radicale3: drop newly optional dependencies",
+                  "author": "Daniel F. Dickinson",
+                  "date": "2026-12-22T17:19:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/8b3202dc92c4e5201f915f5a8239d524c74fd297"
+                },
+                {
+                  "sha": "2054a01",
+                  "message": "radicale3: bump to v3.9.1 (security)",
+                  "author": "Daniel F. Dickinson",
+                  "date": "2026-12-22T17:19:24Z",
+                  "url": "https://github.com/openwrt/packages/commit/2054a019e4d480506aaf90e36814bc06b1614307"
+                },
+                {
                   "sha": "a52a4a1",
                   "message": "nano: fix build with glibc",
                   "author": "Michael Pfeifroth",
@@ -3523,41 +3558,6 @@
                   "author": "Hannu Nyman",
                   "date": "2026-12-17T16:43:53Z",
                   "url": "https://github.com/openwrt/packages/commit/9d259e25e81364fd3d9ba72340034c99c60f3478"
-                },
-                {
-                  "sha": "794b319",
-                  "message": "csshnpd: bump to c1.2.3 release",
-                  "author": "Chris Swan",
-                  "date": "2026-12-17T14:16:23Z",
-                  "url": "https://github.com/openwrt/packages/commit/794b319999f48c8f33bacee79a76bb62ff1dc6fe"
-                },
-                {
-                  "sha": "eea195a",
-                  "message": "travelmate: fix per-uplink vpn setting in vpn handler",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-16T20:21:14Z",
-                  "url": "https://github.com/openwrt/packages/commit/eea195a6e57b8a2558d287c54f43dc0e1bbd8092"
-                },
-                {
-                  "sha": "f805a3b",
-                  "message": "telegraf: update to 1.41.0",
-                  "author": "Niklas Thorild",
-                  "date": "2026-12-16T19:51:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/f805a3b36ec613faac50f06254f7883c2ae2fad6"
-                },
-                {
-                  "sha": "447b5bb",
-                  "message": "csshnpd: bump to c1.2.2 release",
-                  "author": "Chris Swan",
-                  "date": "2026-12-16T19:51:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/447b5bbc78ed8609d998901e4a321a32d2da2e0e"
-                },
-                {
-                  "sha": "3ba957f",
-                  "message": "collectd: update to 5.12.3",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-16T19:20:23Z",
-                  "url": "https://github.com/openwrt/packages/commit/3ba957fc0de7ad7a26f2027c64ed37114366c515"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95836,
+            "stars": 95837,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-22T14:35:24Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "571a0bc",
-            "branch": "idastambuk/panel-description-bug",
-            "date": "2026-12-22T11:20:36Z",
-            "url": "https://github.com/grafana/grafana/commit/571a0bc0be3414aa23a08edc5de38ef86eb7f1f4"
+            "sha": "f8757f2",
+            "branch": "main",
+            "date": "2026-12-22T11:28:43Z",
+            "url": "https://github.com/grafana/grafana/commit/f8757f2fce0eb6d93823972ddac1b90816bb878c"
           }
         },
         {
