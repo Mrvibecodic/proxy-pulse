@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:44:34.885682Z",
+  "generated_at": "2026-12-22T16:49:54.353305Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36869,
+            "stars": 36870,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-22T16:31:07Z",
@@ -703,7 +703,7 @@
           "track": "releases",
           "meta": {
             "description": "A fork of the multi-platform proxy client FlClash, based on original Mihomo Core, simple and easy to use, open source and ad-free.",
-            "stars": 1690,
+            "stars": 1691,
             "url": "https://github.com/flclashx/FlClashX",
             "default_branch": "main",
             "pushed_at": "2026-12-12T10:56:03Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9170,
+            "stars": 9171,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-22T14:38:07Z",
@@ -1190,7 +1190,7 @@
             "stars": 4694,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T16:01:39Z",
+            "pushed_at": "2026-12-22T16:49:38Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "aeeb339",
+                  "message": "shadow: update to 4.20.5",
+                  "author": "John Audia",
+                  "date": "2026-12-22T16:50:05Z",
+                  "url": "https://github.com/openwrt/packages/commit/aeeb339d0e7e7c148fc41dfaae71f89e6ede59d8"
+                },
+                {
+                  "sha": "f566bf7",
+                  "message": "tiff: update to 4.7.2",
+                  "author": "James Buren",
+                  "date": "2026-12-22T16:49:37Z",
+                  "url": "https://github.com/openwrt/packages/commit/f566bf7d01f4611190c90ac5e6b6e1d0f328697b"
+                },
+                {
                   "sha": "71aed98",
                   "message": "shunt: update to 0.6.1",
                   "author": "Dirk Brenken",
@@ -2039,20 +2053,6 @@
                   "author": "John Audia",
                   "date": "2026-12-21T06:58:34Z",
                   "url": "https://github.com/openwrt/packages/commit/fddeee97ed11d3a20071a07e44947410d317d39e"
-                },
-                {
-                  "sha": "2301217",
-                  "message": "snowflake: update to 2.15.5",
-                  "author": "Nick Hainke",
-                  "date": "2026-12-21T06:37:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/23012171fc01bec5605aa9bed53cc1d3654f0cb1"
-                },
-                {
-                  "sha": "d8be63e",
-                  "message": "shunt: release 0.6.0",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-20T21:54:45Z",
-                  "url": "https://github.com/openwrt/packages/commit/d8be63e2a51dd803886486011e8b2a98a50c4c6a"
                 }
               ]
             },
@@ -4636,12 +4636,21 @@
             "stars": 12,
             "url": "https://github.com/Medium1992/xray-proxy-ros",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T16:40:59Z",
+            "pushed_at": "2026-12-22T16:46:38Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/122653016?v=4",
             "owner": "Medium1992"
           },
           "releases": [
+            {
+              "name": "Xray core v26.12.22",
+              "tag": "stable",
+              "url": "https://github.com/Medium1992/xray-proxy-ros/releases/tag/stable",
+              "published_at": "2026-12-22T16:45:20Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "Ядро Xray, собранное из XTLS/Xray-core@v26.12.22\nна Go 1.27.5.\n\nАрхивы под четыре архитектуры RouterOS, плюс распакованные бинарники\namd64 и arm64 для запуска вне контейнера.\n\nРелиз катящийся: ассеты заменяются на каждой новой сборке.\n"
+            },
             {
               "name": "Xray core alpha f964526",
               "tag": "alpha",
@@ -4650,15 +4659,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "Ядро Xray, собранное из XTLS/Xray-core@f964526e3d8c14b9b9195a4a372b97a9802c6e75\nна Go 1.27.5.\n\nАрхивы под четыре архитектуры RouterOS, плюс распакованные бинарники\namd64 и arm64 для запуска вне контейнера.\n\nРелиз катящийся: ассеты заменяются на каждой новой сборке.\n"
-            },
-            {
-              "name": "Xray core v26.11.9",
-              "tag": "stable",
-              "url": "https://github.com/Medium1992/xray-proxy-ros/releases/tag/stable",
-              "published_at": "2026-11-14T20:37:05Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "Ядро Xray, собранное из XTLS/Xray-core@v26.11.9\nна Go 1.27.4.\n\nАрхивы под четыре архитектуры RouterOS, плюс распакованные бинарники\namd64 и arm64 для запуска вне контейнера.\n\nРелиз катящийся: ассеты заменяются на каждой новой сборке.\n"
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78685,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T16:44:07Z",
+            "pushed_at": "2026-12-22T16:49:39Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
