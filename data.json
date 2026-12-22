@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:34:27.215064Z",
+  "generated_at": "2026-12-22T20:39:47.925614Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4695,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T20:26:47Z",
+            "pushed_at": "2026-12-22T20:36:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,27 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "a6da00f",
+                  "message": "librespeed-common: cut a history reply that ubus cannot carry",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-22T20:22:14Z",
+                  "url": "https://github.com/openwrt/packages/commit/a6da00ff4fde46f4dd1b8c5d276bdc11a2cb7df6"
+                },
+                {
+                  "sha": "f6d7578",
+                  "message": "librespeed-common: free the lock before the server list is fetched",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-22T20:22:14Z",
+                  "url": "https://github.com/openwrt/packages/commit/f6d75781784e33fb0ff7127c3f9e966c9168d66c"
+                },
+                {
+                  "sha": "6000ea1",
+                  "message": "librespeed-common: hold the lock before start answers",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-22T20:22:13Z",
+                  "url": "https://github.com/openwrt/packages/commit/6000ea140facd10a34c12cae706cb058b4975be1"
+                },
+                {
                   "sha": "c31c071",
                   "message": "radicale3: bump to version v3.9.3 (major review,security)",
                   "author": "Daniel F. Dickinson",
@@ -3537,27 +3558,6 @@
                   "author": "Florian Maurer",
                   "date": "2026-12-18T05:24:16Z",
                   "url": "https://github.com/openwrt/packages/commit/d1dbf45e0d4d3a492094b8e3698441192cd4739b"
-                },
-                {
-                  "sha": "8f06ff5",
-                  "message": "weechat: allow more relay ports",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-18T01:53:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/8f06ff5bb8b0f83071c38cf39821806c9091fd63"
-                },
-                {
-                  "sha": "13f9b09",
-                  "message": "cloudflared: update to 2026.12.1",
-                  "author": "Alex Rybonka",
-                  "date": "2026-12-17T19:40:52Z",
-                  "url": "https://github.com/openwrt/packages/commit/13f9b0963883def2bb886f5e93ca6da3d619280e"
-                },
-                {
-                  "sha": "9d259e2",
-                  "message": "mosquitto: adjust to upstream re-release of 2.0.23",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-17T16:43:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/9d259e25e81364fd3d9ba72340034c99c60f3478"
                 }
               ]
             },
@@ -5039,7 +5039,7 @@
             "stars": 95846,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T20:32:10Z",
+            "pushed_at": "2026-12-22T20:38:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
             "owner": "louislam"
@@ -5160,10 +5160,10 @@
             }
           ],
           "last_commit": {
-            "sha": "be4f8b1",
+            "sha": "21c6106",
             "branch": "main",
-            "date": "2026-12-20T17:16:08Z",
-            "url": "https://github.com/henrygd/beszel/commit/be4f8b1844546d3cda682e810f66da04b826a331"
+            "date": "2026-12-22T12:32:26Z",
+            "url": "https://github.com/henrygd/beszel/commit/21c61062e6d26d0c35a7b703e610edb5f8969d5c"
           }
         },
         {
@@ -5175,7 +5175,7 @@
             "stars": 78685,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T19:33:23Z",
+            "pushed_at": "2026-12-22T20:35:21Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5311,7 +5311,7 @@
             "stars": 82014,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T20:34:09Z",
+            "pushed_at": "2026-12-22T20:37:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "4dbef65",
+            "sha": "1fa13c9",
             "branch": "master",
-            "date": "2026-12-22T16:08:29Z",
-            "url": "https://github.com/netdata/netdata/commit/4dbef65825bbc788b7fa4cba5841c92203e6fdc0"
+            "date": "2026-12-22T16:57:48Z",
+            "url": "https://github.com/netdata/netdata/commit/1fa13c9fd529c78cddb97824eafbc0c75d4e2e49"
           }
         },
         {
