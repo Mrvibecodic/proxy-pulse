@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:29:10.211801Z",
+  "generated_at": "2026-12-23T21:34:30.242453Z",
   "groups": [
     {
       "id": "cores",
@@ -137,10 +137,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ba7ac65",
-            "branch": "stable",
-            "date": "2026-12-23T02:57:59Z",
-            "url": "https://github.com/SagerNet/sing-box/commit/ba7ac658bdb7052cc3aeec49e6e0c732598605f2"
+            "sha": "ec013e2",
+            "branch": "testing",
+            "date": "2026-12-23T02:58:03Z",
+            "url": "https://github.com/SagerNet/sing-box/commit/ec013e24c229f04e61fe99d8e93d50af51798e98"
           }
         },
         {
@@ -273,10 +273,10 @@
             }
           ],
           "last_commit": {
-            "sha": "456fe19",
-            "branch": "chore/sync-xtls-f964526e-landing",
-            "date": "2026-12-22T22:23:11Z",
-            "url": "https://github.com/Jolymmiles/Xray-core/commit/456fe19098fe43c52f232e68cd02cb4ee1df3d40"
+            "sha": "0742d9f",
+            "branch": "main",
+            "date": "2026-12-22T23:12:18Z",
+            "url": "https://github.com/Jolymmiles/Xray-core/commit/0742d9f8d51383f14802e9f5bfe0b176810f402c"
           }
         }
       ]
@@ -1190,7 +1190,7 @@
             "stars": 4695,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-23T21:11:13Z",
+            "pushed_at": "2026-12-23T21:33:45Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "3929ea5",
+                  "message": "uvol: autopart: wipe old signatures from the new partition",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-23T21:33:44Z",
+                  "url": "https://github.com/openwrt/packages/commit/3929ea5442fbc4c196c392413f925481e6757d47"
+                },
+                {
+                  "sha": "6d827b7",
+                  "message": "uvol: autopart: complete an interrupted first boot",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-23T21:33:44Z",
+                  "url": "https://github.com/openwrt/packages/commit/6d827b74e57734c6d6c196d30f79011d5fd224c5"
+                },
+                {
+                  "sha": "c938449",
+                  "message": "uvol: autopart: initialise the partition it created",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-23T21:33:44Z",
+                  "url": "https://github.com/openwrt/packages/commit/c938449dca92efb11b78cb385040cfdcab825c5e"
+                },
+                {
                   "sha": "28b4b28",
                   "message": "lease-sync: add DHCP lease sync daemon",
                   "author": "Pierre Gaufillet",
@@ -2032,27 +2053,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-22T10:12:42Z",
                   "url": "https://github.com/openwrt/packages/commit/37f0606fc7fdc4618f8f07d63a23e66ee2b285f1"
-                },
-                {
-                  "sha": "287bcb0",
-                  "message": "treewide: update my maintainer email address",
-                  "author": "Nick Hainke",
-                  "date": "2026-12-22T09:30:37Z",
-                  "url": "https://github.com/openwrt/packages/commit/287bcb01caa6df686b8de7a9a78b387e9b753692"
-                },
-                {
-                  "sha": "ae17abe",
-                  "message": "tvheadend: update to 2026-12-21",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-22T07:44:05Z",
-                  "url": "https://github.com/openwrt/packages/commit/ae17abe19c50927ee6ff43676034ea30dc09ffd8"
-                },
-                {
-                  "sha": "1112003",
-                  "message": "amneziawg-tools: add AmneziaWG userspace tools package",
-                  "author": "Karen Khachatryan",
-                  "date": "2026-12-22T07:03:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/11120030aefa724dc8c5c40a3cb61031ebc7ff5d"
                 }
               ]
             },
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78595,
+            "stars": 78596,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-23T21:10:59Z",
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68436,
+            "stars": 68437,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-23T18:41:08Z",
