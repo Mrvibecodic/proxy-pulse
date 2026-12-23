@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:05:31.643723Z",
+  "generated_at": "2026-12-23T10:10:50.159447Z",
   "groups": [
     {
       "id": "cores",
@@ -84,12 +84,30 @@
             "stars": 41225,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-23T08:41:55Z",
+            "pushed_at": "2026-12-23T10:08:38Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
           },
           "releases": [
+            {
+              "name": "1.15.0-beta.5",
+              "tag": "v1.15.0-beta.5",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.5",
+              "published_at": "2026-12-23T10:08:42Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Support connecting to multiple WireGuard peers and Tailscale exit nodes simultaneously **1**\n* Add custom DERP and separate dialer options for the Tailscale endpoint **2**\n* Add per-user route authorization for MASQUE server **3**\n* Add F5 SAML authentication support for OpenConnect **4**\n* Update MASQUE client and Tailcat options **5**\n* Fixes and improvements\n\n**1**:\n\nOutbound and endpoint references (such as `outbound`, `final`, `detour`, `selector`, and `urltest`) now support [Tag Options](https://sing-box.sagernet.org/configuration/shared/tag-options/), allowing them to be written as objects with per-reference options.\n\n[WireGuard](https://sing-box.sagernet.org/configuration/endpoint/wireguard/#tag-options) supports selecting a peer by [`peers.tag`](https://sing-box.sagernet.org/configuration/endpoint/wireguard/#peerstag) with `peer`, and [Tailscale](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#tag-options) supports selecting an exit node per reference with `exit_node`.\n\n`allowed_ips` in WireGuard peers is deprecated and will be removed in sing-box 1.17.0. See [Migration](https://sing-box.sagernet.org/migration/#migrate-wireguard-allowed-ips).\n\n**2**:\n\nThe [Tailscale](https://sing-box.sagernet.org/configuration/endpoint/tailscale/) endpoint adds [`derp_region`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#derp_region), [`derp_servers`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#derp_servers), [`disable_control_derp_servers`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#disable_control_derp_servers), [`derp_dialer`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#derp_dialer), and [`wireguard_dialer`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#wireguard_dialer) to customize DERP regions or servers and configure separate dialers for DERP and direct peer connections.\n\n**3**:\n\n[`users.allowed_routes`](https://sing-box.sagernet.org/configuration/endpoint/masque-server/#usersallowed_routes) restricts which IP prefixes each user may advertise to a [MASQUE Server](https://sing-box.sagernet.org/configuration/endpoint/masque-server/). No client-advertised routes are accepted by default.\n\n**4**:\n\nThe [OpenConnect Client](https://sing-box.sagernet.org/configuration/endpoint/openconnect/#external_auth_disabled) endpoint now supports SAML authentication for F5 VPN servers through the sing-box graphical clients and `sing-box api`.\n\n**5**:\n\n`capsule_include_context_id` in [MASQUE Client](https://sing-box.sagernet.org/configuration/endpoint/masque-client/) is replaced by [`disable_capsule_context_id`](https://sing-box.sagernet.org/configuration/endpoint/masque-client/#disable_capsule_context_id).\n\n`derp_servers` in [Tailcat](https://sing-box.sagernet.org/configuration/inbound/tailcat/#derp_servers) now uses `server`, `server_port` and `tls` instead of `host`, `derp_port` and `cert_name`. `ipv4` and `ipv6` are removed.\n"
+            },
+            {
+              "name": "1.14.11",
+              "tag": "v1.14.11",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.11",
+              "published_at": "2026-12-23T10:07:38Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Fixes and improvements\n"
+            },
             {
               "name": "1.15.0-beta.4",
               "tag": "v1.15.0-beta.4",
@@ -116,24 +134,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "## :memo: Release Notes\n\n* Introducing our new native Windows client **1**\n* Add SSTP client and server support **2**\n* Add per-user address pools for VPN servers **3**\n* Add `gateway_mac_address` rule item **4**\n* Add `disorder` TLS fragmentation method **5**\n* Support CIDR prefixes in bind addresses **6**\n* Fixes and improvements\n\n**1**:\n\nOur new native [Windows client](https://sing-box.sagernet.org/clients/desktop/) is developed in its own [repository](https://github.com/SagerNet/sing-box-for-windows) and distributed alongside sing-box on [GitHub Releases](https://github.com/SagerNet/sing-box/releases).\n\n**2**:\n\nSee [SSTP Client](https://sing-box.sagernet.org/configuration/endpoint/sstp-client/), [SSTP Server](https://sing-box.sagernet.org/configuration/endpoint/sstp-server/) and [SSTP DNS Server](https://sing-box.sagernet.org/configuration/dns/server/sstp/).\n\n**3**:\n\n`users.address` reserves IP prefixes within the server's address pool for individual users.\n\nSee [OpenVPN Server](https://sing-box.sagernet.org/configuration/endpoint/openvpn-server/#usersaddress), [IKEv2 Server](https://sing-box.sagernet.org/configuration/endpoint/ikev2-server/#usersaddress), [MASQUE Server](https://sing-box.sagernet.org/configuration/endpoint/masque-server/#usersaddress) and [SSTP Server](https://sing-box.sagernet.org/configuration/endpoint/sstp-server/#usersaddress).\n\n**4**:\n\nSee [Route Rule](https://sing-box.sagernet.org/configuration/route/rule/#gateway_mac_address) and [DNS Rule](https://sing-box.sagernet.org/configuration/dns/rule/#gateway_mac_address).\n\n**5**:\n\n`disorder` fragments the TLS handshake into multiple TCP segments with out-of-order delivery.\n\n[`fragment`](https://sing-box.sagernet.org/configuration/shared/tls/#fragment) and [`tls_fragment`](https://sing-box.sagernet.org/configuration/route/rule_action/#tls_fragment) now accept `segment`, `disorder` or `record`.\n\nBoolean values for `fragment` and `tls_fragment`, as well as `record_fragment` and `tls_record_fragment`, are deprecated and will be removed in sing-box 1.17.0. See [Migration](https://sing-box.sagernet.org/migration/#migrate-tls-fragmentation-options).\n\n**6**:\n\n[`inet4_bind_address`](https://sing-box.sagernet.org/configuration/shared/dial/#inet4_bind_address) and [`inet6_bind_address`](https://sing-box.sagernet.org/configuration/shared/dial/#inet6_bind_address) now accept CIDR prefixes to select a matching local address.\n"
-            },
-            {
-              "name": "1.14.10",
-              "tag": "v1.14.10",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.10",
-              "published_at": "2026-12-18T08:28:58Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Remove CCM and OCM services **1**\n* Drop 32-bit builds of the desktop clients **2**\n* Fixes and improvements\n\n**1**:\n\nThis usage has no value; use ADE instead. Both services have long been unable to work properly and carry risks.\n\nSee [Deprecated](https://sing-box.sagernet.org/deprecated/#ccm-and-ocm-services).\n\n**2**:\n\nDesktop client builds for Windows x86 and Linux armv7l are no longer provided because Electron has dropped support for both platforms.\n"
-            },
-            {
-              "name": "1.15.0-beta.1",
-              "tag": "v1.15.0-beta.1",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.1",
-              "published_at": "2026-12-12T08:09:07Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Add IKEv2 client and server support **1**\n* Improve MASQUE client interoperability **2**\n* Fixes and improvements\n\n**1**:\n\nThe new [IKEv2 Client](https://sing-box.sagernet.org/configuration/endpoint/ikev2-client/) and [IKEv2 Server](https://sing-box.sagernet.org/configuration/endpoint/ikev2-server/) endpoints provide IKEv2/IPsec VPN support. The new [IKEv2 DNS server](https://sing-box.sagernet.org/configuration/dns/server/ikev2/) uses DNS settings provided by the VPN server.\n\n**2**:\n\nThe [MASQUE Client](https://sing-box.sagernet.org/configuration/endpoint/masque-client/) now supports static tunnel addresses and new protocol options for compatibility with more servers.\n"
             }
           ],
           "last_commit": {
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9187,
+            "stars": 9188,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-22T14:38:07Z",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "2172489",
-            "branch": "master",
-            "date": "2026-12-22T17:34:30Z",
-            "url": "https://github.com/openwrt/openwrt/commit/21724892bc60f16621323dcbb6464cfd71e4f1d1"
+            "sha": "d3c1d0e",
+            "branch": "main",
+            "date": "2026-12-22T17:54:18Z",
+            "url": "https://github.com/openwrt/openwrt/commit/d3c1d0e0ff25df1f99a35e902c23ca21aef31e6a"
           }
         },
         {
@@ -5107,7 +5107,7 @@
             "stars": 28330,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
-            "pushed_at": "2026-12-23T09:11:24Z",
+            "pushed_at": "2026-12-23T10:10:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/8519632?v=4",
             "owner": "henrygd"
@@ -5175,7 +5175,7 @@
             "stars": 78700,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-23T10:03:27Z",
+            "pushed_at": "2026-12-23T10:05:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
