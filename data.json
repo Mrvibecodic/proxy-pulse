@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:07:45.183408Z",
+  "generated_at": "2026-12-23T00:13:06.056818Z",
   "groups": [
     {
       "id": "cores",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "74256ec",
-            "branch": "main",
-            "date": "2026-12-22T17:38:50Z",
-            "url": "https://github.com/openwrt/openwrt/commit/74256ec757a0714117918ac6fe57caf4a02af919"
+            "sha": "fab6c81",
+            "branch": "master",
+            "date": "2026-12-22T14:00:34Z",
+            "url": "https://github.com/openwrt/openwrt/commit/fab6c816b9161dfa60d3ce56cfc4bcf8bfa8e002"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4696,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T21:53:59Z",
+            "pushed_at": "2026-12-23T00:09:44Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,34 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "d2cc17f",
+                  "message": "syncthing: bump to 2.2.0",
+                  "author": "George Sapkin",
+                  "date": "2026-12-23T00:09:43Z",
+                  "url": "https://github.com/openwrt/packages/commit/d2cc17f6b62fcfbe17276f0523f8e28a60bd7dbb"
+                },
+                {
+                  "sha": "c80383f",
+                  "message": "adguardhome: bump to 1.0.3",
+                  "author": "George Sapkin",
+                  "date": "2026-12-23T00:09:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/c80383fc89eee7e4d159d1756adf55b75152b601"
+                },
+                {
+                  "sha": "c52abe1",
+                  "message": "adguardhome: restart on upgrade",
+                  "author": "George Sapkin",
+                  "date": "2026-12-23T00:09:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/c52abe1feb067f93ca22be04918d220b07de9c04"
+                },
+                {
+                  "sha": "d2a1c68",
+                  "message": "adguardhome: add ujail guard",
+                  "author": "George Sapkin",
+                  "date": "2026-12-23T00:09:02Z",
+                  "url": "https://github.com/openwrt/packages/commit/d2a1c680c702daddc70fa3fe8e834d4a010df3d1"
+                },
+                {
                   "sha": "30ab94c",
                   "message": "ovpn-dco: do not use the QCE crypto engine",
                   "author": "Alexandru Ardelean",
@@ -3530,34 +3558,6 @@
                   "author": "Florian Eckert",
                   "date": "2026-12-18T07:04:25Z",
                   "url": "https://github.com/openwrt/packages/commit/f65e2d10a4d503ed01c39835c507987d80512194"
-                },
-                {
-                  "sha": "1cd9b4a",
-                  "message": "nano: update to 9.4",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-18T06:21:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/1cd9b4ae718f0fbdd9797819e8668e009dfc9d3e"
-                },
-                {
-                  "sha": "6d50ddb",
-                  "message": "nano: add missing CONFLICTS between variants",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-18T06:20:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/6d50ddb64e94f5669b328115bca327954e30e0c3"
-                },
-                {
-                  "sha": "7b97c3f",
-                  "message": "nano: enable uci syntax highlighting by default",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-18T06:20:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/7b97c3fccfd5e0d6b163b13208336b2f974ee81e"
-                },
-                {
-                  "sha": "868c80a",
-                  "message": "uradvd: add adv_link_mtu and pref64 UCI options",
-                  "author": "Florian Maurer",
-                  "date": "2026-12-18T05:24:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/868c80ad01237ef3a7abb7cc7e4dce32647fd978"
                 }
               ]
             },
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78688,
+            "stars": 78689,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T22:44:51Z",
+            "pushed_at": "2026-12-23T00:09:40Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5311,7 +5311,7 @@
             "stars": 82015,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-22T23:31:42Z",
+            "pushed_at": "2026-12-23T00:12:05Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5871,7 +5871,7 @@
             "stars": 11222,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-22T23:58:57Z",
+            "pushed_at": "2026-12-23T00:09:43Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
