@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:07:49.237473Z",
+  "generated_at": "2026-12-23T21:13:09.422734Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4695,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-23T15:18:27Z",
+            "pushed_at": "2026-12-23T21:11:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "28b4b28",
+                  "message": "lease-sync: add DHCP lease sync daemon",
+                  "author": "Pierre Gaufillet",
+                  "date": "2026-12-23T21:11:13Z",
+                  "url": "https://github.com/openwrt/packages/commit/28b4b2862076bff44efe92dd4a53c69fee9218cc"
+                },
+                {
                   "sha": "9b12a1d",
                   "message": "bird3: update to 3.4.1",
                   "author": "Bradford Zhang",
@@ -2046,13 +2053,6 @@
                   "author": "Karen Khachatryan",
                   "date": "2026-12-22T07:03:07Z",
                   "url": "https://github.com/openwrt/packages/commit/11120030aefa724dc8c5c40a3cb61031ebc7ff5d"
-                },
-                {
-                  "sha": "a5f5116",
-                  "message": "netifyd: fix SIGSEGV on 32-bit MIPS when connecting to Unix socket",
-                  "author": "Rongliang Hu",
-                  "date": "2026-12-21T20:00:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/a5f51165695e871400e9c436d97facd8d19137a5"
                 }
               ]
             },
@@ -4336,7 +4336,7 @@
             "stars": 157,
             "url": "https://github.com/Medium1992/mihomo-proxy-ros",
             "default_branch": "main",
-            "pushed_at": "2026-12-23T08:03:36Z",
+            "pushed_at": "2026-12-23T21:10:23Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/122653016?v=4",
             "owner": "Medium1992"
@@ -4404,7 +4404,7 @@
             "stars": 15,
             "url": "https://github.com/Medium1992/mihomo-ros",
             "default_branch": "main",
-            "pushed_at": "2026-12-18T18:54:27Z",
+            "pushed_at": "2026-12-23T21:10:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/122653016?v=4",
             "owner": "Medium1992"
@@ -4413,6 +4413,13 @@
             {
               "name": "main",
               "commits": [
+                {
+                  "sha": "8f46642",
+                  "message": "Add -upx and -upx-gvisor images, restore the TUN routes after a core restart",
+                  "author": "medium",
+                  "date": "2026-12-23T21:10:21Z",
+                  "url": "https://github.com/Medium1992/mihomo-ros/commit/8f46642d2b3cbed8109cadb15b7d17a802ca9305"
+                },
                 {
                   "sha": "107aa61",
                   "message": "Rename the English README screenshots to -en",
@@ -4615,13 +4622,6 @@
                   "author": "github-actions[bot]",
                   "date": "2026-07-18T13:14:44Z",
                   "url": "https://github.com/Medium1992/mihomo-ros/commit/1376f0c26950e1a49b3c48b91e5963cd966def2e"
-                },
-                {
-                  "sha": "7a4ef83",
-                  "message": "Auto-update: mihomo v1.19.28",
-                  "author": "github-actions[bot]",
-                  "date": "2026-07-16T18:26:22Z",
-                  "url": "https://github.com/Medium1992/mihomo-ros/commit/7a4ef839150637bebd883cf5b1315eb3c7fea961"
                 }
               ]
             }
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78608,
+            "stars": 78607,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-23T20:57:27Z",
+            "pushed_at": "2026-12-23T21:10:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68455,
+            "stars": 68456,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-23T18:41:08Z",
