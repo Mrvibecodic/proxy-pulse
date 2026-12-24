@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:08:50.941486Z",
+  "generated_at": "2026-12-24T15:14:09.419867Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36926,
+            "stars": 36925,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-24T13:43:56Z",
@@ -509,6 +509,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash clod-v0.1.19-alpha.3",
+              "tag": "clod-v0.1.19-alpha.3",
+              "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.3",
+              "published_at": "2026-12-24T15:09:35Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\nТолько для тестеров.\n\n### Ядро Clod Core\n\n- Программы, которые закончили отправку и ждут ответ, больше не теряют его на серверах XHTTP, gRPC и VLESS с шифрованием (encryption), если сервер это поддерживает\n- Ядро больше не падает после многих прерванных загрузок через серверы XHTTP\n- Отпечаток браузера Edge обновлён до свежей версии, раньше он повторял Edge 85\n- Проверена работа с новыми сборками ядра Xray, серверы на прежних версиях работают как раньше"
+            },
+            {
               "name": "Clod Clash clod-v0.1.19-alpha.2",
               "tag": "clod-v0.1.19-alpha.2",
               "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.2",
@@ -543,15 +552,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\n### Ядро Clod Core\n\n- Правила по спискам сайтов и стран (GEOSITE, GEOIP) снова работают сами, если список не загрузился с первого раза; раньше могли не срабатывать до перезапуска\n- Подписки с правилами по спискам сайтов (GEOSITE) подключаются быстрее\n\n### Исправлено\n\n- Windows: если окно программы стало пустым, зависло или не открылось, программа восстанавливает его сама; подключение при этом не прерывается\n- Windows: если компонента Microsoft Edge WebView2 нет или он не работает, программа предлагает его установить\n- Установка программы больше не прерывается, если не удалось установить WebView2"
-            },
-            {
-              "name": "Clod Clash clod-v0.1.18-alpha.2",
-              "tag": "clod-v0.1.18-alpha.2",
-              "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.18-alpha.2",
-              "published_at": "2026-12-17T12:13:31Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "\n### Ядро Clod Core\n\n- Если в подписке есть правила по спискам сайтов (GEOSITE), ядро занимает меньше памяти\n- На macOS правила по приложениям срабатывают и после того, как приложение обновило само себя\n\n### Изменено\n\n- Режим TUN меньше нагружает процессор: если провайдер не указал стек, работает MIPS вместо gVisor; прежний можно выбрать в окне «Режим TUN»"
             }
           ],
           "last_commit": {
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95893,
+            "stars": 95894,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-24T00:04:56Z",
@@ -5432,10 +5432,10 @@
             }
           ],
           "last_commit": {
-            "sha": "e57099a",
+            "sha": "cff4ca7",
             "branch": "object-storage",
-            "date": "2026-12-23T07:52:28Z",
-            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/e57099aec6422e11e4e3de3ddfd9ed2cd1c9d480"
+            "date": "2026-12-23T11:01:55Z",
+            "url": "https://github.com/victoriametrics/VictoriaMetrics/commit/cff4ca7e65bf890e3ab63e6e3bd148e03d06a901"
           }
         },
         {
