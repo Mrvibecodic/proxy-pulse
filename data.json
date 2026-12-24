@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:46:28.381375Z",
+  "generated_at": "2026-12-24T11:51:47.734917Z",
   "groups": [
     {
       "id": "cores",
@@ -4135,7 +4135,7 @@
           "track": "releases",
           "meta": {
             "description": "DPI bypass multi platform",
-            "stars": 17886,
+            "stars": 17887,
             "url": "https://github.com/bol-van/zapret",
             "default_branch": "master",
             "pushed_at": "2026-12-06T15:16:31Z",
@@ -4742,7 +4742,7 @@
           "track": "releases",
           "meta": {
             "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-            "stars": 2515,
+            "stars": 2516,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
             "pushed_at": "2026-12-21T16:39:39Z",
@@ -4876,7 +4876,7 @@
               "published_at": "2026-12-24T11:41:34Z",
               "prerelease": false,
               "author": "zerolabnet",
-              "body": "## SSClash v8.3.0\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.3.0).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+              "body": "## SSClash v8.3.0\r\n\r\n**New**\r\n\r\nfeat(dnsfilter): add an optional OpenWrt parental DNS filter\r\n- Settings → Modules → Parental DNS filter is off by default. On OpenWrt Gateway it adds DNS filtering with Control, Groups, Filter list, and Settings.\r\n- A group is a set of OpenWrt DHCP host reservations. While the group filter is on, SSClash redirects those clients' IPv4 TCP/UDP :53 queries to the group's DNS when on. Domain rules stay on that DNS server. AdGuard Home is the list host: SSClash serves `/dns-filter/filter.list` without a browser login and can ask AdGuard Home to refresh the list.\r\n- While the group filter is off, clients go to DNS when off. LAN DNS leaves them on the ordinary LAN DNS path. With the default OpenWrt firewall redirect, that path is Mihomo DNS :7874. With dnsmasq upstream, the query reaches dnsmasq, and dnsmasq forwards it to Mihomo.\r\n- An enabled schedule is a window when the group filter is off. A manual toggle turns every schedule on that group off. Block internet access while the filter is on drops that device's forwarded IPv4 traffic to public destinations and leaves the router, LAN, CGNAT, broadcast, and multicast reachable.\r\n- Bypass clients and DSCP bypass skip this intercept. The intercept is IPv4 only. On the iptables backend the module needs ipset.\r\n\r\ndocs(readme): document the OpenWrt parental DNS filter\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             },
             {
               "name": "v8.2.3",
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 82030,
+            "stars": 82031,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-24T10:53:19Z",
