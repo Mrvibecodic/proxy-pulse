@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:26:14.825669Z",
+  "generated_at": "2026-12-24T14:31:33.230945Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29864,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-24T11:08:51Z",
+            "pushed_at": "2026-12-24T14:28:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -4863,12 +4863,21 @@
             "stars": 189,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
-            "pushed_at": "2026-12-24T12:56:29Z",
+            "pushed_at": "2026-12-24T14:29:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/71016736?v=4",
             "owner": "zerolabnet"
           },
           "releases": [
+            {
+              "name": "v8.3.2",
+              "tag": "v8.3.2",
+              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.3.2",
+              "published_at": "2026-12-24T14:29:59Z",
+              "prerelease": false,
+              "author": "zerolabnet",
+              "body": "## SSClash v8.3.2\r\n\r\nfix(web): use the black Proxies tip for hover hints\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
+            },
             {
               "name": "v8.3.1",
               "tag": "v8.3.1",
@@ -4904,15 +4913,6 @@
               "prerelease": false,
               "author": "zerolabnet",
               "body": "## SSClash v8.2.2\r\n\r\nfix(web): equalize Proxies chain arrow spacing\r\n- Nested arrows made hop gaps 8px on one side and 3px on the other. Sibling chainArrow nodes now match the 6px spacing already used on Connections.\r\n\r\nfix(locale): updating UI terms\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
-            },
-            {
-              "name": "v8.2.1",
-              "tag": "v8.2.1",
-              "url": "https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.2.1",
-              "published_at": "2026-12-20T18:02:38Z",
-              "prerelease": false,
-              "author": "zerolabnet",
-              "body": "## SSClash v8.2.1\r\n\r\nfeat(web): stop accidental auto-group pins and show the pin\r\n- Clicking the current auto node no longer pins it, and a second click on the pinned node unpins. One Proxies setting can disable new pins.\r\n\r\nfix(web): match pin, settings, and bridge icons to their actions\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             }
           ],
           "last_commit": {
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95889,
+            "stars": 95890,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-24T00:04:56Z",
@@ -5311,7 +5311,7 @@
             "stars": 82031,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-24T14:02:17Z",
+            "pushed_at": "2026-12-24T14:29:01Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
@@ -5447,7 +5447,7 @@
             "stars": 29677,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-24T12:27:45Z",
+            "pushed_at": "2026-12-24T14:29:24Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
