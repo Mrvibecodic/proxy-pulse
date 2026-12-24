@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:26:44.784607Z",
+  "generated_at": "2026-12-24T10:32:03.669010Z",
   "groups": [
     {
       "id": "cores",
@@ -577,6 +577,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash для Android android-v0.1.31-alpha.3",
+              "tag": "android-v0.1.31-alpha.3",
+              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.31-alpha.3",
+              "published_at": "2026-12-24T10:29:22Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\nТолько для тестеров.\n\n### Изменено\n\n- Ядро: отпечаток браузера Edge обновлён до свежей версии, раньше он повторял Edge 85.\n- Ядро: проверена работа с новыми сборками Xray, серверы на прежних версиях работают как раньше.\n\n### Исправлено\n\n- Ядро: приложения, которые закончили отправку и ждут ответ, больше не теряют его на серверах XHTTP, gRPC и VLESS с шифрованием (encryption), если сервер это поддерживает.\n- Ядро больше не падает после многих прерванных загрузок через серверы XHTTP."
+            },
+            {
               "name": "Clod Clash для Android android-v0.1.31-alpha.2",
               "tag": "android-v0.1.31-alpha.2",
               "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.31-alpha.2",
@@ -611,15 +620,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\n### Добавлено\n\n- Подсказка, как поставить обновление, если Google Play Защита просит его проверить: в окне обновления и в «О программе».\n\n### Изменено\n\n- Подписки с правилами по спискам сайтов (GEOSITE) подключаются быстрее."
-            },
-            {
-              "name": "Clod Clash для Android android-v0.1.30-alpha.2",
-              "tag": "android-v0.1.30-alpha.2",
-              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.30-alpha.2",
-              "published_at": "2026-12-17T13:00:20Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "\n### Изменено\n\n- Если в подписке есть правила по спискам сайтов (GEOSITE), приложение занимает меньше памяти.\n- Подписки с наборами правил из общего архива загружаются быстрее и с меньшим расходом памяти.\n- Провайдер может задать в подписке свой способ проверки серверов — приложение использует его и при включённом VPN, и при замере без VPN.\n\n### Исправлено\n\n- Правила по спискам сайтов и стран (GEOSITE, GEOIP) снова работают сами, если список не загрузился с первого раза; раньше они могли не срабатывать до перезапуска."
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78558,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-24T09:29:07Z",
+            "pushed_at": "2026-12-24T10:32:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 82030,
+            "stars": 82031,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-24T10:03:59Z",
