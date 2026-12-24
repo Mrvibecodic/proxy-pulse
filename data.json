@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:43:37.800899Z",
+  "generated_at": "2026-12-24T13:48:58.048183Z",
   "groups": [
     {
       "id": "cores",
@@ -152,12 +152,21 @@
             "stars": 36923,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2026-12-24T12:36:41Z",
+            "pushed_at": "2026-12-24T13:43:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
           },
           "releases": [
+            {
+              "name": "v1.19.36",
+              "tag": "v1.19.36",
+              "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.36",
+              "published_at": "2026-12-24T13:46:01Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "## What's Changed\n* 148bb6b3 feat: add sudoku v2 (tsudoku) support (#3643) by @saba-futai\n* 1c0a2ef6 feat: support `advertise-tags` for Tailscale outbound (#3632) by @ppanphper\n* 3324a289 feat: add Naive UoT support by @wwqgtxx\n* 4cd419e2 feat: add Naive outbound support by @wwqgtxx\n* 60d43709 feat: add Naive inbound support by @wwqgtxx\n* fb87c1a2 feat: add `mihomo yq` subcommand for the official binary by @wwqgtxx\n\n## BUG \u0026 Fix\n* 525d060a fix: parse unsigned ranges overflow by @wwqgtxx\n* 6a1b869e fix: UID/PROCESS-NAME rules miss IPv4 traffic from dual-stack sockets on Linux (#3497) by @Sina\n* 6de5b6e5 fix: avoid mekya busy loop when polling-interval-initial is omitted (#3679) by @not_me\n* 89c812ba fix: fall back to KERN_PROCARGS2 for process path on macOS (#3630) by @Karim Masmoudi\n* 90a5d27b fix: decode padded base64 in legacy ss share links (#3649) by @AresWei\n* 9417623f fix: retry listen attempts in sudoku test by @wwqgtxx\n* 9bc867be fix: uninitialized padding in requests and frames in h2mux by @wwqgtxx\n* d3dadabf fix: keep the host parameter of trojan ws share links in converter (#3674) by @AresWei\n* d46a8e8b fix: reject out-of-range values in integer range parsing (#3567) by @Faris Basha TM\n* eaaec36e fix: data losing in Naive outbound by @wwqgtxx\n\n## Maintenance\n* 0c5ac6c4 chore: backport some commits that affect wazero performance by @wwqgtxx\n* 1271cb32 chore: add ssh-mldsa44-ed25519 composite algorithm to ssh outbound by @wwqgtxx\n* 13e28f08 chore: adapt new api in common httputils.CloseTransport function by @wwqgtxx\n* 1ca3a688 chore: update mieru version (#3638) by @enfein\n* 1e820449 chore: align client lifecycles and packet handling with the Chromium network sequence in Naive outbound by @wwqgtxx\n* 2dd95af5 chore: sharing common httputils.CloseTransport function for doh by @wwqgtxx\n* 3b5380ea chore: support open one path without allocating every file header for sevenzip by @wwqgtxx\n* 44c4b9e3 chore: adjust test for ci by @wwqgtxx\n* 4a88f572 chore: remove unused code by @wwqgtxx\n* 57233cc1 chore: support preserving fixed selection in group delay test for restful api (#3626) by @肆意妄为\n* 6256b432 chore: silently truncated when UoT provided byte slice is smaller than the actual size by @wwqgtxx\n* 62ccbcfd chore: update tfo-go ready for go1.28 by @wwqgtxx\n* 81c2c5a7 chore: align proxy socket callbacks with the Chromium network sequence in Naive outbound by @wwqgtxx\n* 92395ca6 chore: update lz4 by @wwqgtxx\n* 929620bf chore: follow release paths in Naive outbound by @wwqgtxx\n* c3291827 chore: run proxy sessions on a per-client network sequence in Naive outbound by @wwqgtxx\n* d14c0b3d chore: avoids building and sorting sevenzip's entire filesystem index by @wwqgtxx\n* ea83ce8b chore: reduce QUIC datagram handoffs on the client network sequence in Naive outbound by @wwqgtxx\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.35...v1.19.36\n"
+            },
             {
               "name": "Prerelease-Alpha",
               "tag": "Prerelease-Alpha",
@@ -193,15 +202,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "## What's Changed\r\n* 2df147b9 feat: support `dns-mode` for tun (#3288) by @Chenx Dust\r\n\r\n## BUG \u0026 Fix\r\n* 349af191 fix: the embedded shadowsocks listener can't be closed (#3314) by @Token\r\n* 80101933 fix: bound doh dials so ones the query gave up on cannot pile up (#3274) by @Cassian433\r\n* 94b13aed fix: dialer-proxy cycle check takes quadratic time and memory (#3315) by @Token\r\n* c4e81869 fix: CVE-2026-97031 for crypto/tls by @wwqgtxx\r\n* df1b07af fix: a sub-millisecond URL test is reported as a failure (#3316) by @Token\r\n* e4dd968d fix: keep fake-ip allocation state when cloning the pool on reload (#3283) by @Younes Beriane\r\n* 1354e52e fix: unpassed loadbalance test by @wwqgtxx\r\n\r\n## Maintenance\r\n* 3f27ef39 chore: refactored and fixed issues for sudoku while also improving performance (#3333) by @saba-futai\r\n* 9f053c49 chore: lazy init wireguard device and stack by @wwqgtxx\r\n* bc76c139 chore: update mieru version (#3304) by @enfein\r\n\r\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.32...v1.19.33\r\n"
-            },
-            {
-              "name": "v1.19.32",
-              "tag": "v1.19.32",
-              "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.32",
-              "published_at": "2026-09-30T17:09:36Z",
-              "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "## What's Changed\n* 3025efad feat: add load-balance hash-key to pin a session on the inbound user (#3133) by @简直蠢丶\n\n## BUG \u0026 Fix\n* 409ee57e fix: populate HWCap from auxv on linux by @artbred\n* 41b8a059 fix: account for TCP options in effective MSS by @wwqgtxx\n* 5019cc09 fix: potential race condition in c.idleSession.Len() in idleCleanupExpTime() for anytls (#3225) by @Chenx Dust\n* 60f70cec fix: align unconnected UDP and raw IP ICMP errors with Linux for mipstack by @wwqgtxx\n* 88dcbf7f fix: default listener tun to mips stack (#3264) by @Jiawen Geng\n* 8d57a8c5 fix: exclude opcode from P_DATA_V1 AEAD additional data for OpenVPN (#3237) by @FlyingSB\n* 8fa048d3 fix: half-close in sing-mux by @proxi\n* ac652970 fix: nil pconn deref when ctx is canceled during h2 ClientConn setup by @BESTRUI\n* afe94daf fix: set udp InUser metadata for mieru inbound (#3236) by @Ryoma Dev\n* fbb67422 fix: restart EasyTier outbound after silent overlay failure (#3215) by @MiaM1ku\n\n## Maintenance\n* 13417699 chore: support RX checksum offload for mipstack by @wwqgtxx\n* 3c947c76 chore: convert support xhttp `extra.headers` (#3230) by @Peter Solomon\n* 63bd52ec chore: change default IP stack mode to mips and support `congestion-controller` option for tun by @wwqgtxx\n* 91dd03a9 chore: support lazy receive buffer reads for mipstack and gvisor by @wwqgtxx\n* f103639c chore: update mieru version (#3242) by @enfein\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.31...v1.19.32\n"
             }
           ],
           "last_commit": {
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95889,
+            "stars": 95890,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-24T00:04:56Z",
@@ -5175,7 +5175,7 @@
             "stars": 78559,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-24T13:39:05Z",
+            "pushed_at": "2026-12-24T13:44:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
