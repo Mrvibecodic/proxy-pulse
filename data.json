@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:59:59.606603Z",
+  "generated_at": "2026-12-25T19:15:51.681949Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43692,
+            "stars": 43693,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-24T19:45:53Z",
@@ -205,10 +205,10 @@
             }
           ],
           "last_commit": {
-            "sha": "943c31f",
+            "sha": "9528532",
             "branch": "Alpha",
-            "date": "2026-12-25T12:54:52Z",
-            "url": "https://github.com/MetaCubeX/mihomo/commit/943c31faeeba187981629e93458338c8c36ad4d4"
+            "date": "2026-12-25T16:26:05Z",
+            "url": "https://github.com/MetaCubeX/mihomo/commit/9528532096480330eddb1dd0cd0974ea769d85c4"
           }
         },
         {
@@ -1122,7 +1122,7 @@
             "stars": 29884,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-25T18:41:13Z",
+            "pushed_at": "2026-12-25T19:11:35Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T18:51:25Z",
+            "pushed_at": "2026-12-25T19:15:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "7f117e0",
+                  "message": "clamav: drop the duplicate rustflags",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-25T19:15:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/7f117e0619c3ddb4f4c7861f8c2620de5872872f"
+                },
+                {
+                  "sha": "c28f09b",
+                  "message": "procps-ng: update to 4.0.8",
+                  "author": "John Audia",
+                  "date": "2026-12-25T19:13:10Z",
+                  "url": "https://github.com/openwrt/packages/commit/c28f09bdc21209bd5975dff9c7e4c6f7f9b3d91c"
+                },
+                {
+                  "sha": "e37712a",
+                  "message": "weechat: declare START at the top of the init script",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T19:12:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/e37712ac4032ec947c4036c248599a31eae29786"
+                },
+                {
+                  "sha": "ad5d038",
+                  "message": "onvif-simple-server: update to 2026.12.11",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-25T19:12:16Z",
+                  "url": "https://github.com/openwrt/packages/commit/ad5d038d392230762e0e7f75f47e7950f5e6a016"
+                },
+                {
                   "sha": "17b8d7b",
                   "message": "websocketpp: remove package",
                   "author": "Yanase Yuki",
@@ -2025,34 +2053,6 @@
                   "author": "W. Michael Petullo",
                   "date": "2026-12-25T18:17:55Z",
                   "url": "https://github.com/openwrt/packages/commit/7a85d950797d201c14d0c690416b1998a8f09768"
-                },
-                {
-                  "sha": "1620b7e",
-                  "message": "flex: update to 2.7.26",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-25T18:17:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/1620b7ea0453ac90774830bc19b0d1374a456731"
-                },
-                {
-                  "sha": "090ab23",
-                  "message": "libgcrypt: update to 1.12.5",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-25T18:13:58Z",
-                  "url": "https://github.com/openwrt/packages/commit/090ab23e6598b4d2ece7c32fc4935756bc5c8ba4"
-                },
-                {
-                  "sha": "f4eaa6a",
-                  "message": "libgpg-error: update to 1.62",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-25T18:13:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/f4eaa6a33dbff6ce084d55b6dc0db002e60033a0"
-                },
-                {
-                  "sha": "1a47a90",
-                  "message": "libpsl: update to 0.23.3",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-25T18:13:28Z",
-                  "url": "https://github.com/openwrt/packages/commit/1a47a90f3f9b6a2e9d55153f9e264e09c509aa13"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "5f26804",
+                  "message": "bird-babel-collector: add new package",
+                  "author": "Robert Foss",
+                  "date": "2026-12-25T19:11:28Z",
+                  "url": "https://github.com/openwrt/packages/commit/5f2680492c8de232165e6297984a75d2e091e9dc"
+                },
+                {
                   "sha": "920d567",
                   "message": "exim: update to 4.100.3",
                   "author": "Daniel Golle",
@@ -3551,13 +3558,6 @@
                   "author": "Stan Grishin",
                   "date": "2026-12-18T18:45:38Z",
                   "url": "https://github.com/openwrt/packages/commit/754ff75debf74a3aacaf401473fea079a87362b2"
-                },
-                {
-                  "sha": "acc6ba0",
-                  "message": "php8: update to 8.4.29",
-                  "author": "Michael Heimpold",
-                  "date": "2026-12-18T18:45:25Z",
-                  "url": "https://github.com/openwrt/packages/commit/acc6ba0d0bd6c62484478b7fe3c1330bf7892c7a"
                 }
               ]
             },
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "4cf1a34",
-            "branch": "main",
-            "date": "2026-12-24T18:36:21Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/4cf1a34f0b624a7eaab1c1c947cd5586ea70c333"
+            "sha": "049c056",
+            "branch": "refactor/zod-forms-environments",
+            "date": "2026-12-25T05:42:13Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/049c0564063ec74764d25870eabdf4150b641a25"
           }
         },
         {
