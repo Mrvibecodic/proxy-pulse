@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:43:59.326172Z",
+  "generated_at": "2026-12-25T18:49:19.539046Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T18:43:31Z",
+            "pushed_at": "2026-12-25T18:49:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,90 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "2e4f817",
+                  "message": "python3-asyncio: add python3-logging as dependency",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-25T18:49:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/2e4f817dfcc5f3748aa2c0723914e3a4f81bd724"
+                },
+                {
+                  "sha": "50d7801",
+                  "message": "nnn: update to version 5.3",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T18:48:28Z",
+                  "url": "https://github.com/openwrt/packages/commit/50d780184b901bc24120deb5acf584bfa1b1c527"
+                },
+                {
+                  "sha": "1f70111",
+                  "message": "bird2: update to 2.20.1",
+                  "author": "Bradford Zhang",
+                  "date": "2026-12-25T18:48:15Z",
+                  "url": "https://github.com/openwrt/packages/commit/1f70111d00a16a0cfccadcdb0652f58101c10954"
+                },
+                {
+                  "sha": "f6d381b",
+                  "message": "netatalk: fix build with Linux 7.2 and later",
+                  "author": "John Audia",
+                  "date": "2026-12-25T18:47:28Z",
+                  "url": "https://github.com/openwrt/packages/commit/f6d381bc624a1a1775484ab475fe1e2c863b81c4"
+                },
+                {
+                  "sha": "935012a",
+                  "message": "libnvme: update to 1.17, nvme-cli: update to 2.17",
+                  "author": "John Audia",
+                  "date": "2026-12-25T18:46:41Z",
+                  "url": "https://github.com/openwrt/packages/commit/935012ac53aa762643191e2d892e0bb76b19dddd"
+                },
+                {
+                  "sha": "72328b6",
+                  "message": "bigclown-gateway: fix a crash while connecting to MQTT",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T18:46:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/72328b69e87591453b69feb02623cfeb1c2b6707"
+                },
+                {
+                  "sha": "a42d33e",
+                  "message": "bigclown-gateway: do not depend on distutils",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T18:46:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/a42d33e6af1970aa95e7ea703432c7c8706afc59"
+                },
+                {
+                  "sha": "bd6e5e1",
+                  "message": "bigclown-gateway: add missing dependencies",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T18:46:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/bd6e5e1c14e3e44d163aeedca98f9c9a92356d76"
+                },
+                {
+                  "sha": "ff1711e",
+                  "message": "bigclown-gateway: apply the patch for JSON dumps",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T18:46:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/ff1711ed5f7ac78bf52a2c5726df4fd7939da7dc"
+                },
+                {
+                  "sha": "3658ac8",
+                  "message": "uapi: update to 4.1.2",
+                  "author": "Guy Godfroy",
+                  "date": "2026-12-25T18:45:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/3658ac8b234d0e8d080bfeafe5a9742bfecbba60"
+                },
+                {
+                  "sha": "c0d0395",
+                  "message": "faad2: update to 2.11.4",
+                  "author": "James Buren",
+                  "date": "2026-12-25T18:45:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/c0d0395b717dc325b3cabbe943d9f62569b5f9b7"
+                },
+                {
+                  "sha": "951197e",
+                  "message": "libnpupnp: update to 6.3.3",
+                  "author": "James Buren",
+                  "date": "2026-12-25T18:44:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/951197e3566870d763c4507505dcaf8a8b9d976a"
+                },
+                {
                   "sha": "8bae5d1",
                   "message": "mpc: update to 0.36",
                   "author": "James Buren",
@@ -1969,90 +2053,6 @@
                   "author": "David Connolly",
                   "date": "2026-12-24T11:07:16Z",
                   "url": "https://github.com/openwrt/packages/commit/5bf688ec4140c11647a7fc601c1a2c13cb7b8a3a"
-                },
-                {
-                  "sha": "6b20d83",
-                  "message": "glib2: update to 2.90.3",
-                  "author": "John Audia",
-                  "date": "2026-12-24T05:44:12Z",
-                  "url": "https://github.com/openwrt/packages/commit/6b20d83272c03500d072f7d51a2236e5cfbd5ffa"
-                },
-                {
-                  "sha": "09f22a3",
-                  "message": "lvm2: backport removal of the shared global flock",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-23T21:37:31Z",
-                  "url": "https://github.com/openwrt/packages/commit/09f22a340fb63957c74b19448d2c81a55dac4af8"
-                },
-                {
-                  "sha": "3929ea5",
-                  "message": "uvol: autopart: wipe old signatures from the new partition",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-23T21:33:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/3929ea5442fbc4c196c392413f925481e6757d47"
-                },
-                {
-                  "sha": "6d827b7",
-                  "message": "uvol: autopart: complete an interrupted first boot",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-23T21:33:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/6d827b74e57734c6d6c196d30f79011d5fd224c5"
-                },
-                {
-                  "sha": "c938449",
-                  "message": "uvol: autopart: initialise the partition it created",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-23T21:33:44Z",
-                  "url": "https://github.com/openwrt/packages/commit/c938449dca92efb11b78cb385040cfdcab825c5e"
-                },
-                {
-                  "sha": "28b4b28",
-                  "message": "lease-sync: add DHCP lease sync daemon",
-                  "author": "Pierre Gaufillet",
-                  "date": "2026-12-23T21:11:13Z",
-                  "url": "https://github.com/openwrt/packages/commit/28b4b2862076bff44efe92dd4a53c69fee9218cc"
-                },
-                {
-                  "sha": "9b12a1d",
-                  "message": "bird3: update to 3.4.1",
-                  "author": "Bradford Zhang",
-                  "date": "2026-12-23T15:18:26Z",
-                  "url": "https://github.com/openwrt/packages/commit/9b12a1d210583f7356539ee98be55601422ef684"
-                },
-                {
-                  "sha": "a1bb1c4",
-                  "message": "bogofilter: update to 1.3.0_rc2",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-23T14:50:29Z",
-                  "url": "https://github.com/openwrt/packages/commit/a1bb1c4663cffd0506517822aefe988d58d34ed0"
-                },
-                {
-                  "sha": "dbd6a3a",
-                  "message": "tini: drop build dependency on dockerd",
-                  "author": "Roberto Andrei Bolda",
-                  "date": "2026-12-22T21:53:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/dbd6a3adaf41ffd69cfb17f7427e10d5efd60e48"
-                },
-                {
-                  "sha": "7db660c",
-                  "message": "gnutls: update to 3.8.14",
-                  "author": "John Audia",
-                  "date": "2026-12-22T21:25:01Z",
-                  "url": "https://github.com/openwrt/packages/commit/7db660c4fa820eb2ce250557f51602c16f8004d5"
-                },
-                {
-                  "sha": "c7d37f0",
-                  "message": "libarchive: update to 3.8.12",
-                  "author": "John Audia",
-                  "date": "2026-12-22T21:24:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/c7d37f072f3f3f0d18ab8698fac021ed0fac42dd"
-                },
-                {
-                  "sha": "0afd3f5",
-                  "message": "libseccomp: update to 2.6.2",
-                  "author": "John Audia",
-                  "date": "2026-12-22T21:23:51Z",
-                  "url": "https://github.com/openwrt/packages/commit/0afd3f517a1932a5b8c4183423bae8be9d9ba93e"
                 }
               ]
             },
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ffac6f7",
+            "sha": "a21f6b0",
             "branch": "master",
-            "date": "2026-12-24T18:11:24Z",
-            "url": "https://github.com/netdata/netdata/commit/ffac6f7b9e774dc39660fbc6407bde6f52c219db"
+            "date": "2026-12-25T17:28:29Z",
+            "url": "https://github.com/netdata/netdata/commit/a21f6b017b4f61a715ddcf4b042cca29668e933e"
           }
         },
         {
