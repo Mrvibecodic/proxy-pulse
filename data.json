@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:03:26.895804Z",
+  "generated_at": "2026-12-25T02:08:46.159063Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43681,
+            "stars": 43682,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-24T19:45:53Z",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41271,
+            "stars": 41272,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-24T11:45:54Z",
@@ -149,15 +149,24 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 36931,
+            "stars": 36932,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2026-12-25T01:33:07Z",
+            "pushed_at": "2026-12-25T02:05:32Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
           },
           "releases": [
+            {
+              "name": "Prerelease-Alpha",
+              "tag": "Prerelease-Alpha",
+              "url": "https://github.com/MetaCubeX/mihomo/releases/tag/Prerelease-Alpha",
+              "published_at": "2024-08-12T17:01:02Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "Release created at  Fri Dec 25 10:05:31 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: format floats as plain decimals in weak string decoding by @farisbasha in https://github.com/MetaCubeX/mihomo/pull/3682\n\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.36...Prerelease-Alpha"
+            },
             {
               "name": "v1.19.36",
               "tag": "v1.19.36",
@@ -166,15 +175,6 @@
               "prerelease": false,
               "author": "github-actions[bot]",
               "body": "## What's Changed\n* 148bb6b3 feat: add sudoku v2 (tsudoku) support (#3643) by @saba-futai\n* 1c0a2ef6 feat: support `advertise-tags` for Tailscale outbound (#3632) by @ppanphper\n* 3324a289 feat: add Naive UoT support by @wwqgtxx\n* 4cd419e2 feat: add Naive outbound support by @wwqgtxx\n* 60d43709 feat: add Naive inbound support by @wwqgtxx\n* fb87c1a2 feat: add `mihomo yq` subcommand for the official binary by @wwqgtxx\n\n## BUG \u0026 Fix\n* 525d060a fix: parse unsigned ranges overflow by @wwqgtxx\n* 6a1b869e fix: UID/PROCESS-NAME rules miss IPv4 traffic from dual-stack sockets on Linux (#3497) by @Sina\n* 6de5b6e5 fix: avoid mekya busy loop when polling-interval-initial is omitted (#3679) by @not_me\n* 89c812ba fix: fall back to KERN_PROCARGS2 for process path on macOS (#3630) by @Karim Masmoudi\n* 90a5d27b fix: decode padded base64 in legacy ss share links (#3649) by @AresWei\n* 9417623f fix: retry listen attempts in sudoku test by @wwqgtxx\n* 9bc867be fix: uninitialized padding in requests and frames in h2mux by @wwqgtxx\n* d3dadabf fix: keep the host parameter of trojan ws share links in converter (#3674) by @AresWei\n* d46a8e8b fix: reject out-of-range values in integer range parsing (#3567) by @Faris Basha TM\n* eaaec36e fix: data losing in Naive outbound by @wwqgtxx\n\n## Maintenance\n* 0c5ac6c4 chore: backport some commits that affect wazero performance by @wwqgtxx\n* 1271cb32 chore: add ssh-mldsa44-ed25519 composite algorithm to ssh outbound by @wwqgtxx\n* 13e28f08 chore: adapt new api in common httputils.CloseTransport function by @wwqgtxx\n* 1ca3a688 chore: update mieru version (#3638) by @enfein\n* 1e820449 chore: align client lifecycles and packet handling with the Chromium network sequence in Naive outbound by @wwqgtxx\n* 2dd95af5 chore: sharing common httputils.CloseTransport function for doh by @wwqgtxx\n* 3b5380ea chore: support open one path without allocating every file header for sevenzip by @wwqgtxx\n* 44c4b9e3 chore: adjust test for ci by @wwqgtxx\n* 4a88f572 chore: remove unused code by @wwqgtxx\n* 57233cc1 chore: support preserving fixed selection in group delay test for restful api (#3626) by @肆意妄为\n* 6256b432 chore: silently truncated when UoT provided byte slice is smaller than the actual size by @wwqgtxx\n* 62ccbcfd chore: update tfo-go ready for go1.28 by @wwqgtxx\n* 81c2c5a7 chore: align proxy socket callbacks with the Chromium network sequence in Naive outbound by @wwqgtxx\n* 92395ca6 chore: update lz4 by @wwqgtxx\n* 929620bf chore: follow release paths in Naive outbound by @wwqgtxx\n* c3291827 chore: run proxy sessions on a per-client network sequence in Naive outbound by @wwqgtxx\n* d14c0b3d chore: avoids building and sorting sevenzip's entire filesystem index by @wwqgtxx\n* ea83ce8b chore: reduce QUIC datagram handoffs on the client network sequence in Naive outbound by @wwqgtxx\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.35...v1.19.36\n"
-            },
-            {
-              "name": "Prerelease-Alpha",
-              "tag": "Prerelease-Alpha",
-              "url": "https://github.com/MetaCubeX/mihomo/releases/tag/Prerelease-Alpha",
-              "published_at": "2024-08-12T17:01:02Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "Release created at  Thu Dec 24 20:36:40 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3638\n* feat: support `advertise-tags` for Tailscale outbound by @ppanphper in https://github.com/MetaCubeX/mihomo/pull/3632\n* feat(route): support preserving fixed selection in group delay test by @wangdiandao in https://github.com/MetaCubeX/mihomo/pull/3626\n* fix: fall back to KERN_PROCARGS2 for process path on macOS by @Kernel-Hunter in https://github.com/MetaCubeX/mihomo/pull/3630\n* feat: add sudoku v2 (tsudoku) support by @saba-futai in https://github.com/MetaCubeX/mihomo/pull/3643\n* fix: reject out-of-range values in integer range parsing by @farisbasha in https://github.com/MetaCubeX/mihomo/pull/3567\n* fix: decode padded base64 in legacy ss share links by @AresWei in https://github.com/MetaCubeX/mihomo/pull/3649\n* fix: UID/PROCESS-NAME rules miss IPv4 traffic from dual-stack sockets on Linux by @QuantIntellect in https://github.com/MetaCubeX/mihomo/pull/3497\n* fix: avoid mekya busy loop when polling-interval-initial is omitted by @Annoyt in https://github.com/MetaCubeX/mihomo/pull/3679\n* fix: keep the host parameter of trojan ws share links in converter by @AresWei in https://github.com/MetaCubeX/mihomo/pull/3674\n\n## New Contributors\n* @ppanphper made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3632\n* @wangdiandao made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3626\n* @Kernel-Hunter made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3630\n* @farisbasha made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3567\n* @QuantIntellect made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3497\n* @Annoyt made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3679\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.35...Prerelease-Alpha"
             },
             {
               "name": "v1.19.35",
@@ -5444,7 +5444,7 @@
           "track": "releases",
           "meta": {
             "description": "Like Prometheus, but for logs.",
-            "stars": 29676,
+            "stars": 29677,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
             "pushed_at": "2026-12-25T00:17:26Z",
