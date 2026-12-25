@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:38:41.026669Z",
+  "generated_at": "2026-12-25T18:43:59.326172Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29884,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-25T18:15:49Z",
+            "pushed_at": "2026-12-25T18:41:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T18:18:14Z",
+            "pushed_at": "2026-12-25T18:43:31Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,55 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "8bae5d1",
+                  "message": "mpc: update to 0.36",
+                  "author": "James Buren",
+                  "date": "2026-12-25T18:43:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/8bae5d1191be94c8d4bd0012fe8f0e923e018b63"
+                },
+                {
+                  "sha": "5df83b1",
+                  "message": "libogg: add a secondary GitHub mirror",
+                  "author": "James Buren",
+                  "date": "2026-12-25T18:43:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/5df83b1efb53316353195281214060e75c3fbf8d"
+                },
+                {
+                  "sha": "d6c4f50",
+                  "message": "libogg: update to 1.3.6",
+                  "author": "James Buren",
+                  "date": "2026-12-25T18:43:19Z",
+                  "url": "https://github.com/openwrt/packages/commit/d6c4f50b68df81119952a7149c12287254ce45c6"
+                },
+                {
+                  "sha": "896420d",
+                  "message": "mpd: update to 0.24.20",
+                  "author": "James Buren",
+                  "date": "2026-12-25T18:42:12Z",
+                  "url": "https://github.com/openwrt/packages/commit/896420dc63542863b59ed1356295db95d4b67a01"
+                },
+                {
+                  "sha": "1d3316f",
+                  "message": "conserver: update to version 8.4.2",
+                  "author": "Bjørn Mork",
+                  "date": "2026-12-25T18:41:53Z",
+                  "url": "https://github.com/openwrt/packages/commit/1d3316f4ba0f7633aa0529bd58f690f83a6be88d"
+                },
+                {
+                  "sha": "64d2fc2",
+                  "message": "lttng-modules: add missing kmod-sound-soc-core dependency",
+                  "author": "John Audia",
+                  "date": "2026-12-25T18:41:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/64d2fc2066dda339870ce844f54d3a54d7b9563e"
+                },
+                {
+                  "sha": "f951618",
+                  "message": "lttng-modules: update to 2.15.3",
+                  "author": "John Audia",
+                  "date": "2026-12-25T18:41:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/f951618815bf51bbc91ed60eed69c381cbcfcffb"
+                },
+                {
                   "sha": "655bf7a",
                   "message": "krb5: update to 1.22.5",
                   "author": "W. Michael Petullo",
@@ -2004,55 +2053,6 @@
                   "author": "John Audia",
                   "date": "2026-12-22T21:23:51Z",
                   "url": "https://github.com/openwrt/packages/commit/0afd3f517a1932a5b8c4183423bae8be9d9ba93e"
-                },
-                {
-                  "sha": "f3dc0ac",
-                  "message": "libjpeg-turbo: update to 3.2.2",
-                  "author": "James Buren",
-                  "date": "2026-12-22T21:23:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/f3dc0ac155e8d8d8bd339c3d23ec35f3cfa2c36c"
-                },
-                {
-                  "sha": "dec8b34",
-                  "message": "libpam: update to 1.7.4",
-                  "author": "John Audia",
-                  "date": "2026-12-22T21:23:17Z",
-                  "url": "https://github.com/openwrt/packages/commit/dec8b3490b9e7eb298170b6caaff13fecb70224a"
-                },
-                {
-                  "sha": "47dcfa5",
-                  "message": "libtasn1: update to 4.21.0",
-                  "author": "John Audia",
-                  "date": "2026-12-22T21:23:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/47dcfa5f9fea6e157e07282f027ab16e08f29f21"
-                },
-                {
-                  "sha": "49292a0",
-                  "message": "libtirpc: update to 1.3.8",
-                  "author": "John Audia",
-                  "date": "2026-12-22T20:58:33Z",
-                  "url": "https://github.com/openwrt/packages/commit/49292a0276ea4171b478e4a91f59585145881edd"
-                },
-                {
-                  "sha": "a520df3",
-                  "message": "giflib: update to 6.1.3",
-                  "author": "James Buren",
-                  "date": "2026-12-22T19:39:45Z",
-                  "url": "https://github.com/openwrt/packages/commit/a520df32089244b2e33cb83ac57f25bd0e3fe34b"
-                },
-                {
-                  "sha": "d6e2648",
-                  "message": "dbus: update to 1.16.6",
-                  "author": "John Audia",
-                  "date": "2026-12-22T19:14:01Z",
-                  "url": "https://github.com/openwrt/packages/commit/d6e2648067336ad3aadf85d504599558a7959a70"
-                },
-                {
-                  "sha": "9de2970",
-                  "message": "snort3: fix manual mode startup in init script",
-                  "author": "John Audia",
-                  "date": "2026-12-22T17:16:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/9de29707275e26fc71398a63ca4761ee2e57c6e5"
                 }
               ]
             },
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11275,
+            "stars": 11276,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-25T17:24:11Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "e1f1d55",
-            "branch": "refactor/zod-forms-containers",
-            "date": "2026-12-25T17:23:29Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/e1f1d552c75d0d40254fa7e157b09329a4269da8"
+            "sha": "4cf1a34",
+            "branch": "main",
+            "date": "2026-12-24T18:36:21Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/4cf1a34f0b624a7eaab1c1c947cd5586ea70c333"
           }
         },
         {
