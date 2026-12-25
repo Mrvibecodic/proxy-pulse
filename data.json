@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:49:19.539046Z",
+  "generated_at": "2026-12-25T18:54:39.594051Z",
   "groups": [
     {
       "id": "cores",
@@ -839,7 +839,7 @@
           "track": "releases",
           "meta": {
             "description": "INCY downloads and release info",
-            "stars": 1908,
+            "stars": 1909,
             "url": "https://github.com/INCY-DEV/incy-platforms",
             "default_branch": "main",
             "pushed_at": "2026-12-21T05:53:22Z",
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T18:49:20Z",
+            "pushed_at": "2026-12-25T18:51:25Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "17b8d7b",
+                  "message": "websocketpp: remove package",
+                  "author": "Yanase Yuki",
+                  "date": "2026-12-25T18:51:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/17b8d7bdd8c4aaeb4dc19893cac211795510c7b1"
+                },
+                {
+                  "sha": "cd80e88",
+                  "message": "ripe-atlas: replace the build time in the busybox banner",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T18:50:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/cd80e888dbabbbe26378dc20dedaf2fe6b3c42bf"
+                },
+                {
+                  "sha": "39b7829",
+                  "message": "libcec: add package",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-25T18:50:21Z",
+                  "url": "https://github.com/openwrt/packages/commit/39b7829073ff93892afef03df9bc3dc026991524"
+                },
+                {
+                  "sha": "5d33fb7",
+                  "message": "python-dbussy: add new package",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-25T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/5d33fb702c761bd68e13302cc610ff3028b4f37b"
+                },
+                {
                   "sha": "2e4f817",
                   "message": "python3-asyncio: add python3-logging as dependency",
                   "author": "Daniel Golle",
@@ -2025,34 +2053,6 @@
                   "author": "W. Michael Petullo",
                   "date": "2026-12-25T18:13:28Z",
                   "url": "https://github.com/openwrt/packages/commit/1a47a90f3f9b6a2e9d55153f9e264e09c509aa13"
-                },
-                {
-                  "sha": "6aea50f",
-                  "message": "libsoup3: update to 3.8.2",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-25T18:13:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/6aea50f60a0d8f561677aad8cc4db0b07f9bda82"
-                },
-                {
-                  "sha": "58bf5fe",
-                  "message": "zabbix: bump to version 8.0.1",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-12-24T19:39:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/58bf5fea64eb187bb616ee52ac44763f4a480886"
-                },
-                {
-                  "sha": "7f3124a",
-                  "message": "gummiboot: remove package",
-                  "author": "John Audia",
-                  "date": "2026-12-24T18:49:21Z",
-                  "url": "https://github.com/openwrt/packages/commit/7f3124a331f5c30af80f44c2ca30ac476d98199b"
-                },
-                {
-                  "sha": "5bf688e",
-                  "message": "udpspeeder-simd: add package",
-                  "author": "David Connolly",
-                  "date": "2026-12-24T11:07:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/5bf688ec4140c11647a7fc601c1a2c13cb7b8a3a"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95918,
+            "stars": 95919,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-25T00:04:15Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28404,
+            "stars": 28405,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-24T12:13:52Z",
