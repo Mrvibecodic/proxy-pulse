@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:12:04.823460Z",
+  "generated_at": "2026-12-25T18:17:23.479471Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29884,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-25T17:46:56Z",
+            "pushed_at": "2026-12-25T18:15:49Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "1cf053b",
-            "branch": "main",
-            "date": "2026-12-25T17:46:45Z",
-            "url": "https://github.com/openwrt/openwrt/commit/1cf053bebc049d5138c7f939004d8c91c640bcd5"
+            "sha": "784109b",
+            "branch": "master",
+            "date": "2026-12-25T08:13:28Z",
+            "url": "https://github.com/openwrt/openwrt/commit/784109bb17a5963ac8c69380e5f1893a822b3f16"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-24T19:39:48Z",
+            "pushed_at": "2026-12-25T18:13:58Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "090ab23",
+                  "message": "libgcrypt: update to 1.12.5",
+                  "author": "W. Michael Petullo",
+                  "date": "2026-12-25T18:13:58Z",
+                  "url": "https://github.com/openwrt/packages/commit/090ab23e6598b4d2ece7c32fc4935756bc5c8ba4"
+                },
+                {
+                  "sha": "f4eaa6a",
+                  "message": "libgpg-error: update to 1.62",
+                  "author": "W. Michael Petullo",
+                  "date": "2026-12-25T18:13:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/f4eaa6a33dbff6ce084d55b6dc0db002e60033a0"
+                },
+                {
+                  "sha": "1a47a90",
+                  "message": "libpsl: update to 0.23.3",
+                  "author": "W. Michael Petullo",
+                  "date": "2026-12-25T18:13:28Z",
+                  "url": "https://github.com/openwrt/packages/commit/1a47a90f3f9b6a2e9d55153f9e264e09c509aa13"
+                },
+                {
+                  "sha": "6aea50f",
+                  "message": "libsoup3: update to 3.8.2",
+                  "author": "W. Michael Petullo",
+                  "date": "2026-12-25T18:13:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/6aea50f60a0d8f561677aad8cc4db0b07f9bda82"
+                },
+                {
                   "sha": "58bf5fe",
                   "message": "zabbix: bump to version 8.0.1",
                   "author": "Daniel F. Dickinson",
@@ -2025,34 +2053,6 @@
                   "author": "James Buren",
                   "date": "2026-12-22T16:49:37Z",
                   "url": "https://github.com/openwrt/packages/commit/f566bf7d01f4611190c90ac5e6b6e1d0f328697b"
-                },
-                {
-                  "sha": "71aed98",
-                  "message": "shunt: update to 0.6.1",
-                  "author": "Dirk Brenken",
-                  "date": "2026-12-22T16:01:33Z",
-                  "url": "https://github.com/openwrt/packages/commit/71aed98525308ebdbab923c028c2640920867640"
-                },
-                {
-                  "sha": "94f7e98",
-                  "message": "openthread-br: enable reset to bootloader",
-                  "author": "Christian Glombek",
-                  "date": "2026-12-22T14:15:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/94f7e98d52298b5cd6c542f57619bafabc6f10cc"
-                },
-                {
-                  "sha": "59d3e28",
-                  "message": "ddns-scripts: restore ddnss.de",
-                  "author": "Erk Struwe",
-                  "date": "2026-12-22T14:12:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/59d3e28ace019806ea40a8b793c77be29235c932"
-                },
-                {
-                  "sha": "03d6f96",
-                  "message": "bmx7: report the packaged revision",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-22T13:24:41Z",
-                  "url": "https://github.com/openwrt/packages/commit/03d6f963180a0009296a500afcf3ea04239af3a8"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "920d567",
+                  "message": "exim: update to 4.100.3",
+                  "author": "Daniel Golle",
+                  "date": "2026-12-25T18:12:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/920d56771e32aae6a4854843b86084bad192343d"
+                },
+                {
                   "sha": "36e6781",
                   "message": "yt-dlp: bump to 2026.12.12",
                   "author": "George Sapkin",
@@ -3551,13 +3558,6 @@
                   "author": "Michael Heimpold",
                   "date": "2026-12-18T18:45:25Z",
                   "url": "https://github.com/openwrt/packages/commit/acc6ba0d0bd6c62484478b7fe3c1330bf7892c7a"
-                },
-                {
-                  "sha": "9d4dd54",
-                  "message": "hev-socks5-server: update to 2.15.0",
-                  "author": "Ray Wang",
-                  "date": "2026-12-18T17:22:02Z",
-                  "url": "https://github.com/openwrt/packages/commit/9d4dd541f820980caab1aa3850fd444666b10ba5"
                 }
               ]
             },
@@ -4336,27 +4336,27 @@
             "stars": 157,
             "url": "https://github.com/Medium1992/mihomo-proxy-ros",
             "default_branch": "main",
-            "pushed_at": "2026-12-25T04:16:08Z",
+            "pushed_at": "2026-12-25T18:14:16Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/122653016?v=4",
             "owner": "Medium1992"
           },
           "releases": [
             {
+              "name": "Mihomo Proxy ROS Alpha alpha-9549255",
+              "tag": "alpha",
+              "url": "https://github.com/Medium1992/mihomo-proxy-ros/releases/tag/alpha",
+              "published_at": "2026-12-25T18:14:16Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": ""
+            },
+            {
               "name": "Mihomo Proxy ROS v1.19.36",
               "tag": "v1.19.36",
               "url": "https://github.com/Medium1992/mihomo-proxy-ros/releases/tag/v1.19.36",
               "published_at": "2026-12-24T14:05:52Z",
               "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": ""
-            },
-            {
-              "name": "Mihomo Proxy ROS Alpha alpha-500a0d7",
-              "tag": "alpha",
-              "url": "https://github.com/Medium1992/mihomo-proxy-ros/releases/tag/alpha",
-              "published_at": "2026-12-25T04:01:43Z",
-              "prerelease": true,
               "author": "github-actions[bot]",
               "body": ""
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95917,
+            "stars": 95918,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-25T00:04:15Z",
@@ -5311,7 +5311,7 @@
             "stars": 82036,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T17:49:31Z",
+            "pushed_at": "2026-12-25T18:12:30Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
