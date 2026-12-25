@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:37:06.038585Z",
+  "generated_at": "2026-12-25T19:42:24.506045Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29885,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-25T19:11:35Z",
+            "pushed_at": "2026-12-25T19:42:12Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "b2814cd",
+            "sha": "f5545b5",
             "branch": "master",
-            "date": "2026-12-25T08:16:06Z",
-            "url": "https://github.com/openwrt/openwrt/commit/b2814cd0330c6abfaced142e64fa17e1687535de"
+            "date": "2026-12-24T15:39:04Z",
+            "url": "https://github.com/openwrt/openwrt/commit/f5545b5f381cb9498fc3da8f0a44c3f43e33e0c0"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T19:34:36Z",
+            "pushed_at": "2026-12-25T19:42:19Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,83 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "a0cb4f4",
+                  "message": "udp-broadcast-relay-redux: update to multi-target version",
+                  "author": "Aaron Curley",
+                  "date": "2026-12-25T19:42:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/a0cb4f45d9500ed4238602aa0c1fa60895a3314a"
+                },
+                {
+                  "sha": "7209d91",
+                  "message": "udp-broadcast-relay-redux: init file improvements",
+                  "author": "Aaron Curley",
+                  "date": "2026-12-25T19:42:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/7209d9135c1c7d7f3b23d30490b8f5aac4cb4d29"
+                },
+                {
+                  "sha": "458cbd4",
+                  "message": "udp-broadcast-relay-redux: whitespace in .init \u0026 .config file",
+                  "author": "Aaron Curley",
+                  "date": "2026-12-25T19:42:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/458cbd44069d63bade7080e4822bc96143187d01"
+                },
+                {
+                  "sha": "9bc37b9",
+                  "message": "udp-broadcast-relay-redux: modernize Makefile. Add test-version.sh",
+                  "author": "Aaron Curley",
+                  "date": "2026-12-25T19:42:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/9bc37b9ab2f31f2783262d19c278a43d08a33215"
+                },
+                {
+                  "sha": "c9474a5",
+                  "message": "udp-broadcast-relay-redux: switch package to new fork location",
+                  "author": "Aaron Curley",
+                  "date": "2026-12-25T19:42:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/c9474a56255e0ec90e5e31ef0d703ae176ec6e2d"
+                },
+                {
+                  "sha": "0a395cc",
+                  "message": "udp-broadcast-relay-redux: rename package directory to remove -openwrt suffix",
+                  "author": "Aaron Curley",
+                  "date": "2026-12-25T19:42:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/0a395cc6787a9dbd4b2326368d90b78ec74efaa5"
+                },
+                {
+                  "sha": "809d8dc",
+                  "message": "udp-broadcast-relay-redux: revert \"udp-broadcast-relay-redux: remove package\"",
+                  "author": "Aaron Curley",
+                  "date": "2026-12-25T19:42:18Z",
+                  "url": "https://github.com/openwrt/packages/commit/809d8dc0cf47fd0f8dfc55272cea97ef8642b60b"
+                },
+                {
+                  "sha": "a055019",
+                  "message": "strongswan: add patches for 11 security issues",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-25T19:41:28Z",
+                  "url": "https://github.com/openwrt/packages/commit/a055019cd52d1565f6ae2d403f5805757382d27f"
+                },
+                {
+                  "sha": "0af679c",
+                  "message": "python-ble2mqtt: add missing python3-codecs dependency",
+                  "author": "Dmitry Polyakov",
+                  "date": "2026-12-25T19:40:54Z",
+                  "url": "https://github.com/openwrt/packages/commit/0af679c766ed1aa159786ab02254eae33912305f"
+                },
+                {
+                  "sha": "da48713",
+                  "message": "python-ble2mqtt: update to 0.2.5; add test.sh",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-25T19:40:54Z",
+                  "url": "https://github.com/openwrt/packages/commit/da48713a9002b754037081e29ef81e79a77f744b"
+                },
+                {
+                  "sha": "b898565",
+                  "message": "tailscale: add ts_omit_flashappliance build tag",
+                  "author": "Chaowei Han",
+                  "date": "2026-12-25T19:39:53Z",
+                  "url": "https://github.com/openwrt/packages/commit/b89856534b4c9dad9930d137ffcf4a9a92f3773c"
+                },
+                {
                   "sha": "5f26804",
                   "message": "bird-babel-collector: add new package",
                   "author": "Robert Foss",
@@ -3481,83 +3558,6 @@
                   "author": "Nick Hainke",
                   "date": "2026-12-22T10:12:59Z",
                   "url": "https://github.com/openwrt/packages/commit/8d8d073edea29e4a70a71fd567d4c0f8c2b70084"
-                },
-                {
-                  "sha": "f04dbe6",
-                  "message": "tvheadend: update to 2026-12-21",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-22T07:44:57Z",
-                  "url": "https://github.com/openwrt/packages/commit/f04dbe6c78ef20751e913544464d00cac55d7732"
-                },
-                {
-                  "sha": "3f99037",
-                  "message": "snort3: fix manual mode startup in init script",
-                  "author": "John Audia",
-                  "date": "2026-12-21T15:45:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/3f99037d1a0bccb30adcf0e134bacd91b73c8f0d"
-                },
-                {
-                  "sha": "a7efdd4",
-                  "message": "snort3: update to 3.13.3.0",
-                  "author": "John Audia",
-                  "date": "2026-12-21T15:45:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/a7efdd4589de82953129174a6759a83e25be1280"
-                },
-                {
-                  "sha": "ffc41f7",
-                  "message": "dbus: create /etc/dbus-1/system.d",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-21T14:20:33Z",
-                  "url": "https://github.com/openwrt/packages/commit/ffc41f75ec6bec82ba54a2dfea0a64808e22fe60"
-                },
-                {
-                  "sha": "f2ace2d",
-                  "message": "cloudflared: update to 2026.12.2",
-                  "author": "Alex Rybonka",
-                  "date": "2026-12-21T08:58:05Z",
-                  "url": "https://github.com/openwrt/packages/commit/f2ace2d129a2c762adc5cb21deae7f4130ba243e"
-                },
-                {
-                  "sha": "2590939",
-                  "message": "unbound: update to 1.26.3",
-                  "author": "Tyrel M. McQueen",
-                  "date": "2026-12-20T12:42:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/25909394703f217016ee7fbc1b850943a3510d33"
-                },
-                {
-                  "sha": "fa813da",
-                  "message": "adguardhome: bump to 1.0.2",
-                  "author": "George Sapkin",
-                  "date": "2026-12-20T11:42:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/fa813daec7e9dc75957c3c64b3e6e1d5db78349f"
-                },
-                {
-                  "sha": "68f46d5",
-                  "message": "usteer: update to Git HEAD (2026-12-16)",
-                  "author": "Hauke Mehrtens",
-                  "date": "2026-12-18T19:35:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/68f46d5b72031fee03fb43cce1ec09899c4e7dc2"
-                },
-                {
-                  "sha": "eda9e33",
-                  "message": "usteer: update to Git HEAD (2026-05-19)",
-                  "author": "Jan Froch",
-                  "date": "2026-12-18T19:35:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/eda9e3345aedd65333ce8d0ec01c4548b6bf547c"
-                },
-                {
-                  "sha": "5fb0cce",
-                  "message": "pbr: update to 1.2.4-4",
-                  "author": "Stan Grishin",
-                  "date": "2026-12-18T18:45:38Z",
-                  "url": "https://github.com/openwrt/packages/commit/5fb0cce29bcfa1a5304dc6ec1c469c698a5e0782"
-                },
-                {
-                  "sha": "754ff75",
-                  "message": "pbr: update to 1.2.4-2",
-                  "author": "Stan Grishin",
-                  "date": "2026-12-18T18:45:38Z",
-                  "url": "https://github.com/openwrt/packages/commit/754ff75debf74a3aacaf401473fea079a87362b2"
                 }
               ]
             },
@@ -4389,10 +4389,10 @@
             }
           ],
           "last_commit": {
-            "sha": "0f2731a",
+            "sha": "44c7ff5",
             "branch": "main",
-            "date": "2026-12-24T04:32:03Z",
-            "url": "https://github.com/Medium1992/mihomo-proxy-ros/commit/0f2731ac9bfb474ec6cd5fa3f2b590af9efb45ab"
+            "date": "2026-12-24T15:39:12Z",
+            "url": "https://github.com/Medium1992/mihomo-proxy-ros/commit/44c7ff59c54b0aa7db15953946aff9f42aa9b919"
           }
         },
         {
@@ -4742,7 +4742,7 @@
           "track": "releases",
           "meta": {
             "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-            "stars": 2529,
+            "stars": 2530,
             "url": "https://github.com/StressOzz/Zapret-Manager",
             "default_branch": "main",
             "pushed_at": "2026-12-25T18:31:02Z",
@@ -4860,7 +4860,7 @@
           "track": "releases",
           "meta": {
             "description": "Official SSClash distribution: pre-built binaries, install scripts (OpenWrt, Linux, Keenetic), and user docs. Transparent proxy with Mihomo and embedded web UI.",
-            "stars": 189,
+            "stars": 190,
             "url": "https://github.com/zerolabnet/SSClash-Go",
             "default_branch": "main",
             "pushed_at": "2026-12-24T14:29:59Z",
@@ -5311,7 +5311,7 @@
             "stars": 82036,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T19:36:44Z",
+            "pushed_at": "2026-12-25T19:41:33Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/43390781?v=4",
             "owner": "netdata"
