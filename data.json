@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:46:27.080465Z",
+  "generated_at": "2026-12-26T06:51:45.566769Z",
   "groups": [
     {
       "id": "cores",
@@ -759,10 +759,10 @@
             }
           ],
           "last_commit": {
-            "sha": "2879d02",
-            "branch": "main",
-            "date": "2026-12-25T20:53:02Z",
-            "url": "https://github.com/pluralplay/FlClashX/commit/2879d022f65c461f5fcd6fd0c387b8f700d0f1ab"
+            "sha": "190b3ac",
+            "branch": "dev",
+            "date": "2026-12-25T21:19:52Z",
+            "url": "https://github.com/pluralplay/FlClashX/commit/190b3ac7d67d741bc487fdf1a21a55e1a4fc257b"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-25T19:54:37Z",
+            "pushed_at": "2026-12-26T06:47:56Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "9960fd5",
+                  "message": "libtorrent-rasterbar: update to 2.0.16",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-26T06:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/9960fd53f0fe46b6d39b02e10a26b36e5f08d927"
+                },
+                {
+                  "sha": "5593c9a",
+                  "message": "clamav: use thin LTO on i386",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-26T06:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/5593c9af6682cbe0268cad1eca1e3e0b6e5d7c8a"
+                },
+                {
+                  "sha": "5f13ec1",
+                  "message": "perl: perlmod: replace the relinked host perl atomically",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-26T06:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/5f13ec1c52c9688be8fd7af89e19a767d4dfb0c9"
+                },
+                {
+                  "sha": "cf7020f",
+                  "message": "libtorrent-rasterbar: do not rename the python module",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-26T06:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/cf7020f4ebbb279949ee2d149c7b243fcb11f56a"
+                },
+                {
+                  "sha": "e16dfee",
+                  "message": "irssi: do not link utf8proc",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-26T06:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/e16dfeec691d41d93c66bb9a3a34643d4e2176ce"
+                },
+                {
+                  "sha": "1b05a44",
+                  "message": "lynx: do not link brotli and zstd",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-26T06:47:55Z",
+                  "url": "https://github.com/openwrt/packages/commit/1b05a4445546d918088022ef8fffaddb9d31eddc"
+                },
+                {
                   "sha": "6660c30",
                   "message": "sinqtt: add new package",
                   "author": "Josef Schlehofer",
@@ -2011,48 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-25T18:46:20Z",
                   "url": "https://github.com/openwrt/packages/commit/bd6e5e1c14e3e44d163aeedca98f9c9a92356d76"
-                },
-                {
-                  "sha": "ff1711e",
-                  "message": "bigclown-gateway: apply the patch for JSON dumps",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T18:46:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/ff1711ed5f7ac78bf52a2c5726df4fd7939da7dc"
-                },
-                {
-                  "sha": "3658ac8",
-                  "message": "uapi: update to 4.1.2",
-                  "author": "Guy Godfroy",
-                  "date": "2026-12-25T18:45:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/3658ac8b234d0e8d080bfeafe5a9742bfecbba60"
-                },
-                {
-                  "sha": "c0d0395",
-                  "message": "faad2: update to 2.11.4",
-                  "author": "James Buren",
-                  "date": "2026-12-25T18:45:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/c0d0395b717dc325b3cabbe943d9f62569b5f9b7"
-                },
-                {
-                  "sha": "951197e",
-                  "message": "libnpupnp: update to 6.3.3",
-                  "author": "James Buren",
-                  "date": "2026-12-25T18:44:34Z",
-                  "url": "https://github.com/openwrt/packages/commit/951197e3566870d763c4507505dcaf8a8b9d976a"
-                },
-                {
-                  "sha": "8bae5d1",
-                  "message": "mpc: update to 0.36",
-                  "author": "James Buren",
-                  "date": "2026-12-25T18:43:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/8bae5d1191be94c8d4bd0012fe8f0e923e018b63"
-                },
-                {
-                  "sha": "5df83b1",
-                  "message": "libogg: add a secondary GitHub mirror",
-                  "author": "James Buren",
-                  "date": "2026-12-25T18:43:19Z",
-                  "url": "https://github.com/openwrt/packages/commit/5df83b1efb53316353195281214060e75c3fbf8d"
                 }
               ]
             },
@@ -5364,10 +5364,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ae4549a",
+            "sha": "dda8990",
             "branch": "master",
-            "date": "2026-12-24T20:45:17Z",
-            "url": "https://github.com/netdata/netdata/commit/ae4549a1fee9a4535ce2e33b0da3e56ad3dab027"
+            "date": "2026-12-25T12:26:29Z",
+            "url": "https://github.com/netdata/netdata/commit/dda8990cd3134939a6526eda5e31e20d26ad12b6"
           }
         },
         {
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "ecf6d71",
-            "branch": "refactor/unify-empty-loading-states",
-            "date": "2026-12-25T01:18:25Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/ecf6d7199b6fe2f97a3f5a33d0470050d84a1fc5"
+            "sha": "692f255",
+            "branch": "main",
+            "date": "2026-12-26T00:42:04Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/692f2553ec364c4d2964ee3e5c301e9c7fcc282d"
           }
         },
         {
