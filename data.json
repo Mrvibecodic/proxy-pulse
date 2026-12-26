@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:23:39.256345Z",
+  "generated_at": "2026-12-26T07:28:59.296413Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-26T06:47:56Z",
+            "pushed_at": "2026-12-26T07:28:04Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "22d6474",
+                  "message": "shunt: let the report find the prefix of an address",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-26T07:28:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/22d647428034abe13061dd5fb332dbd58ae243a2"
+                },
+                {
+                  "sha": "e952f81",
+                  "message": "shunt: read large sets piece by piece for the report",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-26T07:28:03Z",
+                  "url": "https://github.com/openwrt/packages/commit/e952f81f710c7323ad45b059f47b10f9cfdde64a"
+                },
+                {
                   "sha": "9960fd5",
                   "message": "libtorrent-rasterbar: update to 2.0.16",
                   "author": "Alexandru Ardelean",
@@ -2039,20 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-25T18:46:20Z",
                   "url": "https://github.com/openwrt/packages/commit/72328b69e87591453b69feb02623cfeb1c2b6707"
-                },
-                {
-                  "sha": "a42d33e",
-                  "message": "bigclown-gateway: do not depend on distutils",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T18:46:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/a42d33e6af1970aa95e7ea703432c7c8706afc59"
-                },
-                {
-                  "sha": "bd6e5e1",
-                  "message": "bigclown-gateway: add missing dependencies",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T18:46:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/bd6e5e1c14e3e44d163aeedca98f9c9a92356d76"
                 }
               ]
             },
@@ -4067,7 +4067,7 @@
           "track": "releases",
           "meta": {
             "description": "Rule-based traffic routing for OpenWrt",
-            "stars": 980,
+            "stars": 979,
             "url": "https://github.com/ushan0v/forkop",
             "default_branch": "main",
             "pushed_at": "2026-11-02T01:16:35Z",
