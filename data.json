@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:02:31.199017Z",
+  "generated_at": "2026-12-27T17:07:49.749785Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-27T16:32:11Z",
+            "pushed_at": "2026-12-27T17:02:42Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "45ede6c",
+                  "message": "domoticz: fix build with Python 3.14.11",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-27T17:02:42Z",
+                  "url": "https://github.com/openwrt/packages/commit/45ede6c392b15b23ff98e8e9d256b6e9836084aa"
+                },
+                {
                   "sha": "bce5a79",
                   "message": "libnvme: update to v1.17.1",
                   "author": "John Audia",
@@ -2046,13 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-25T19:12:47Z",
                   "url": "https://github.com/openwrt/packages/commit/e37712ac4032ec947c4036c248599a31eae29786"
-                },
-                {
-                  "sha": "ad5d038",
-                  "message": "onvif-simple-server: update to 2026.12.11",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-25T19:12:16Z",
-                  "url": "https://github.com/openwrt/packages/commit/ad5d038d392230762e0e7f75f47e7950f5e6a016"
                 }
               ]
             },
@@ -5240,7 +5240,7 @@
           "track": "releases",
           "meta": {
             "description": "The Prometheus monitoring system and time series database.",
-            "stars": 68479,
+            "stars": 68480,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
             "pushed_at": "2026-12-27T15:23:32Z",
