@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:20:46.042298Z",
+  "generated_at": "2026-12-27T19:31:20.594799Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41360,
+            "stars": 41361,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-24T11:45:54Z",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-27T17:02:42Z",
+            "pushed_at": "2026-12-27T19:29:07Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,27 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "7a1dc99",
+                  "message": "passh: update to 1.0.3",
+                  "author": "Clark Wang",
+                  "date": "2026-12-27T19:29:07Z",
+                  "url": "https://github.com/openwrt/packages/commit/7a1dc99a2ab61bd29b9f9e9a9204f923d619d23e"
+                },
+                {
+                  "sha": "f4490d6",
+                  "message": "python-influxdb: drop package",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-27T19:28:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/f4490d6581f04d07299968c1acee6948fe18b993"
+                },
+                {
+                  "sha": "15f76e9",
+                  "message": "bigclown-mqtt2influxdb: drop package",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-27T19:28:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/15f76e953c3bf588cdb52099eb8016b744b8e08b"
+                },
+                {
                   "sha": "45ede6c",
                   "message": "domoticz: fix build with Python 3.14.11",
                   "author": "Josef Schlehofer",
@@ -2032,27 +2053,6 @@
                   "author": "Daniel Golle",
                   "date": "2026-12-25T19:16:34Z",
                   "url": "https://github.com/openwrt/packages/commit/0ac16bf7da5058798f3cb6c288f8b96b3d7326e2"
-                },
-                {
-                  "sha": "7f117e0",
-                  "message": "clamav: drop the duplicate rustflags",
-                  "author": "Daniel Golle",
-                  "date": "2026-12-25T19:15:03Z",
-                  "url": "https://github.com/openwrt/packages/commit/7f117e0619c3ddb4f4c7861f8c2620de5872872f"
-                },
-                {
-                  "sha": "c28f09b",
-                  "message": "procps-ng: update to 4.0.8",
-                  "author": "John Audia",
-                  "date": "2026-12-25T19:13:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/c28f09bdc21209bd5975dff9c7e4c6f7f9b3d91c"
-                },
-                {
-                  "sha": "e37712a",
-                  "message": "weechat: declare START at the top of the init script",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T19:12:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/e37712ac4032ec947c4036c248599a31eae29786"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "8d895c0",
+                  "message": "python-rpds-py: bump to 0.30.0",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-27T19:28:45Z",
+                  "url": "https://github.com/openwrt/packages/commit/8d895c05a769f28654ba6e89f6afa875a3fbcb70"
+                },
+                {
                   "sha": "22f7e66",
                   "message": "sinqtt: add new package",
                   "author": "Josef Schlehofer",
@@ -3551,13 +3558,6 @@
                   "author": "Daniel F. Dickinson",
                   "date": "2026-12-22T17:19:24Z",
                   "url": "https://github.com/openwrt/packages/commit/0318d3f6d17f6665437483a2b9fe637efd566c22"
-                },
-                {
-                  "sha": "8b3202d",
-                  "message": "radicale3: drop newly optional dependencies",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-12-22T17:19:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/8b3202dc92c4e5201f915f5a8239d524c74fd297"
                 }
               ]
             },
@@ -4662,10 +4662,10 @@
             }
           ],
           "last_commit": {
-            "sha": "df8ac50",
+            "sha": "3d8c966",
             "branch": "main",
-            "date": "2026-12-22T05:56:08Z",
-            "url": "https://github.com/Medium1992/xray-proxy-ros/commit/df8ac50d03ba2c2234f172d02317e90aa8345270"
+            "date": "2026-12-27T04:49:53Z",
+            "url": "https://github.com/Medium1992/xray-proxy-ros/commit/3d8c96619f1496b03aa7c7a7e7bd6038738903a7"
           }
         },
         {
