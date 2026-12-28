@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:31:46.356310Z",
+  "generated_at": "2026-12-28T05:37:05.464979Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-27T22:20:27Z",
+            "pushed_at": "2026-12-28T05:34:14Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "2520a74",
+                  "message": "bsbf-resources: add version check override",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T05:34:14Z",
+                  "url": "https://github.com/openwrt/packages/commit/2520a74eae60776b3d822e89bfd54fa7926b20cd"
+                },
+                {
                   "sha": "dd0dc8f",
                   "message": "banip: switch the doh feed to the confirmed lists",
                   "author": "Dirk Brenken",
@@ -2046,13 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-25T19:44:09Z",
                   "url": "https://github.com/openwrt/packages/commit/79221314bf618d8b267bc4b82cdf421315a2b9fc"
-                },
-                {
-                  "sha": "f88dd19",
-                  "message": "smstools3: remove package",
-                  "author": "Yanase Yuki",
-                  "date": "2026-12-25T19:34:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/f88dd19cdfe33f50e8df9d5612796377b9568d1a"
                 }
               ]
             },
@@ -3350,6 +3350,13 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "45b2f16",
+                  "message": "bsbf-resources: build xray-core only for bsbf-bonding",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T05:33:00Z",
+                  "url": "https://github.com/openwrt/packages/commit/45b2f163482373b975b1766d627ae04c6601fd4f"
+                },
+                {
                   "sha": "8d895c0",
                   "message": "python-rpds-py: bump to 0.30.0",
                   "author": "Alexandru Ardelean",
@@ -3551,13 +3558,6 @@
                   "author": "Daniel F. Dickinson",
                   "date": "2026-12-22T17:19:24Z",
                   "url": "https://github.com/openwrt/packages/commit/0280e2599a6de77d13f9526606eb84664c2da11b"
-                },
-                {
-                  "sha": "0318d3f",
-                  "message": "radicale3: bump to 3.9.2",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-12-22T17:19:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/0318d3f6d17f6665437483a2b9fe637efd566c22"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 95998,
+            "stars": 95999,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-28T00:04:33Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "378a33b",
-            "branch": "main",
-            "date": "2026-12-26T17:01:28Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/378a33b0a62072ee2b49a4afaea8949fbacdcbc0"
+            "sha": "5c565d6",
+            "branch": "feat/cli-identity",
+            "date": "2026-12-27T15:59:37Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/5c565d6227b78f544d171ae94db143685b7d8795"
           }
         },
         {
