@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:59:19.902772Z",
+  "generated_at": "2026-12-28T09:04:38.451154Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-28T08:31:26Z",
+            "pushed_at": "2026-12-28T09:03:06Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "1eccdf1",
+                  "message": "ffmpeg: fix build for ARM targets without FPU",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T09:03:06Z",
+                  "url": "https://github.com/openwrt/packages/commit/1eccdf1f0b3381dd89d925e697d78ee2b4509658"
+                },
+                {
+                  "sha": "1ee906d",
+                  "message": "cpupower: fix TARGET_CFLAGS being dropped",
+                  "author": "Anari Jalakas",
+                  "date": "2026-12-28T09:02:25Z",
+                  "url": "https://github.com/openwrt/packages/commit/1ee906d84ea8af2253ca3f484a58311877f3abbe"
+                },
+                {
+                  "sha": "c80544b",
+                  "message": "libopusenc: add a secondary GitHub mirror",
+                  "author": "James Buren",
+                  "date": "2026-12-28T09:00:48Z",
+                  "url": "https://github.com/openwrt/packages/commit/c80544b55e3ca2c77f30bc32ffcf2763ba966161"
+                },
+                {
+                  "sha": "25e1c3a",
+                  "message": "libopusenc: update to 0.3",
+                  "author": "James Buren",
+                  "date": "2026-12-28T09:00:48Z",
+                  "url": "https://github.com/openwrt/packages/commit/25e1c3a6bbbac1f7f682ee984de6a42f3013772a"
+                },
+                {
                   "sha": "e7dcd19",
                   "message": "meshtasticd: fix linking when SDL2 is installed",
                   "author": "Josef Schlehofer",
@@ -2025,34 +2053,6 @@
                   "author": "Alexandru Ardelean",
                   "date": "2026-12-26T06:47:55Z",
                   "url": "https://github.com/openwrt/packages/commit/1b05a4445546d918088022ef8fffaddb9d31eddc"
-                },
-                {
-                  "sha": "6660c30",
-                  "message": "sinqtt: add new package",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T19:54:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/6660c30523693f7c229b70366b642b6d54fa2082"
-                },
-                {
-                  "sha": "c51242e",
-                  "message": "radicale3: let the service read an uploaded rights file",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T19:54:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/c51242e5bc5cf167e6c2dcda6ced3a89b3a7e2d6"
-                },
-                {
-                  "sha": "1f12f85",
-                  "message": "radicale3: expect SHA-512 passwords by default",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T19:54:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/1f12f85f9d9c9db06f6a3931da72bfe797ac026e"
-                },
-                {
-                  "sha": "ad0efac",
-                  "message": "radicale3: limit the change of file permissions",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-25T19:54:08Z",
-                  "url": "https://github.com/openwrt/packages/commit/ad0efacad37662c08f93fb96f7d8ea9a812c1a11"
                 }
               ]
             },
@@ -3350,6 +3350,34 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "7a3fb90",
+                  "message": "bigclown-gateway: fix a crash while connecting to MQTT",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T09:01:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/7a3fb90b184f6be09c3a6c297fde1e9482961a85"
+                },
+                {
+                  "sha": "f67e5c0",
+                  "message": "bigclown-gateway: do not depend on distutils",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T09:01:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/f67e5c0c7843be93d62a3ee236a13b7df168f440"
+                },
+                {
+                  "sha": "37ac028",
+                  "message": "bigclown-gateway: add missing dependencies",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T09:01:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/37ac028aaf7fe6db938a9b256e2d573b71643d68"
+                },
+                {
+                  "sha": "91c98be",
+                  "message": "bigclown-gateway: apply the patch for JSON dumps",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T09:01:32Z",
+                  "url": "https://github.com/openwrt/packages/commit/91c98be1a665a0c3be12093c6ab627f8c3839390"
+                },
+                {
                   "sha": "45b2f16",
                   "message": "bsbf-resources: build xray-core only for bsbf-bonding",
                   "author": "Josef Schlehofer",
@@ -3530,34 +3558,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-22T20:22:14Z",
                   "url": "https://github.com/openwrt/packages/commit/a6da00ff4fde46f4dd1b8c5d276bdc11a2cb7df6"
-                },
-                {
-                  "sha": "f6d7578",
-                  "message": "librespeed-common: free the lock before the server list is fetched",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-22T20:22:14Z",
-                  "url": "https://github.com/openwrt/packages/commit/f6d75781784e33fb0ff7127c3f9e966c9168d66c"
-                },
-                {
-                  "sha": "6000ea1",
-                  "message": "librespeed-common: hold the lock before start answers",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-22T20:22:13Z",
-                  "url": "https://github.com/openwrt/packages/commit/6000ea140facd10a34c12cae706cb058b4975be1"
-                },
-                {
-                  "sha": "c31c071",
-                  "message": "radicale3: bump to version v3.9.3 (major review,security)",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-12-22T17:19:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/c31c07115bd8e7b9281e42e823d7371b59b7885c"
-                },
-                {
-                  "sha": "0280e25",
-                  "message": "passlib: update for takeover by libpass",
-                  "author": "Daniel F. Dickinson",
-                  "date": "2026-12-22T17:19:24Z",
-                  "url": "https://github.com/openwrt/packages/commit/0280e2599a6de77d13f9526606eb84664c2da11b"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 96004,
+            "stars": 96005,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-28T00:04:33Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28470,
+            "stars": 28471,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-27T21:14:40Z",
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 82068,
+            "stars": 82069,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-28T08:28:33Z",
