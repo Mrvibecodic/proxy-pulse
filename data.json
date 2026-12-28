@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:34:57.774297Z",
+  "generated_at": "2026-12-28T14:40:17.606293Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-28T10:45:29Z",
+            "pushed_at": "2026-12-28T14:35:46Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "0f201e8",
+                  "message": "banip: only delete own files from the error directory",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T14:35:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/0f201e830d96e3ca4ccc555e47014c209fd2f15e"
+                },
+                {
+                  "sha": "76bcbd2",
+                  "message": "adblock: only delete own files from the backup directory",
+                  "author": "Josef Schlehofer",
+                  "date": "2026-12-28T14:35:46Z",
+                  "url": "https://github.com/openwrt/packages/commit/76bcbd283f477994184ca49e326fa9bc51b522fb"
+                },
+                {
                   "sha": "c003b32",
                   "message": "collectd: update to 5.13.4",
                   "author": "Hannu Nyman",
@@ -2039,20 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-26T07:28:03Z",
                   "url": "https://github.com/openwrt/packages/commit/e952f81f710c7323ad45b059f47b10f9cfdde64a"
-                },
-                {
-                  "sha": "9960fd5",
-                  "message": "libtorrent-rasterbar: update to 2.0.16",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-26T06:47:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/9960fd53f0fe46b6d39b02e10a26b36e5f08d927"
-                },
-                {
-                  "sha": "5593c9a",
-                  "message": "clamav: use thin LTO on i386",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-26T06:47:55Z",
-                  "url": "https://github.com/openwrt/packages/commit/5593c9af6682cbe0268cad1eca1e3e0b6e5d7c8a"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78627,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-28T14:33:06Z",
+            "pushed_at": "2026-12-28T14:36:19Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "d11c880",
-            "branch": "naveed/fe-oauth-passthrough-mt",
-            "date": "2026-12-28T13:20:06Z",
-            "url": "https://github.com/grafana/grafana/commit/d11c8800e4223d0b3502b3317a3383b849c52599"
+            "sha": "26ba86b",
+            "branch": "main",
+            "date": "2026-12-28T14:24:12Z",
+            "url": "https://github.com/grafana/grafana/commit/26ba86b85977f6e0aab5fea8f2152ff61ded515b"
           }
         },
         {
