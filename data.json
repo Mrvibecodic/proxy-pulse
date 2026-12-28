@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:12:28.113321Z",
+  "generated_at": "2026-12-28T19:17:47.726446Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41395,
+            "stars": 41396,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-28T15:13:54Z",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-28T19:11:48Z",
+            "pushed_at": "2026-12-28T19:15:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,69 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "46984ef",
+                  "message": "amneziawg-tools: drop proto handler validation to match wireguard.sh",
+                  "author": "Karen Khachatryan",
+                  "date": "2026-12-28T19:15:53Z",
+                  "url": "https://github.com/openwrt/packages/commit/46984ef5f9fea136939c25b556a903a6714109cf"
+                },
+                {
+                  "sha": "81d5373",
+                  "message": "domoticz: make the userdata directory writable for Domoticz",
+                  "author": "David Woodhouse",
+                  "date": "2026-12-28T19:14:30Z",
+                  "url": "https://github.com/openwrt/packages/commit/81d5373e74015c06d7f52fc074368948556a272a"
+                },
+                {
+                  "sha": "3331f5f",
+                  "message": "adblock-fast: update to 1.2.4-6",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-28T19:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/3331f5f32642996a383e7904963d163702d67635"
+                },
+                {
+                  "sha": "622bc1b",
+                  "message": "adblock-fast: remove the test suite",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-28T19:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/622bc1b6513a9cb4de133c0a81d1dbb1c3139420"
+                },
+                {
+                  "sha": "dc169fa",
+                  "message": "adblock-fast: let heartbeat_domain '-' disable the heartbeat again",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-28T19:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/dc169fa459407317d3e8d74090ebad3d703af031"
+                },
+                {
+                  "sha": "67950ec",
+                  "message": "adblock-fast: keep the service status when allowing a domain",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-28T19:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/67950ec58617301cf6f6111a5c14a57b23901e0f"
+                },
+                {
+                  "sha": "7954df6",
+                  "message": "adblock-fast: remove the allowed domain and its subdomains from the block-list",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-28T19:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/7954df6637a0772580b899c5c23bf8b3ed0330d6"
+                },
+                {
+                  "sha": "9165c1a",
+                  "message": "adblock-fast: fix dnsmasq conf-dir boot race leaving 0 domains blocked",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-28T19:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/9165c1a202c18424793021f281142bac27f4f1eb"
+                },
+                {
+                  "sha": "5ba1b7d",
+                  "message": "adblock-fast: don't fail start when only dnsmasq config file URL is set",
+                  "author": "Stan Grishin",
+                  "date": "2026-12-28T19:13:04Z",
+                  "url": "https://github.com/openwrt/packages/commit/5ba1b7d1a2475c04d319f0b2f2b8daba10936850"
+                },
+                {
                   "sha": "1cc6dbe",
                   "message": "libvorbisidec: update to latest git",
                   "author": "James Buren",
@@ -1990,69 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-27T19:28:22Z",
                   "url": "https://github.com/openwrt/packages/commit/f4490d6581f04d07299968c1acee6948fe18b993"
-                },
-                {
-                  "sha": "15f76e9",
-                  "message": "bigclown-mqtt2influxdb: drop package",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-27T19:28:22Z",
-                  "url": "https://github.com/openwrt/packages/commit/15f76e953c3bf588cdb52099eb8016b744b8e08b"
-                },
-                {
-                  "sha": "45ede6c",
-                  "message": "domoticz: fix build with Python 3.14.11",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-27T17:02:42Z",
-                  "url": "https://github.com/openwrt/packages/commit/45ede6c392b15b23ff98e8e9d256b6e9836084aa"
-                },
-                {
-                  "sha": "bce5a79",
-                  "message": "libnvme: update to v1.17.1",
-                  "author": "John Audia",
-                  "date": "2026-12-27T16:32:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/bce5a79a6a20e1e3869dcda7e68bc475eb0fd655"
-                },
-                {
-                  "sha": "58993fc",
-                  "message": "dawn: update to 2026-12-23",
-                  "author": "David Woodhouse",
-                  "date": "2026-12-27T15:15:01Z",
-                  "url": "https://github.com/openwrt/packages/commit/58993fc3a796671f27fbce25de5d7eb4e8c0a94d"
-                },
-                {
-                  "sha": "c06882b",
-                  "message": "bsbf-resources: build xray-core only for bsbf-bonding",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-27T05:33:26Z",
-                  "url": "https://github.com/openwrt/packages/commit/c06882b5a13378bdcc62a09090716f60526c0c90"
-                },
-                {
-                  "sha": "2505457",
-                  "message": "librespeed-cli-rust: update to version 1.3.1",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-26T23:29:14Z",
-                  "url": "https://github.com/openwrt/packages/commit/2505457bf207829676ba452f58695447a42d8adf"
-                },
-                {
-                  "sha": "5807154",
-                  "message": "ser2net: drop line breaks from all values",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-26T20:46:35Z",
-                  "url": "https://github.com/openwrt/packages/commit/5807154b1215d46084f94a30aed4d8453b81112c"
-                },
-                {
-                  "sha": "1a9236c",
-                  "message": "semodule-utils: update to 3.12",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-26T17:51:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/1a9236cf3149dbd308e57f2f10d9bd85db688ffd"
-                },
-                {
-                  "sha": "991bd47",
-                  "message": "scapy: update to 2.8.0",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-26T17:50:32Z",
-                  "url": "https://github.com/openwrt/packages/commit/991bd47aa58e28fafee7e63fce1d17eb03684089"
                 }
               ]
             },
@@ -4792,7 +4792,7 @@
           "track": "releases",
           "meta": {
             "description": "OpenWrt packages of https://github.com/bol-van/zapret",
-            "stars": 1425,
+            "stars": 1426,
             "url": "https://github.com/remittor/zapret-openwrt",
             "default_branch": "zap1",
             "pushed_at": "2026-08-06T18:17:36Z",
@@ -5871,7 +5871,7 @@
             "stars": 11323,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2026-12-28T19:10:26Z",
+            "pushed_at": "2026-12-28T19:13:42Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
