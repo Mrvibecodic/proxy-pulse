@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:27:08.709513Z",
+  "generated_at": "2026-12-28T20:43:05.020363Z",
   "groups": [
     {
       "id": "cores",
@@ -1122,7 +1122,7 @@
             "stars": 29942,
             "url": "https://github.com/openwrt/openwrt",
             "default_branch": "main",
-            "pushed_at": "2026-12-28T20:23:27Z",
+            "pushed_at": "2026-12-28T20:41:53Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-28T19:15:53Z",
+            "pushed_at": "2026-12-28T20:42:20Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,20 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "ac071a5",
+                  "message": "qemu: disable autodetected but not explicitly enabled options",
+                  "author": "George Sapkin",
+                  "date": "2026-12-28T20:42:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/ac071a5638f0eebea1a0630c15f464290efc693c"
+                },
+                {
+                  "sha": "3bd6798",
+                  "message": "qemu: sort CONFIGURE_ARGS",
+                  "author": "George Sapkin",
+                  "date": "2026-12-28T20:42:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/3bd67988cc90a512a4f56359601c5e45efa28268"
+                },
+                {
                   "sha": "46984ef",
                   "message": "amneziawg-tools: drop proto handler validation to match wireguard.sh",
                   "author": "Karen Khachatryan",
@@ -2039,20 +2053,6 @@
                   "author": "Dirk Brenken",
                   "date": "2026-12-27T21:50:22Z",
                   "url": "https://github.com/openwrt/packages/commit/d8a857fafd4095cfbc00fd969fee3bcd3ff1d506"
-                },
-                {
-                  "sha": "7a1dc99",
-                  "message": "passh: update to 1.0.3",
-                  "author": "Clark Wang",
-                  "date": "2026-12-27T19:29:07Z",
-                  "url": "https://github.com/openwrt/packages/commit/7a1dc99a2ab61bd29b9f9e9a9204f923d619d23e"
-                },
-                {
-                  "sha": "f4490d6",
-                  "message": "python-influxdb: drop package",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-27T19:28:22Z",
-                  "url": "https://github.com/openwrt/packages/commit/f4490d6581f04d07299968c1acee6948fe18b993"
                 }
               ]
             },
@@ -5175,7 +5175,7 @@
             "stars": 78631,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-28T20:23:21Z",
+            "pushed_at": "2026-12-28T20:38:06Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
