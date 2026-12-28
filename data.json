@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:12:18.579462Z",
+  "generated_at": "2026-12-28T15:17:38.600188Z",
   "groups": [
     {
       "id": "cores",
@@ -84,12 +84,30 @@
             "stars": 41390,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-28T13:47:17Z",
+            "pushed_at": "2026-12-28T15:13:54Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
           },
           "releases": [
+            {
+              "name": "1.15.0-beta.7",
+              "tag": "v1.15.0-beta.7",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.7",
+              "published_at": "2026-12-28T15:13:58Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Add NetBird endpoint and DNS server **1**\n* Add `ip_match_ptr` DNS rule item **2**\n* Fixes and improvements\n\n**1**:\n\nSee [NetBird](https://sing-box.sagernet.org/configuration/endpoint/netbird/) and [NetBird DNS Server](https://sing-box.sagernet.org/configuration/dns/server/netbird/).\n\n**2**:\n\n[`ip_match_ptr`](https://sing-box.sagernet.org/configuration/dns/rule/#ip_match_ptr) makes IP rule items match the IP in the PTR query name.\n"
+            },
+            {
+              "name": "1.14.12",
+              "tag": "v1.14.12",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.12",
+              "published_at": "2026-12-28T15:13:30Z",
+              "prerelease": false,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Fixes and improvements\n"
+            },
             {
               "name": "1.15.0-beta.6",
               "tag": "v1.15.0-beta.6",
@@ -114,24 +132,6 @@
               "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.11",
               "published_at": "2026-12-23T10:07:38Z",
               "prerelease": false,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Fixes and improvements\n"
-            },
-            {
-              "name": "1.15.0-beta.4",
-              "tag": "v1.15.0-beta.4",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.4",
-              "published_at": "2026-12-19T15:55:27Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Add [connection rotation](https://sing-box.sagernet.org/configuration/shared/http-client/#connection_rotation_interval) for HTTP/2 and HTTP/3 clients **1**\n* Unify HTTP/2 and QUIC receive window settings for the NaiveProxy outbound **2**\n* Add WireGuard and Tailscale protocol sniffing\n* Add `route_only` to the `resolve` rule action **3**\n* Fixes and improvements\n\n**1**:\n\nFor the [NaiveProxy outbound](https://sing-box.sagernet.org/configuration/outbound/naive/#connection_rotation_interval), `connection_rotation_interval` defaults to `10m` on Android and `30m` on other platforms.\n\n**2**:\n\nFor HTTP/2, `stream_receive_window` now applies to each stream. Use `connection_receive_window` for the connection window.\n\n`quic_session_receive_window` is deprecated and will be removed in sing-box 1.17.0. See [Migration](https://sing-box.sagernet.org/migration/#migrate-naive-receive-windows).\n\n**3**:\n\n[`route_only`](https://sing-box.sagernet.org/configuration/route/rule_action/#route_only) lets sing-box route by IP address while forwarding the destination domain to proxies that support it.\n"
-            },
-            {
-              "name": "1.15.0-beta.3",
-              "tag": "v1.15.0-beta.3",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.3",
-              "published_at": "2026-12-19T04:42:40Z",
-              "prerelease": true,
               "author": "github-actions[bot]",
               "body": "## :memo: Release Notes\n\n* Fixes and improvements\n"
             }
@@ -910,7 +910,7 @@
             "stars": 9377,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
-            "pushed_at": "2026-12-28T12:06:11Z",
+            "pushed_at": "2026-12-28T15:17:27Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/220557208?v=4",
             "owner": "throneproj"
@@ -963,10 +963,10 @@
             }
           ],
           "last_commit": {
-            "sha": "f62c66a",
+            "sha": "75f7e42",
             "branch": "dev",
-            "date": "2026-12-28T12:06:08Z",
-            "url": "https://github.com/throneproj/Throne/commit/f62c66a5ec8bb67a5efbf641b5b38d79f6f3a6fe"
+            "date": "2026-12-28T15:17:26Z",
+            "url": "https://github.com/throneproj/Throne/commit/75f7e42d0ed97b4f3e9bc3d6556ecfcc418abfef"
           }
         },
         {
@@ -4265,7 +4265,7 @@
           "track": "releases",
           "meta": {
             "description": "Transparent Proxy with Mihomo on OpenWrt.",
-            "stars": 5647,
+            "stars": 5648,
             "url": "https://github.com/nikkinikki-org/OpenWrt-nikki",
             "default_branch": "main",
             "pushed_at": "2026-12-27T00:21:10Z",
@@ -5175,7 +5175,7 @@
             "stars": 78627,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-28T15:04:21Z",
+            "pushed_at": "2026-12-28T15:16:09Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11320,
+            "stars": 11321,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-28T14:01:42Z",
