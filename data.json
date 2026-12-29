@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:04:15.606994Z",
+  "generated_at": "2026-12-29T12:09:36.766183Z",
   "groups": [
     {
       "id": "cores",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9412,
+            "stars": 9411,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-29T11:26:05Z",
@@ -1190,7 +1190,7 @@
             "stars": 4700,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-29T11:43:02Z",
+            "pushed_at": "2026-12-29T12:05:35Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -3350,6 +3350,34 @@
               "name": "openwrt-25.12",
               "commits": [
                 {
+                  "sha": "f20efbc",
+                  "message": "collectd: update to 5.13.4",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-29T12:05:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/f20efbcc5bb8f27b4e88028932ac852bc621a02a"
+                },
+                {
+                  "sha": "f1e0c57",
+                  "message": "collectd: package the write_homeassistant and connectivity plugins",
+                  "author": "David Woodhouse",
+                  "date": "2026-12-29T12:05:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/f1e0c57cfdd66ffa3feb80c9cd830db2cb53d454"
+                },
+                {
+                  "sha": "21f592c",
+                  "message": "collectd: update to version 5.13.2",
+                  "author": "Hannu Nyman",
+                  "date": "2026-12-29T12:05:34Z",
+                  "url": "https://github.com/openwrt/packages/commit/21f592c79140d46a1ddf54a2940ae5a37188f74f"
+                },
+                {
+                  "sha": "79a4359",
+                  "message": "zabbix: bump to 7.0.33",
+                  "author": "Daniel F. Dickinson",
+                  "date": "2026-12-29T12:04:39Z",
+                  "url": "https://github.com/openwrt/packages/commit/79a4359b1cab347447562111d58d0edb2a1f4031"
+                },
+                {
                   "sha": "82fa0e7",
                   "message": "tini: drop build dependency on dockerd",
                   "author": "Roberto Andrei Bolda",
@@ -3530,34 +3558,6 @@
                   "author": "George Sapkin",
                   "date": "2026-12-23T00:09:43Z",
                   "url": "https://github.com/openwrt/packages/commit/d2cc17f6b62fcfbe17276f0523f8e28a60bd7dbb"
-                },
-                {
-                  "sha": "c80383f",
-                  "message": "adguardhome: bump to 1.0.3",
-                  "author": "George Sapkin",
-                  "date": "2026-12-23T00:09:02Z",
-                  "url": "https://github.com/openwrt/packages/commit/c80383fc89eee7e4d159d1756adf55b75152b601"
-                },
-                {
-                  "sha": "c52abe1",
-                  "message": "adguardhome: restart on upgrade",
-                  "author": "George Sapkin",
-                  "date": "2026-12-23T00:09:02Z",
-                  "url": "https://github.com/openwrt/packages/commit/c52abe1feb067f93ca22be04918d220b07de9c04"
-                },
-                {
-                  "sha": "d2a1c68",
-                  "message": "adguardhome: add ujail guard",
-                  "author": "George Sapkin",
-                  "date": "2026-12-23T00:09:02Z",
-                  "url": "https://github.com/openwrt/packages/commit/d2a1c680c702daddc70fa3fe8e834d4a010df3d1"
-                },
-                {
-                  "sha": "30ab94c",
-                  "message": "ovpn-dco: do not use the QCE crypto engine",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-22T21:53:58Z",
-                  "url": "https://github.com/openwrt/packages/commit/30ab94ce06ae7237e1924b625be30c51b2a45a64"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 96055,
+            "stars": 96054,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-29T00:04:37Z",
@@ -5104,7 +5104,7 @@
           "track": "releases",
           "meta": {
             "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-            "stars": 28503,
+            "stars": 28502,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
             "pushed_at": "2026-12-28T16:56:51Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "a3351a7",
-            "branch": "nx-release-branch--main",
-            "date": "2026-12-28T23:26:53Z",
-            "url": "https://github.com/grafana/grafana/commit/a3351a7e36c22891dc84be23e2e78b9c0c0655ef"
+            "sha": "58e4aea",
+            "branch": "refactor/library-panel-get-authz",
+            "date": "2026-12-29T11:52:05Z",
+            "url": "https://github.com/grafana/grafana/commit/58e4aeafbfee10e903de40b1990d1181fc83acac"
           }
         },
         {
