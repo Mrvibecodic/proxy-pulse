@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:44:39.078948Z",
+  "generated_at": "2026-12-29T18:49:59.263680Z",
   "groups": [
     {
       "id": "cores",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "0b58939",
+            "sha": "d5e343e",
             "branch": "main",
-            "date": "2026-12-28T11:27:05Z",
-            "url": "https://github.com/openwrt/openwrt/commit/0b5893998a6e2178154416e95aaec8a822033937"
+            "date": "2026-12-28T11:44:06Z",
+            "url": "https://github.com/openwrt/openwrt/commit/d5e343e52dbe0634ffa5cfd7dcc4ae27a0592e1f"
           }
         },
         {
@@ -1190,7 +1190,7 @@
             "stars": 4700,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-29T14:37:06Z",
+            "pushed_at": "2026-12-29T18:49:41Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,55 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "e88d045",
+                  "message": "gophish: install the database migrations in /usr/share",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/e88d045196b978917662bfb82d853f7f8ff9acc6"
+                },
+                {
+                  "sha": "373de6c",
+                  "message": "crun: add test-version.sh",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/373de6c554627f9478425b5e9e05b7d36a73d9b2"
+                },
+                {
+                  "sha": "ae7771f",
+                  "message": "luajit: do not claim support for big-endian ARM",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/ae7771f0550dc0ab47e2baacc9e3e5be457b508e"
+                },
+                {
+                  "sha": "685523c",
+                  "message": "libmraa: do not build on loongarch64 and powerpc64",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/685523c3918cf9518e8600b4ba748fbe3edfb688"
+                },
+                {
+                  "sha": "305819d",
+                  "message": "podman: fix build on 32-bit mips",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/305819d90c23e5b6e2579d2f845d65df723ab4a7"
+                },
+                {
+                  "sha": "f358e79",
+                  "message": "gophish: fix build failures with modernc.org/sqlite",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/f358e797474c5cdeb8d924c14ca39274be6e8b78"
+                },
+                {
+                  "sha": "a109b92",
+                  "message": "libnpupnp: download the source from framagit",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T18:49:40Z",
+                  "url": "https://github.com/openwrt/packages/commit/a109b92d77884db7c81fc5822395f1c36e74cb28"
+                },
+                {
                   "sha": "52bca58",
                   "message": "radicale3: bump to version 3.9.4",
                   "author": "Daniel F. Dickinson",
@@ -2004,55 +2053,6 @@
                   "author": "Dirk Brenken",
                   "date": "2026-12-28T21:53:50Z",
                   "url": "https://github.com/openwrt/packages/commit/fc54c67dce2c173e35ba35a037705d84398ffdb5"
-                },
-                {
-                  "sha": "ac071a5",
-                  "message": "qemu: disable autodetected but not explicitly enabled options",
-                  "author": "George Sapkin",
-                  "date": "2026-12-28T20:42:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/ac071a5638f0eebea1a0630c15f464290efc693c"
-                },
-                {
-                  "sha": "3bd6798",
-                  "message": "qemu: sort CONFIGURE_ARGS",
-                  "author": "George Sapkin",
-                  "date": "2026-12-28T20:42:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/3bd67988cc90a512a4f56359601c5e45efa28268"
-                },
-                {
-                  "sha": "46984ef",
-                  "message": "amneziawg-tools: drop proto handler validation to match wireguard.sh",
-                  "author": "Karen Khachatryan",
-                  "date": "2026-12-28T19:15:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/46984ef5f9fea136939c25b556a903a6714109cf"
-                },
-                {
-                  "sha": "81d5373",
-                  "message": "domoticz: make the userdata directory writable for Domoticz",
-                  "author": "David Woodhouse",
-                  "date": "2026-12-28T19:14:30Z",
-                  "url": "https://github.com/openwrt/packages/commit/81d5373e74015c06d7f52fc074368948556a272a"
-                },
-                {
-                  "sha": "3331f5f",
-                  "message": "adblock-fast: update to 1.2.4-6",
-                  "author": "Stan Grishin",
-                  "date": "2026-12-28T19:13:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/3331f5f32642996a383e7904963d163702d67635"
-                },
-                {
-                  "sha": "622bc1b",
-                  "message": "adblock-fast: remove the test suite",
-                  "author": "Stan Grishin",
-                  "date": "2026-12-28T19:13:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/622bc1b6513a9cb4de133c0a81d1dbb1c3139420"
-                },
-                {
-                  "sha": "dc169fa",
-                  "message": "adblock-fast: let heartbeat_domain '-' disable the heartbeat again",
-                  "author": "Stan Grishin",
-                  "date": "2026-12-28T19:13:04Z",
-                  "url": "https://github.com/openwrt/packages/commit/dc169fa459407317d3e8d74090ebad3d703af031"
                 }
               ]
             },
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "f023a88",
-            "branch": "backport-141109-to-release-13.1.14",
-            "date": "2026-12-28T11:43:35Z",
-            "url": "https://github.com/grafana/grafana/commit/f023a88a1c338d465dca14b752e94a80f31e8965"
+            "sha": "8765525",
+            "branch": "release-13.4.2",
+            "date": "2026-12-28T11:44:49Z",
+            "url": "https://github.com/grafana/grafana/commit/87655259912c4ca4e1f191dce1e6901f3cb6945b"
           }
         },
         {
