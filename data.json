@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:00:16.426564Z",
+  "generated_at": "2026-12-29T11:05:38.578568Z",
   "groups": [
     {
       "id": "cores",
@@ -69,10 +69,10 @@
             }
           ],
           "last_commit": {
-            "sha": "a8f279c",
+            "sha": "cfae032",
             "branch": "main",
-            "date": "2026-12-27T23:08:48Z",
-            "url": "https://github.com/XTLS/Xray-core/commit/a8f279cf08bcdef95b08ceac8b01fdfce6873905"
+            "date": "2026-12-27T23:54:40Z",
+            "url": "https://github.com/XTLS/Xray-core/commit/cfae0322b45a1b31e774499cd3acfdd1a45d5978"
           }
         },
         {
@@ -152,7 +152,7 @@
             "stars": 37056,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2026-12-28T16:34:57Z",
+            "pushed_at": "2026-12-29T11:02:38Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
@@ -1190,7 +1190,7 @@
             "stars": 4700,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-29T09:48:37Z",
+            "pushed_at": "2026-12-29T11:03:48Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "a7172eb",
+                  "message": "moreutils: add test-version.sh",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T11:03:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/a7172ebddf5de35e3ecf1879633d2cbf681341fe"
+                },
+                {
+                  "sha": "d8ce8d8",
+                  "message": "liboping: disable -Werror with a compiler flag",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T11:03:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/d8ce8d8d6d6118365a3c7a9b98dbff1c54599788"
+                },
+                {
+                  "sha": "1eb6f1b",
+                  "message": "moreutils: pass INSTALL_BIN on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T11:03:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/1eb6f1bb7566311a4acf1bd65558380cd0f6a23d"
+                },
+                {
+                  "sha": "d534d88",
+                  "message": "hdparm: pass CFLAGS on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T11:03:47Z",
+                  "url": "https://github.com/openwrt/packages/commit/d534d88c60a4959d0ac516d292a65a34a86c5751"
+                },
+                {
                   "sha": "9ae4def",
                   "message": "netatop: fix the kernel module build on Linux 7.3",
                   "author": "gongzi miao",
@@ -2025,34 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-28T19:10:26Z",
                   "url": "https://github.com/openwrt/packages/commit/c6c8050fac80f967b428c29b92633869ae284000"
-                },
-                {
-                  "sha": "c726bdd",
-                  "message": "bird-babel-collector: fix the limit for anonymous requests",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-28T19:10:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/c726bddebd487b4186a9b642a51854761a961083"
-                },
-                {
-                  "sha": "c9f6c40",
-                  "message": "bird-babel-collector: apply configuration changes",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-28T19:10:11Z",
-                  "url": "https://github.com/openwrt/packages/commit/c9f6c40ac8b0639c498c0b057691f9e7bd40fe68"
-                },
-                {
-                  "sha": "9f6bdcc",
-                  "message": "p910nd: do not evaluate values from the printer",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-28T19:08:53Z",
-                  "url": "https://github.com/openwrt/packages/commit/9f6bdcc5d06348553af18bda08a19107926ef175"
-                },
-                {
-                  "sha": "0f201e8",
-                  "message": "banip: only delete own files from the error directory",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-28T14:35:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/0f201e830d96e3ca4ccc555e47014c209fd2f15e"
                 }
               ]
             },
@@ -5172,10 +5172,10 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78638,
+            "stars": 78639,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-29T10:45:53Z",
+            "pushed_at": "2026-12-29T11:03:42Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11331,
+            "stars": 11332,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-29T04:24:04Z",
