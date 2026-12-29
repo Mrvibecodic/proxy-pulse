@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:48:27.592038Z",
+  "generated_at": "2026-12-29T07:53:46.895749Z",
   "groups": [
     {
       "id": "cores",
@@ -81,7 +81,7 @@
           "track": "releases",
           "meta": {
             "description": "The universal proxy platform",
-            "stars": 41406,
+            "stars": 41407,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
             "pushed_at": "2026-12-28T15:13:54Z",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-29T07:26:11Z",
+            "pushed_at": "2026-12-29T07:51:21Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "7fec5cb",
+                  "message": "mhz: add test-version.sh",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T07:51:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/7fec5cb73c127ecb2b4b36004fb7b781ca87c28e"
+                },
+                {
+                  "sha": "57778da",
+                  "message": "beep: pass CPPFLAGS on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T07:51:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/57778da5369880bfaf1686b8fa704981350ff9f2"
+                },
+                {
+                  "sha": "de06943",
+                  "message": "mhz: pass CFLAGS on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T07:51:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/de0694328c0d9b4524c41bc7aad93b72c9120f37"
+                },
+                {
+                  "sha": "40181fe",
+                  "message": "pigz: pass CFLAGS and LDFLAGS on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-29T07:51:20Z",
+                  "url": "https://github.com/openwrt/packages/commit/40181fe82240366a1cffc02b70284a9206166a04"
+                },
+                {
                   "sha": "c059480",
                   "message": "tailscale: update to 1.106.7",
                   "author": "Umut Yunus",
@@ -2025,34 +2053,6 @@
                   "author": "Goetz Goerisch",
                   "date": "2026-12-28T09:04:56Z",
                   "url": "https://github.com/openwrt/packages/commit/71e60681ad98dc25da3e03d10a823da81122946d"
-                },
-                {
-                  "sha": "1eccdf1",
-                  "message": "ffmpeg: fix build for ARM targets without FPU",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-28T09:03:06Z",
-                  "url": "https://github.com/openwrt/packages/commit/1eccdf1f0b3381dd89d925e697d78ee2b4509658"
-                },
-                {
-                  "sha": "1ee906d",
-                  "message": "cpupower: fix TARGET_CFLAGS being dropped",
-                  "author": "Anari Jalakas",
-                  "date": "2026-12-28T09:02:25Z",
-                  "url": "https://github.com/openwrt/packages/commit/1ee906d84ea8af2253ca3f484a58311877f3abbe"
-                },
-                {
-                  "sha": "c80544b",
-                  "message": "libopusenc: add a secondary GitHub mirror",
-                  "author": "James Buren",
-                  "date": "2026-12-28T09:00:48Z",
-                  "url": "https://github.com/openwrt/packages/commit/c80544b55e3ca2c77f30bc32ffcf2763ba966161"
-                },
-                {
-                  "sha": "25e1c3a",
-                  "message": "libopusenc: update to 0.3",
-                  "author": "James Buren",
-                  "date": "2026-12-28T09:00:48Z",
-                  "url": "https://github.com/openwrt/packages/commit/25e1c3a6bbbac1f7f682ee984de6a42f3013772a"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 96038,
+            "stars": 96039,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-29T00:04:37Z",
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 82079,
+            "stars": 82080,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-29T07:32:14Z",
@@ -5447,7 +5447,7 @@
             "stars": 29697,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-29T06:43:21Z",
+            "pushed_at": "2026-12-29T07:50:01Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
