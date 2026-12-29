@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:45:41.331379Z",
+  "generated_at": "2026-12-29T09:51:01.075633Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-29T09:45:10Z",
+            "pushed_at": "2026-12-29T09:48:37Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,13 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "9ae4def",
+                  "message": "netatop: fix the kernel module build on Linux 7.3",
+                  "author": "gongzi miao",
+                  "date": "2026-12-29T09:48:36Z",
+                  "url": "https://github.com/openwrt/packages/commit/9ae4def4c2e5b65bb695c37da54cdea924ed997b"
+                },
+                {
                   "sha": "ac49a20",
                   "message": "speexdsp: add a temporary mirror",
                   "author": "James Buren",
@@ -2046,13 +2053,6 @@
                   "author": "Josef Schlehofer",
                   "date": "2026-12-28T14:35:46Z",
                   "url": "https://github.com/openwrt/packages/commit/0f201e830d96e3ca4ccc555e47014c209fd2f15e"
-                },
-                {
-                  "sha": "76bcbd2",
-                  "message": "adblock: only delete own files from the backup directory",
-                  "author": "Josef Schlehofer",
-                  "date": "2026-12-28T14:35:46Z",
-                  "url": "https://github.com/openwrt/packages/commit/76bcbd283f477994184ca49e326fa9bc51b522fb"
                 }
               ]
             },
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 96047,
+            "stars": 96048,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2026-12-29T00:04:37Z",
