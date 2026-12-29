@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:03:08.570961Z",
+  "generated_at": "2026-12-29T17:08:28.325364Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 37062,
+            "stars": 37063,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-29T16:12:55Z",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "b02d6da",
+            "sha": "55cb93d",
             "branch": "master",
-            "date": "2026-12-29T15:26:22Z",
-            "url": "https://github.com/openwrt/openwrt/commit/b02d6daf403915893df74ba78b14e6f8cf2baf3c"
+            "date": "2026-12-28T10:49:11Z",
+            "url": "https://github.com/openwrt/openwrt/commit/55cb93dd9b669926d69d20870ad8e29e66254a6c"
           }
         },
         {
@@ -5107,12 +5107,21 @@
             "stars": 28507,
             "url": "https://github.com/henrygd/beszel",
             "default_branch": "main",
-            "pushed_at": "2026-12-29T16:38:20Z",
+            "pushed_at": "2026-12-29T17:03:39Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/8519632?v=4",
             "owner": "henrygd"
           },
           "releases": [
+            {
+              "name": "v0.22.0",
+              "tag": "v0.22.0",
+              "url": "https://github.com/henrygd/beszel/releases/tag/v0.22.0",
+              "published_at": "2026-12-29T17:03:23Z",
+              "prerelease": false,
+              "author": "henrygd",
+              "body": "## What's Changed\r\n- Add an opt-in MCP server with read-only monitoring tools (#2816, #2875, #3031)\r\n- Add Proxmox VE guest monitoring, with charts for running VMs and LXC containers and a guests table, enabled with `PROXMOX_TOKEN` (#539)\r\n- Add tags for systems (#87)\r\n- Add filtering and grouping of containers by Docker stack or Compose project (#2826, #3097)\r\n- Add opt-in reporting of stopped, exited, and paused Docker containers with `DOCKER_STOPPED_CONTAINERS=true`, with a status dot for each container's state (#1886)\r\n- Add alert for pending package updates, for normal updates, security updates or both (#2698)\r\n- Add a disk I/O chart and Disk Read / Disk Write table columns for containers (#2130)\r\n- Add inode usage charts and alerts (#2610)\r\n- Add alert for system reboots (#2029)\r\n- Add an API keys settings page (#2786)\r\n- Show memory in binary units (MiB, GiB) and storage and network in decimal units (MB, GB). Only the display changes, but bandwidth alert thresholds now use decimal units too, so they trigger at about 5% less traffic. Thresholds set in GB/s keep the same number (#2612)\r\n- Add accepted status codes to HTTP monitors (#2808)\r\n- Add an IP version setting to network monitors (#2742)\r\n- Add optional names to network monitors, with a Name column and grouping by name in the monitors table (#2664)\r\n- Add a network errors and discards chart, with a breakdown per interface (#2436)\r\n- Add a TCP connections chart (established, time wait) on Linux (#2796)\r\n- Add a swap I/O chart on Linux, show the swap chart if swap was used at any point in the chart range, and add a view option to always show it (#2015)\r\n- Show the schedule, last run, next run and last result of monitored systemd timers (#3073)\r\n- Add `AGENT_LISTEN` to serve the agent endpoint on a separate port (#2817)\r\n- Prefer hybrid post-quantum SSH key exchange (mlkem768x25519-sha256) between hub and agent, with curve25519-sha256 kept as the fallback for older versions (#3055)\r\n- Add the last btrfs scrub to storage pools, with progress while a scrub is running (#2986)\r\n- Add an option to show memory, swap, disk and inode usage charts as a percentage (#3085)\r\n- Add fan speeds from LibreHardwareMonitor on Windows (#2860)\r\n- Add Wi-Fi collection for OpenWrt access point interfaces (#2507)\r\n- Add the Wi-Fi profile name on Windows (#2563, #2859)\r\n- Add agent installation and updates on Keenetic routers running Entware (#2413)\r\n- Add hub builds for FreeBSD arm64 and OpenBSD (#2613)\r\n- Show separate upload and download speeds in the systems table Network column (#2010)\r\n- Add a Swap usage column to the systems overview (#2140)\r\n- Add an OS column to the systems table, with icons for common Linux distros (#2438)\r\n- Add a Containers column to the systems overview (#2125)\r\n- Add a Last Seen column to the systems table (#2000)\r\n- Add an option to group disks by system on the S.M.A.R.T. page (#3103)\r\n- Add a selection toolbar with bulk actions to the monitors and alert history tables (#2706)\r\n- Add a Phased badge for apt packages held back by phased rollouts, and exclude them from update counts (#2679)\r\n- Add a Mouseover sync option to the system page view menu that shows the same point in time on all charts, as a line only or with tooltips (#2798)\r\n- Add a setting to fix the CPU chart Y-axis at 0–100% (#1885)\r\n- Make URLs in container and systemd logs clickable (#2949)\r\n- Show the number of active alerts on the favicon (#2779)\r\n- Save theme preference to user settings so it persists across browsers (#2167)\r\n- Show legends on all charts\r\n- Add option to use the same color for each container across charts (#2423)\r\n- Remember the Average / Max 1 min choice on charts (#2671)\r\n- Use the same filter, sorting and column settings across tables (#2901)\r\n- Add sort and column settings to the Proxmox guests table, saved to user settings like other tables (#3039)\r\n- Use consistent icon buttons and tooltips across the web UI, and keep text selected in container logs and details when the view updates (#2569)\r\n- Rescale container and Proxmox guest charts to the visible series when filtering (#3069)\r\n- Limit chart legends to 5 items on narrow charts (#3070)\r\n- List containers with the most usage first in container chart legends\r\n- Limit long chart tooltips to 15 visible items and scroll the rest with the mouse wheel (#2439)\r\n- Move the load average and temperature charts above the root disk usage chart in the default system view\r\n- Detect OpenBSD as its own operating system instead of Linux (#2964)\r\n- Detect image updates for public registries that require anonymous bearer tokens, such as Forgejo and Codeberg (#3064)\r\n- Allow 1m, 5m, and 15m load average alert thresholds above 100 (#3044)\r\n- Show update counts for offline and paused systems (#2601)\r\n- Sandbox the hub systemd unit and tighten the agent unit (#2887)\r\n- Show the redirect target and how to fix it when a proxy redirects the agent's WebSocket connection (#2078)\r\n- Warn when ICMP sockets are not permitted, and include ping's error message in failed ICMP probes (#2678)\r\n- Log a message when smartctl is missing and S.M.A.R.T. collection is unavailable or limited to eMMC and md RAID (#2737)\r\n- Improve hub performance when creating longer-term chart records (#2853)\r\n- Prevent offscreen area and line charts from redrawing as new samples arrive (#2910)\r\n- Update Go dependencies, and npm build dependencies with security alerts (#3105)\r\n- Fix non-admin users being able to create systems shared with other users (#2938)\r\n- Fix container logs and info being accessible by ID for containers hidden with `EXCLUDE_CONTAINERS` (#3063)\r\n- Fix container health alerts including container logs when `CONTAINER_DETAILS=false` (#3027)\r\n- Fix heartbeat errors exposing the full ping URL (#3034)\r\n- Fix the agent not reconnecting to the hub after Windows standby or hibernate (#2659)\r\n- Fix the agent dropping TLS when `HUB_URL` uses the `wss` scheme (#2981)\r\n- Fix 1 minute charts freezing for everyone when one realtime client stops reading (#3028)\r\n- Fix temperature alerts checking only one sensor, and name the sensor or disk in one-minute alert notifications (#2977)\r\n- Keep the connection, pause state and active alerts when editing a system without changing its host or port\r\n- Fix Disk alerts triggering for extra filesystems with a total size of zero (#2982)\r\n- Fix temperature alerts ignoring the temperature unit setting in the alert sheet, alert history and notifications (#2962)\r\n- Fix temperature and fan averages in longer chart ranges reading too low when a sensor is missing from some records (#3005)\r\n- Fix disk I/O stats for APFS volumes on macOS (#2843)\r\n- Fix swap usage on non-Linux agents (#2844)\r\n- Fix md RAID and eMMC disk capacity being read with the wrong sector size (#2935)\r\n- Fix GPU package power not being included when averaging records (#2924)\r\n- Fix NVIDIA GPU memory showing about 2% lower than the actual value\r\n- Fix ICMP monitors reporting 100% loss for devices that pad echo replies (#3001)\r\n- Fix non-default ports being appended to the path or query of bare HTTP monitor targets (#3043)\r\n- Fix missing realtime updates for systems changed through the API right after a hub restart\r\n- Fix All Containers hiding current containers after a page refresh (#3010)\r\n- Fix package update counts disappearing when a system is paused (#3092)\r\n- Fix failed ZFS fetch cooldown not being cleared when an agent reconnects over WebSocket (#3036)\r\n- Fix stale system details and empty service snapshots not being cleared (#2922)\r\n- Fix the login form not showing when initial requests stall or auth methods fail (#2915, #2885)\r\n- Fix the Homebrew agent to install from homebrew-core, and migrate existing tap installs (#2874)\r\n- Fix the Windows install script failing, and the upgrade script leaving the old version in place, when the Microsoft Store source of WinGet has an error (#3094)\r\n- Fix the hub installer not mapping armv6l and armv8l to the ARM binary (#2995)\r\n- Fix the agent inst"
+            },
             {
               "name": "v0.21.2",
               "tag": "v0.21.2",
@@ -5148,15 +5157,6 @@
               "prerelease": false,
               "author": "henrygd",
               "body": "## What's Changed\r\n- Add network monitoring from agents (#2266, #1911)\r\n- Add container image update available flag (#2211)\r\n- Add btrfs filesystem reporting as storage pools (#2315)\r\n- Add persistence of view preferences and language to user settings (#1831)\r\n- Add `TRUSTED_PROXY_IPS` allowlist for `TRUSTED_AUTH_HEADER` (#2327)\r\n- Add ZFS utilities to Intel and NVIDIA agent images (#2288, #2311)\r\n- Revert SMART warnings for certain attributes (#2296, #2308, #2347)\r\n- Improve NVMe data units display as human-readable GB/TB (#2303)\r\n- Fix agent disconnects during slow collections by extending WebSocket deadline (#2294)\r\n- Fix missing root CA certificates in base agent image (#2291)\r\n- Fix false RAID health warnings during healthy data scrubbing (#2109)\r\n- Fix ZFS monitoring when /dev/zfs is unavailable (#2325)\r\n- Fix spurious `HUB_URL` warning in SSH-only mode (#2316)\r\n- Fix idle GPU utilization display in systems table (#2312)\r\n- Fix session handling to clear auth store after token expiry (#2310)\r\n- Fix chart history handling when switching to live charts (#2333)\r\n- Update Go dependencies\r\n\r\n## New Contributors\r\n* @arnolicious made their first contribution in https://github.com/henrygd/beszel/pull/2288\r\n* @matth3wdsouza made their first contribution in https://github.com/henrygd/beszel/pull/2303\r\n* @anaisbetts made their first contribution in https://github.com/henrygd/beszel/pull/2315\r\n* @brunob45 made their first contribution in https://github.com/henrygd/beszel/pull/2211\r\n* @ChangkeunJ made their first contribution in https://github.com/henrygd/beszel/pull/2333\r\n* @rajtslegr made their first contribution in https://github.com/henrygd/beszel/pull/2328\r\n* @jmrplens made their first contribution in https://github.com/henrygd/beszel/pull/2327\r\n* @XiaoMiku01 made their first contribution in https://github.com/henrygd/beszel/pull/2266\r\n\r\n**Full Changelog**: https://github.com/henrygd/beszel/compare/v0.19.0...v0.20.0"
-            },
-            {
-              "name": "v0.19.0",
-              "tag": "v0.19.0",
-              "url": "https://github.com/henrygd/beszel/releases/tag/v0.19.0",
-              "published_at": "2026-09-03T15:34:30Z",
-              "prerelease": false,
-              "author": "henrygd",
-              "body": ":warning:  **Potential breaking change:** Agents now verify HTTPS certificates. If an agent connects to a hub using a self-signed or otherwise untrusted certificate, configure `CA_CERT_FILE` with the appropriate CA certificate or the connection will be rejected.\r\n\r\n## What's Changed\r\n- Add ZFS pool and dataset monitoring (#2209)\r\n- Add container health alerts with log excerpts in notifications (#2225)\r\n- Add alerts for failed systemd services (#2173)\r\n- Add alerts for CPU I/O wait and steal time (#2249)\r\n- Add cumulative disk read and write totals to the Disk I/O sheet (#2179)\r\n- Add Greek and Uzbek translations (#2034)\r\n- Add custom root disk names and sort disks alphabetically (#2006)\r\n- Improve alert security by enforcing system ownership and blocking additional internal notification URL ranges\r\n- Improve ATA SMART warnings for critical attributes (#2275)\r\n- Fix a hub crash caused by concurrent SSH client shutdown (#2277)\r\n- Fix host CPU and memory totals when Docker runs in a VM on macOS or Windows (#2272)\r\n- Fix multi-line `TOKEN_FILE` loading (#2276)\r\n- Fix QNAP MD RAID arrays being incorrectly reported as failed (#2065)\r\n- Fix Intel GPU power data disappearing between samples (#2256)\r\n- Fix swap usage calculations to include cached swap (#2267)\r\n- Fix agent payload failures caused by invalid UTF-8 in battery names (#2241)\r\n- Fix uptime reporting inside Linux containers (#2180)\r\n- Fix fan discovery on legacy hwmon devices (#2238)\r\n- Fix CPU model detection on MIPS systems (#2138)\r\n- Fix machine ID generation on FreeBSD and pfSense installations (#2274)\r\n- Fix agent environment variable updates during reinstall (#2107)\r\n- Fix the install script reporting the wrong listen address after upgrades (#2243)\r\n- Fix load average precision on macOS, BSD, and Windows (#2245)\r\n- Update the Go version and Go dependencies\r\n\r\n## New Contributors\r\n* @IlyaMur made their first contribution in https://github.com/henrygd/beszel/pull/2238\r\n* @alecrubin made their first contribution in https://github.com/henrygd/beszel/pull/2180\r\n* @toomore made their first contribution in https://github.com/henrygd/beszel/pull/2241\r\n* @mews-se made their first contribution in https://github.com/henrygd/beszel/pull/2243\r\n* @justadityaraj made their first contribution in https://github.com/henrygd/beszel/pull/2245\r\n* @wassupluke made their first contribution in https://github.com/henrygd/beszel/pull/2256\r\n* @ErkinjonYusupov made their first contribution in https://github.com/henrygd/beszel/pull/2034\r\n* @snh made their first contribution in https://github.com/henrygd/beszel/pull/2279\r\n* @spatiumstas made their first contribution in https://github.com/henrygd/beszel/pull/2249\r\n* @martinstenrose made their first contribution in https://github.com/henrygd/beszel/pull/2173\r\n* @mleczakm made their first contribution in https://github.com/henrygd/beszel/pull/2225\r\n* @santhiprakash made their first contribution in https://github.com/henrygd/beszel/pull/2269\r\n\r\n**Full Changelog**: https://github.com/henrygd/beszel/compare/v0.18.8...v0.19.0"
             }
           ],
           "last_commit": {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "158d56b",
-            "branch": "idastambuk/composer-hover-layout-shift",
-            "date": "2026-12-29T15:21:19Z",
-            "url": "https://github.com/grafana/grafana/commit/158d56bede74baab66dd857c0368b773609ce7ac"
+            "sha": "8a2ddd2",
+            "branch": "main",
+            "date": "2026-12-29T14:34:16Z",
+            "url": "https://github.com/grafana/grafana/commit/8a2ddd203be261081a674fb813254bb20d4a5508"
           }
         },
         {
