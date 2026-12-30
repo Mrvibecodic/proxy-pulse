@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:17:39.480828Z",
+  "generated_at": "2026-12-30T14:22:58.442945Z",
   "groups": [
     {
       "id": "cores",
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-30T14:06:15Z",
+            "pushed_at": "2026-12-30T14:20:22Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,48 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "57629c5",
+                  "message": "openldap: add test.sh",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T14:20:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/57629c58271e0ff46f09ab2099962af226849227"
+                },
+                {
+                  "sha": "0797916",
+                  "message": "pciutils: add test.sh",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T14:20:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/0797916fb68f79cd7f938bdbf2beffac587c4ef2"
+                },
+                {
+                  "sha": "e2d1d7e",
+                  "message": "pciutils: pass IDSDIR on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T14:20:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/e2d1d7ebe28b9fe4e6797f5e548bbeec93348786"
+                },
+                {
+                  "sha": "7e91a8a",
+                  "message": "picocom: link with the compiler",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T14:20:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/7e91a8a768fd6cc6d649e5ec72976facffd539ed"
+                },
+                {
+                  "sha": "27fd585",
+                  "message": "openldap: pass an empty STRIP_OPTS on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T14:20:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/27fd585087e5a0edd9a43baf3d925d3c4e6cd325"
+                },
+                {
+                  "sha": "a0dab7f",
+                  "message": "pciutils: pass an empty STRIP on the make command line",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T14:20:22Z",
+                  "url": "https://github.com/openwrt/packages/commit/a0dab7fae4b5415615888fceac2c63598c9ac474"
+                },
+                {
                   "sha": "2d68f44",
                   "message": "python-passlib: security bump to 1.10.0",
                   "author": "Daniel F. Dickinson",
@@ -2011,48 +2053,6 @@
                   "author": "gongzi miao",
                   "date": "2026-12-29T09:48:36Z",
                   "url": "https://github.com/openwrt/packages/commit/9ae4def4c2e5b65bb695c37da54cdea924ed997b"
-                },
-                {
-                  "sha": "ac49a20",
-                  "message": "speexdsp: add a temporary mirror",
-                  "author": "James Buren",
-                  "date": "2026-12-29T09:45:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/ac49a2081c132ea332a1ecc3845ab194ee64e71d"
-                },
-                {
-                  "sha": "7ba18ab",
-                  "message": "speexdsp: update to 1.2.1",
-                  "author": "James Buren",
-                  "date": "2026-12-29T09:45:09Z",
-                  "url": "https://github.com/openwrt/packages/commit/7ba18abf4fefb3547475f2745edbec28e2763869"
-                },
-                {
-                  "sha": "d17374b",
-                  "message": "vips: update to 8.19.0",
-                  "author": "W. Michael Petullo",
-                  "date": "2026-12-29T09:40:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/d17374b2d84eca9a1f33688a08bc6d31c68ebc93"
-                },
-                {
-                  "sha": "a213232",
-                  "message": "fd: add new package",
-                  "author": "John Audia",
-                  "date": "2026-12-29T08:03:43Z",
-                  "url": "https://github.com/openwrt/packages/commit/a213232ffa92e3254398c7e2a467c0ec17180313"
-                },
-                {
-                  "sha": "7fec5cb",
-                  "message": "mhz: add test-version.sh",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T07:51:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/7fec5cb73c127ecb2b4b36004fb7b781ca87c28e"
-                },
-                {
-                  "sha": "57778da",
-                  "message": "beep: pass CPPFLAGS on the make command line",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T07:51:20Z",
-                  "url": "https://github.com/openwrt/packages/commit/57778da5369880bfaf1686b8fa704981350ff9f2"
                 }
               ]
             },
@@ -5447,7 +5447,7 @@
             "stars": 29688,
             "url": "https://github.com/grafana/loki",
             "default_branch": "main",
-            "pushed_at": "2026-12-30T10:15:12Z",
+            "pushed_at": "2026-12-30T14:20:59Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
