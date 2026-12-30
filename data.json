@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:26:58.109220Z",
+  "generated_at": "2026-12-30T15:32:18.974128Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 37099,
+            "stars": 37098,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-30T14:59:33Z",
@@ -1190,7 +1190,7 @@
             "stars": 4698,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-30T15:24:02Z",
+            "pushed_at": "2026-12-30T15:32:16Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,34 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "fddf8fe",
+                  "message": "openblas: do not use MSA on the MIPS24K target",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T15:32:15Z",
+                  "url": "https://github.com/openwrt/packages/commit/fddf8fe804f54ae5fcaf36a3b5b63b68020e5f97"
+                },
+                {
+                  "sha": "10d1457",
+                  "message": "openblas: do not build MIPS16 code",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T15:32:15Z",
+                  "url": "https://github.com/openwrt/packages/commit/10d14570f45431a9e34b0f8c056fc9560c148bb6"
+                },
+                {
+                  "sha": "f49d8b6",
+                  "message": "openblas: do not build with OpenMP",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T15:32:15Z",
+                  "url": "https://github.com/openwrt/packages/commit/f49d8b61ef991516ae61e9b4e5c671e2a52a80ff"
+                },
+                {
+                  "sha": "4afe1aa",
+                  "message": "dmapd: fix build with libvips 8.19",
+                  "author": "Alexandru Ardelean",
+                  "date": "2026-12-30T15:32:15Z",
+                  "url": "https://github.com/openwrt/packages/commit/4afe1aad75612aafa65b3c7743c505b32e276890"
+                },
+                {
                   "sha": "66bd9b0",
                   "message": "linux-utils: combine cpupower and turbostat into a split pkg",
                   "author": "John Audia",
@@ -2025,34 +2053,6 @@
                   "author": "John Audia",
                   "date": "2026-12-29T11:43:01Z",
                   "url": "https://github.com/openwrt/packages/commit/7aafc95d21f14db9bdb765d7be14ed728e3d8843"
-                },
-                {
-                  "sha": "a7172eb",
-                  "message": "moreutils: add test-version.sh",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T11:03:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/a7172ebddf5de35e3ecf1879633d2cbf681341fe"
-                },
-                {
-                  "sha": "d8ce8d8",
-                  "message": "liboping: disable -Werror with a compiler flag",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T11:03:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/d8ce8d8d6d6118365a3c7a9b98dbff1c54599788"
-                },
-                {
-                  "sha": "1eb6f1b",
-                  "message": "moreutils: pass INSTALL_BIN on the make command line",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T11:03:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/1eb6f1bb7566311a4acf1bd65558380cd0f6a23d"
-                },
-                {
-                  "sha": "d534d88",
-                  "message": "hdparm: pass CFLAGS on the make command line",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T11:03:47Z",
-                  "url": "https://github.com/openwrt/packages/commit/d534d88c60a4959d0ac516d292a65a34a86c5751"
                 }
               ]
             },
@@ -5243,7 +5243,7 @@
             "stars": 68542,
             "url": "https://github.com/prometheus/prometheus",
             "default_branch": "main",
-            "pushed_at": "2026-12-30T15:26:17Z",
+            "pushed_at": "2026-12-30T15:31:29Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/3380462?v=4",
             "owner": "prometheus"
