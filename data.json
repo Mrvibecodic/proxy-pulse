@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:14:55.861100Z",
+  "generated_at": "2026-12-31T11:20:16.383668Z",
   "groups": [
     {
       "id": "cores",
@@ -84,12 +84,21 @@
             "stars": 41499,
             "url": "https://github.com/SagerNet/sing-box",
             "default_branch": "testing",
-            "pushed_at": "2026-12-31T11:13:29Z",
+            "pushed_at": "2026-12-31T11:15:58Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/83217677?v=4",
             "owner": "SagerNet"
           },
           "releases": [
+            {
+              "name": "1.15.0-beta.8",
+              "tag": "v1.15.0-beta.8",
+              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.8",
+              "published_at": "2026-12-31T11:16:02Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "## :memo: Release Notes\n\n* Fixes and improvements\n"
+            },
             {
               "name": "1.14.13",
               "tag": "v1.14.13",
@@ -125,15 +134,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "## :memo: Release Notes\n\n* Fixes and improvements\n"
-            },
-            {
-              "name": "1.15.0-beta.5",
-              "tag": "v1.15.0-beta.5",
-              "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.5",
-              "published_at": "2026-12-23T10:08:42Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "## :memo: Release Notes\n\n* Support connecting to multiple WireGuard peers and Tailscale exit nodes simultaneously **1**\n* Add custom DERP and separate dialer options for the Tailscale endpoint **2**\n* Add per-user route authorization for MASQUE server **3**\n* Add F5 SAML authentication support for OpenConnect **4**\n* Update MASQUE client and Tailcat options **5**\n* Fixes and improvements\n\n**1**:\n\nOutbound and endpoint references (such as `outbound`, `final`, `detour`, `selector`, and `urltest`) now support [Tag Options](https://sing-box.sagernet.org/configuration/shared/tag-options/), allowing them to be written as objects with per-reference options.\n\n[WireGuard](https://sing-box.sagernet.org/configuration/endpoint/wireguard/#tag-options) supports selecting a peer by [`peers.tag`](https://sing-box.sagernet.org/configuration/endpoint/wireguard/#peerstag) with `peer`, and [Tailscale](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#tag-options) supports selecting an exit node per reference with `exit_node`.\n\n`allowed_ips` in WireGuard peers is deprecated and will be removed in sing-box 1.17.0. See [Migration](https://sing-box.sagernet.org/migration/#migrate-wireguard-allowed-ips).\n\n**2**:\n\nThe [Tailscale](https://sing-box.sagernet.org/configuration/endpoint/tailscale/) endpoint adds [`derp_region`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#derp_region), [`derp_servers`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#derp_servers), [`disable_control_derp_servers`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#disable_control_derp_servers), [`derp_dialer`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#derp_dialer), and [`wireguard_dialer`](https://sing-box.sagernet.org/configuration/endpoint/tailscale/#wireguard_dialer) to customize DERP regions or servers and configure separate dialers for DERP and direct peer connections.\n\n**3**:\n\n[`users.allowed_routes`](https://sing-box.sagernet.org/configuration/endpoint/masque-server/#usersallowed_routes) restricts which IP prefixes each user may advertise to a [MASQUE Server](https://sing-box.sagernet.org/configuration/endpoint/masque-server/). No client-advertised routes are accepted by default.\n\n**4**:\n\nThe [OpenConnect Client](https://sing-box.sagernet.org/configuration/endpoint/openconnect/#external_auth_disabled) endpoint now supports SAML authentication for F5 VPN servers through the sing-box graphical clients and `sing-box api`.\n\n**5**:\n\n`capsule_include_context_id` in [MASQUE Client](https://sing-box.sagernet.org/configuration/endpoint/masque-client/) is replaced by [`disable_capsule_context_id`](https://sing-box.sagernet.org/configuration/endpoint/masque-client/#disable_capsule_context_id).\n\n`derp_servers` in [Tailcat](https://sing-box.sagernet.org/configuration/inbound/tailcat/#derp_servers) now uses `server`, `server_port` and `tls` instead of `host`, `derp_port` and `cert_name`. `ipv4` and `ipv6` are removed.\n"
             }
           ],
           "last_commit": {
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 37128,
+            "stars": 37129,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-31T10:35:41Z",
@@ -1175,10 +1175,10 @@
             }
           ],
           "last_commit": {
-            "sha": "4567d1d",
+            "sha": "6545cef",
             "branch": "main",
-            "date": "2026-12-30T11:52:33Z",
-            "url": "https://github.com/openwrt/openwrt/commit/4567d1d0c8368863a6033150810cdae3cae5bf7a"
+            "date": "2026-12-30T17:01:43Z",
+            "url": "https://github.com/openwrt/openwrt/commit/6545cef9caa7a85ad95dee83d610bad96f9511c6"
           }
         },
         {
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "d3d4485",
-            "branch": "main",
-            "date": "2026-12-30T16:43:41Z",
-            "url": "https://github.com/grafana/grafana/commit/d3d44855d1f81f2c8f8b32d2a89b00b5a084e757"
+            "sha": "5f46991",
+            "branch": "renovate/security-go.opentelemetry.iootelexportersotlpotlplogotlploggrpc",
+            "date": "2026-12-30T02:51:40Z",
+            "url": "https://github.com/grafana/grafana/commit/5f46991398e939ac709e9aa0ab851c2126aba963"
           }
         },
         {
@@ -5500,10 +5500,10 @@
             }
           ],
           "last_commit": {
-            "sha": "78e3290",
-            "branch": "fix/bound-label-result-cache",
-            "date": "2026-12-30T22:25:10Z",
-            "url": "https://github.com/grafana/loki/commit/78e329069ba9e50a1139cd582b871ad0d5e7be69"
+            "sha": "f25d5c3",
+            "branch": "ankit/dependency-upgrade-opportunities",
+            "date": "2026-12-30T19:22:20Z",
+            "url": "https://github.com/grafana/loki/commit/f25d5c3b04d321692b8fac7bd25093bd2fa91d86"
           }
         }
       ]
