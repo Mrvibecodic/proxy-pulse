@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:32:21.603726Z",
+  "generated_at": "2026-12-31T10:37:41.084872Z",
   "groups": [
     {
       "id": "cores",
@@ -152,7 +152,7 @@
             "stars": 37127,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2026-12-31T09:29:32Z",
+            "pushed_at": "2026-12-31T10:35:41Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
@@ -165,7 +165,7 @@
               "published_at": "2024-08-12T17:01:02Z",
               "prerelease": true,
               "author": "github-actions[bot]",
-              "body": "Release created at  Thu Dec 31 15:52:57 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: format floats as plain decimals in weak string decoding by @farisbasha in https://github.com/MetaCubeX/mihomo/pull/3682\n* fix: uninitialized padding in vision by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3700\n* chore: make users who are concerned about memory usage happy for wireguard outbound with mips stack by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3701\n* add zero-dep webrtc obfs for hysteria2 outbound by @nxvr443 in https://github.com/MetaCubeX/mihomo/pull/3704\n* fix: tuicv4 panic in ReadFrom by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3719\n* fix: follow the two-week releases of Chrome and Firefox in xhttp headers by @oviron in https://github.com/MetaCubeX/mihomo/pull/3725\n* fix: keep the 0-RTT ticket expiry of vless encryption on the wall clock by @oviron in https://github.com/MetaCubeX/mihomo/pull/3722\n* fix: don't send ALPS in a websocket ClientHello without h2 by @oviron in https://github.com/MetaCubeX/mihomo/pull/3724\n* fix: duplicate proxies in group when multiple filters match by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3729\n\n## New Contributors\n* @appshubcc made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3700\n* @nxvr443 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3704\n* @oviron made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3725\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.36...Prerelease-Alpha"
+              "body": "Release created at  Thu Dec 31 18:32:46 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: format floats as plain decimals in weak string decoding by @farisbasha in https://github.com/MetaCubeX/mihomo/pull/3682\n* fix: uninitialized padding in vision by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3700\n* chore: make users who are concerned about memory usage happy for wireguard outbound with mips stack by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3701\n* add zero-dep webrtc obfs for hysteria2 outbound by @nxvr443 in https://github.com/MetaCubeX/mihomo/pull/3704\n* fix: tuicv4 panic in ReadFrom by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3719\n* fix: follow the two-week releases of Chrome and Firefox in xhttp headers by @oviron in https://github.com/MetaCubeX/mihomo/pull/3725\n* fix: keep the 0-RTT ticket expiry of vless encryption on the wall clock by @oviron in https://github.com/MetaCubeX/mihomo/pull/3722\n* fix: don't send ALPS in a websocket ClientHello without h2 by @oviron in https://github.com/MetaCubeX/mihomo/pull/3724\n* fix: duplicate proxies in group when multiple filters match by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3729\n\n## New Contributors\n* @appshubcc made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3700\n* @nxvr443 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3704\n* @oviron made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3725\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.36...Prerelease-Alpha"
             },
             {
               "name": "v1.19.36",
@@ -509,6 +509,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash clod-v0.1.19-alpha.6",
+              "tag": "clod-v0.1.19-alpha.6",
+              "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.6",
+              "published_at": "2026-12-31T10:37:16Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\nТолько для тестеров.\n\n### Ядро Clod Core\n\n- Сервер gRPC, XHTTP или Hysteria2 больше не остаётся с большим пингом до перезапуска ядра: если новое соединение быстрее, ядро само переходит на него\n- В режиме TUN после смены сети, например с Wi-Fi на кабель, новые запросы через серверы gRPC, XHTTP, Hysteria2 и TUIC сразу идут через новую сеть\n- Приостановленная загрузка больше не тормозит остальные на серверах Hysteria2, TUIC и других серверах на QUIC\n- После перезапуска сервера VLESS с шифрованием (encryption) запросы больше не теряются\n- Правила срабатывают для каждого адреса, с которым программа обменивается по UDP (игры, звонки), а не только для первого\n- Короткий обрыв вашей сети и прерванная проверка больше не помечают рабочие серверы недоступными\n- После обновления подписки группа продолжает следить за упавшим сервером и вернётся на него, когда он снова заработает\n- Без сети и после смены настроек ядро не делает лишних проверок серверов\n- Надёжнее соединения с серверами VLESS с Vision и REALITY"
+            },
+            {
               "name": "Clod Clash clod-v0.1.19-alpha.5",
               "tag": "clod-v0.1.19-alpha.5",
               "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.5",
@@ -543,15 +552,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\nТолько для тестеров.\n\n### Ядро Clod Core\n\n- Расширена поддержка серверов на ядре Xray: проверена работа с новой версией 26.12.22, серверы на прежних версиях работают как раньше\n- Серверы XHTTP передают данные с меньшим служебным трафиком\n- Защищённые соединения с серверами, в том числе WebSocket, точнее повторяют поведение браузера Chrome\n- На macOS и Linux первое соединение с серверами VLESS с шифрованием (encryption) после сна компьютера больше не срывается\n\n### Изменено\n\n- Программа быстрее подключается при запуске, а меню в трее доступно сразу\n- Окно из трея открывается без задержки\n- Сохранение настроек ядра и DNS, которое ничего не меняет в работе, больше не перезагружает ядро и не сбрасывает задержки серверов\n- «Соединения», «Логи» и новогодняя Главная меньше нагружают компьютер\n- Программа занимает меньше места\n- На macOS запасное ядро Mihomo ставится в актуальной сборке\n\n### Исправлено\n\n- Стек, строгая маршрутизация и перехват DNS из окна «Режим TUN» применяются сразу\n- Свои правила, серверы и группы применяются, даже если в файле заполнены не все списки\n- Окно открывается там, где его оставили: после лёгкого режима, перезапуска и смены простого режима на расширенный\n- В окне системного прокси снова сохраняется адрес IPv6\n- В окнах портов, туннелей и внешнего CORS повторное нажатие «Сохранить» больше не отправляет настройки дважды"
-            },
-            {
-              "name": "Clod Clash clod-v0.1.19-alpha.1",
-              "tag": "clod-v0.1.19-alpha.1",
-              "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.1",
-              "published_at": "2026-12-22T11:57:49Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "\n### Ядро Clod Core\n\n- Если в подписке большие наборы правил, при её обновлении и смене настроек новые соединения прерываются на меньшее время"
             }
           ],
           "last_commit": {
@@ -5175,7 +5175,7 @@
             "stars": 78656,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
-            "pushed_at": "2026-12-31T10:31:52Z",
+            "pushed_at": "2026-12-31T10:36:13Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
             "owner": "grafana"
@@ -5308,7 +5308,7 @@
           "track": "releases",
           "meta": {
             "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-            "stars": 82090,
+            "stars": 82089,
             "url": "https://github.com/netdata/netdata",
             "default_branch": "master",
             "pushed_at": "2026-12-31T09:50:35Z",
@@ -5868,7 +5868,7 @@
           "track": "releases",
           "meta": {
             "description": "Modern Docker Management, Designed for Everyone",
-            "stars": 11374,
+            "stars": 11375,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
             "pushed_at": "2026-12-31T08:48:18Z",
