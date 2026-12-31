@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:29:50.891307Z",
+  "generated_at": "2026-12-31T08:35:09.870668Z",
   "groups": [
     {
       "id": "cores",
@@ -149,7 +149,7 @@
           "track": "releases",
           "meta": {
             "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-            "stars": 37123,
+            "stars": 37124,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
             "pushed_at": "2026-12-31T07:52:58Z",
@@ -907,7 +907,7 @@
           "track": "releases",
           "meta": {
             "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-            "stars": 9475,
+            "stars": 9476,
             "url": "https://github.com/throneproj/Throne",
             "default_branch": "dev",
             "pushed_at": "2026-12-31T03:48:58Z",
@@ -4876,7 +4876,7 @@
               "published_at": "2026-12-30T23:46:42Z",
               "prerelease": false,
               "author": "zerolabnet",
-              "body": "## SSClash v8.3.3\n\nPublished to [zerolabnet/SSClash-Go](https://github.com/zerolabnet/SSClash-Go/releases/tag/v8.3.3).\n\n### Binaries\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\n- `sha256sums.txt` — checksums\n\n"
+              "body": "## SSClash v8.3.3\r\n\r\nfix(dnsfilter): let parental resolvers skip DoH and DoT drops\r\n- CLASH_DNSBYPASS was dropping the filter resolver's Safe Browsing DoH, so grouped clients got no DNS answers. Configured resolver IPs now RETURN before those drops, including when no group is currently intercepting.\r\n\r\nfix(web): match DNS filter badges to the group toggle height\r\n- The on/off badges sat 11px taller than the adjacent switch. They now use the same 23px height.\r\n\r\n### Binaries\r\n- `ssclash-linux-\u003carch\u003e` — static SSClash daemon (16 Linux targets)\r\n- `ssclash-openwrt-service.tar.gz` — OpenWrt `init.d` service files\r\n- `ssclash-keenetic-service.tar.gz` — Keenetic Entware `S99ssclash` init script\r\n- `sha256sums.txt` — checksums\r\n\r\n"
             },
             {
               "name": "v8.3.2",
