@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:33:12.114704Z",
+  "generated_at": "2027-01-01T04:38:30.171395Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43823,
+            "stars": 43822,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-31T04:53:09Z",
@@ -152,7 +152,7 @@
             "stars": 37154,
             "url": "https://github.com/MetaCubeX/mihomo",
             "default_branch": "main",
-            "pushed_at": "2027-01-01T04:00:52Z",
+            "pushed_at": "2027-01-01T04:35:00Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/84378451?v=4",
             "owner": "MetaCubeX"
@@ -165,7 +165,7 @@
               "published_at": "2024-08-12T17:01:02Z",
               "prerelease": true,
               "author": "github-actions[bot]",
-              "body": "Release created at  Fri Jan  1 10:21:51 CST 2027\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: format floats as plain decimals in weak string decoding by @farisbasha in https://github.com/MetaCubeX/mihomo/pull/3682\n* fix: uninitialized padding in vision by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3700\n* chore: make users who are concerned about memory usage happy for wireguard outbound with mips stack by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3701\n* add zero-dep webrtc obfs for hysteria2 outbound by @nxvr443 in https://github.com/MetaCubeX/mihomo/pull/3704\n* fix: tuicv4 panic in ReadFrom by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3719\n* fix: follow the two-week releases of Chrome and Firefox in xhttp headers by @oviron in https://github.com/MetaCubeX/mihomo/pull/3725\n* fix: keep the 0-RTT ticket expiry of vless encryption on the wall clock by @oviron in https://github.com/MetaCubeX/mihomo/pull/3722\n* fix: don't send ALPS in a websocket ClientHello without h2 by @oviron in https://github.com/MetaCubeX/mihomo/pull/3724\n* fix: duplicate proxies in group when multiple filters match by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3729\n* fix webrtc-obfs client handshake race with concurrent ReadFrom by @nxvr443 in https://github.com/MetaCubeX/mihomo/pull/3738\n\n## New Contributors\n* @appshubcc made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3700\n* @nxvr443 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3704\n* @oviron made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3725\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.36...Prerelease-Alpha"
+              "body": "Release created at  Fri Jan  1 12:34:59 CST 2027\nSynchronize Alpha branch code updates, keeping only the latest version\n\u003cbr\u003e\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: format floats as plain decimals in weak string decoding by @farisbasha in https://github.com/MetaCubeX/mihomo/pull/3682\n* fix: uninitialized padding in vision by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3700\n* chore: make users who are concerned about memory usage happy for wireguard outbound with mips stack by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3701\n* add zero-dep webrtc obfs for hysteria2 outbound by @nxvr443 in https://github.com/MetaCubeX/mihomo/pull/3704\n* fix: tuicv4 panic in ReadFrom by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3719\n* fix: follow the two-week releases of Chrome and Firefox in xhttp headers by @oviron in https://github.com/MetaCubeX/mihomo/pull/3725\n* fix: keep the 0-RTT ticket expiry of vless encryption on the wall clock by @oviron in https://github.com/MetaCubeX/mihomo/pull/3722\n* fix: don't send ALPS in a websocket ClientHello without h2 by @oviron in https://github.com/MetaCubeX/mihomo/pull/3724\n* fix: duplicate proxies in group when multiple filters match by @appshubcc in https://github.com/MetaCubeX/mihomo/pull/3729\n* fix webrtc-obfs client handshake race with concurrent ReadFrom by @nxvr443 in https://github.com/MetaCubeX/mihomo/pull/3738\n\n## New Contributors\n* @appshubcc made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3700\n* @nxvr443 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3704\n* @oviron made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3725\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.36...Prerelease-Alpha"
             },
             {
               "name": "v1.19.36",
@@ -5871,7 +5871,7 @@
             "stars": 11384,
             "url": "https://github.com/getarcaneapp/arcane",
             "default_branch": "main",
-            "pushed_at": "2027-01-01T04:16:18Z",
+            "pushed_at": "2027-01-01T04:34:57Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
             "owner": "getarcaneapp"
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "9766ac7",
-            "branch": "refactor/kv-sqlc",
-            "date": "2026-12-31T05:52:45Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/9766ac79012eabc06491c07fa15a3a167084a51a"
+            "sha": "979409e",
+            "branch": "ci/postgres-query-check",
+            "date": "2027-01-01T03:13:50Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/979409e9b30cd605fbd4532390bbfb30ae401e1b"
           }
         },
         {
