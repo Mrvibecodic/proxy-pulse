@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:28:58.393035Z",
+  "generated_at": "2027-01-01T14:34:16.794250Z",
   "groups": [
     {
       "id": "cores",
@@ -509,6 +509,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash clod-v0.1.19-alpha.7",
+              "tag": "clod-v0.1.19-alpha.7",
+              "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.7",
+              "published_at": "2027-01-01T14:30:22Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\nТолько для тестеров.\n\n### Ядро Clod Core\n\n- Если сервер gRPC или XHTTP перестал отвечать, ядро раньше уходит с этого соединения и открывает новое\n- При плохой связи серверы gRPC и XHTTP подключаются надёжнее: одна зависшая попытка больше не задерживает остальные\n- Маскировка соединения под Chrome, Edge и Firefox на серверах gRPC и XHTTP ближе к настоящим браузерам\n\n### Изменено\n\n- Обновлена библиотека программы с исправлением безопасности"
+            },
+            {
               "name": "Clod Clash clod-v0.1.19-alpha.6",
               "tag": "clod-v0.1.19-alpha.6",
               "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.6",
@@ -543,15 +552,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\nТолько для тестеров.\n\n### Ядро Clod Core\n\n- Программы, которые закончили отправку и ждут ответ, больше не теряют его на серверах XHTTP, gRPC и VLESS с шифрованием (encryption), если сервер это поддерживает\n- Ядро больше не падает после многих прерванных загрузок через серверы XHTTP\n- Отпечаток браузера Edge обновлён до свежей версии, раньше он повторял Edge 85\n- Проверена работа с новыми сборками ядра Xray, серверы на прежних версиях работают как раньше"
-            },
-            {
-              "name": "Clod Clash clod-v0.1.19-alpha.2",
-              "tag": "clod-v0.1.19-alpha.2",
-              "url": "https://github.com/Mrvibecodic/clod-clash/releases/tag/clod-v0.1.19-alpha.2",
-              "published_at": "2026-12-23T14:00:28Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "\nТолько для тестеров.\n\n### Ядро Clod Core\n\n- Расширена поддержка серверов на ядре Xray: проверена работа с новой версией 26.12.22, серверы на прежних версиях работают как раньше\n- Серверы XHTTP передают данные с меньшим служебным трафиком\n- Защищённые соединения с серверами, в том числе WebSocket, точнее повторяют поведение браузера Chrome\n- На macOS и Linux первое соединение с серверами VLESS с шифрованием (encryption) после сна компьютера больше не срывается\n\n### Изменено\n\n- Программа быстрее подключается при запуске, а меню в трее доступно сразу\n- Окно из трея открывается без задержки\n- Сохранение настроек ядра и DNS, которое ничего не меняет в работе, больше не перезагружает ядро и не сбрасывает задержки серверов\n- «Соединения», «Логи» и новогодняя Главная меньше нагружают компьютер\n- Программа занимает меньше места\n- На macOS запасное ядро Mihomo ставится в актуальной сборке\n\n### Исправлено\n\n- Стек, строгая маршрутизация и перехват DNS из окна «Режим TUN» применяются сразу\n- Свои правила, серверы и группы применяются, даже если в файле заполнены не все списки\n- Окно открывается там, где его оставили: после лёгкого режима, перезапуска и смены простого режима на расширенный\n- В окне системного прокси снова сохраняется адрес IPv6\n- В окнах портов, туннелей и внешнего CORS повторное нажатие «Сохранить» больше не отправляет настройки дважды"
             }
           ],
           "last_commit": {
@@ -5172,7 +5172,7 @@
           "track": "releases",
           "meta": {
             "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-            "stars": 78711,
+            "stars": 78712,
             "url": "https://github.com/grafana/grafana",
             "default_branch": "main",
             "pushed_at": "2026-12-31T23:01:15Z",
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "c5325b3",
-            "branch": "refactor/passkeys-sqlc",
-            "date": "2026-12-31T16:05:24Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/c5325b3f2b4aefdfa75e5a53a42da138171a5ca4"
+            "sha": "683175f",
+            "branch": "refactor/signin-sqlc",
+            "date": "2026-12-31T18:11:47Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/683175f8bbf701613cc1e70af84e626d568b4c2c"
           }
         },
         {
