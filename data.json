@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:38:35.549193Z",
+  "generated_at": "2027-01-01T11:43:54.590550Z",
   "groups": [
     {
       "id": "cores",
@@ -577,6 +577,15 @@
           },
           "releases": [
             {
+              "name": "Clod Clash для Android android-v0.1.31-alpha.7",
+              "tag": "android-v0.1.31-alpha.7",
+              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.31-alpha.7",
+              "published_at": "2027-01-01T11:42:31Z",
+              "prerelease": true,
+              "author": "github-actions[bot]",
+              "body": "\nТолько для тестеров.\n\n### Исправлено\n\n- Ядро: если сервер gRPC или XHTTP перестал отвечать, ядро раньше уходит с этого соединения и открывает новое.\n- Ядро: при плохой связи серверы gRPC и XHTTP подключаются надёжнее, одна зависшая попытка больше не задерживает остальные.\n- Ядро: маскировка соединения под Chrome, Edge и Firefox на серверах gRPC и XHTTP ближе к настоящим браузерам."
+            },
+            {
               "name": "Clod Clash для Android android-v0.1.31-alpha.6",
               "tag": "android-v0.1.31-alpha.6",
               "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.31-alpha.6",
@@ -611,15 +620,6 @@
               "prerelease": true,
               "author": "github-actions[bot]",
               "body": "\nТолько для тестеров.\n\n### Изменено\n\n- Ядро: отпечаток браузера Edge обновлён до свежей версии, раньше он повторял Edge 85.\n- Ядро: проверена работа с новыми сборками Xray, серверы на прежних версиях работают как раньше.\n\n### Исправлено\n\n- Ядро: приложения, которые закончили отправку и ждут ответ, больше не теряют его на серверах XHTTP, gRPC и VLESS с шифрованием (encryption), если сервер это поддерживает.\n- Ядро больше не падает после многих прерванных загрузок через серверы XHTTP."
-            },
-            {
-              "name": "Clod Clash для Android android-v0.1.31-alpha.2",
-              "tag": "android-v0.1.31-alpha.2",
-              "url": "https://github.com/Mrvibecodic/clod-clash-android/releases/tag/android-v0.1.31-alpha.2",
-              "published_at": "2026-12-22T23:44:58Z",
-              "prerelease": true,
-              "author": "github-actions[bot]",
-              "body": "\nТолько для тестеров.\n\n### Добавлено\n\n- Расширена поддержка серверов на ядре Xray: проверена работа с новой версией 26.12.22, серверы на прежних версиях работают как раньше.\n\n### Изменено\n\n- Ядро: серверы XHTTP передают данные с меньшим служебным трафиком.\n- Ядро: защищённые соединения с серверами, в том числе WebSocket, точнее повторяют поведение браузера Chrome.\n- Приложение занимает меньше места.\n- «Приложения» открываются и сортируются быстрее: список виден сразу, значки подгружаются следом.\n- Главная при включённом VPN меньше нагружает телефон, а в фоне приложение делает меньше лишней работы.\n- Подписка с логотипом провайдера добавляется и обновляется быстрее.\n\n### Исправлено\n\n- Ядро: на серверах VLESS с шифрованием (encryption) первое соединение после сна телефона больше не срывается.\n- Обновление подписки больше не меняет на время режим и настройки работающего VPN.\n- Уведомление больше не остаётся на «Загрузка…», когда VPN уже работает.\n- После заставки не мелькает пустой экран, а логотип и значки групп не мигают при возврате на вкладку.\n- Экспорт журнала в уже существующий файл больше не оставляет в конце старые строки."
             }
           ],
           "last_commit": {
@@ -5036,7 +5036,7 @@
           "track": "releases",
           "meta": {
             "description": "A fancy self-hosted monitoring tool",
-            "stars": 96148,
+            "stars": 96149,
             "url": "https://github.com/louislam/uptime-kuma",
             "default_branch": "master",
             "pushed_at": "2027-01-01T00:04:34Z",
@@ -5228,10 +5228,10 @@
             }
           ],
           "last_commit": {
-            "sha": "aa19314",
-            "branch": "rodrigopk/alerting-step1-fields-constant",
-            "date": "2026-12-30T16:50:23Z",
-            "url": "https://github.com/grafana/grafana/commit/aa1931411bc5d5ddcae2d64c8742b1be5ef32c47"
+            "sha": "2cf42da",
+            "branch": "main",
+            "date": "2026-12-30T21:20:37Z",
+            "url": "https://github.com/grafana/grafana/commit/2cf42da84bb74c3831c0b04378cc24f66805f07c"
           }
         },
         {
