@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:58:55.882552Z",
+  "generated_at": "2027-01-01T09:04:16.173340Z",
   "groups": [
     {
       "id": "cores",
@@ -13,7 +13,7 @@
           "track": "releases",
           "meta": {
             "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-            "stars": 43824,
+            "stars": 43825,
             "url": "https://github.com/XTLS/Xray-core",
             "default_branch": "main",
             "pushed_at": "2026-12-31T04:53:09Z",
@@ -1190,7 +1190,7 @@
             "stars": 4699,
             "url": "https://github.com/openwrt/packages",
             "default_branch": "master",
-            "pushed_at": "2026-12-31T13:36:19Z",
+            "pushed_at": "2027-01-01T09:03:09Z",
             "archived": false,
             "avatar": "https://avatars.githubusercontent.com/u/2528830?v=4",
             "owner": "openwrt"
@@ -1845,6 +1845,83 @@
               "name": "master",
               "commits": [
                 {
+                  "sha": "08b8078",
+                  "message": "etherwake: add missing license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/08b8078c9fa080c62af27d2cae13217b866b2d38"
+                },
+                {
+                  "sha": "60ef16f",
+                  "message": "treewide: fix deprecated SPDX license identifiers",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/60ef16fb214e6ed665cfa18244ddab0e79681209"
+                },
+                {
+                  "sha": "0c38fca",
+                  "message": "treewide: replace license boilerplate with SPDX license identifiers",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/0c38fcad1f3c8944c78fb2b1f4c8891997a1bf4a"
+                },
+                {
+                  "sha": "bef2bef",
+                  "message": "udhcpsnoop: fix license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/bef2bef8f4c503d2cfe6ebf531ef64bf1f067b50"
+                },
+                {
+                  "sha": "3b637b9",
+                  "message": "tdb: fix license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/3b637b9b9018848e497c2d3ec31b87a5fb238002"
+                },
+                {
+                  "sha": "7d7f3c1",
+                  "message": "softethervpn5: fix license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/7d7f3c16dd915201311f90a642f006279b58b109"
+                },
+                {
+                  "sha": "e14c9b1",
+                  "message": "shine: fix license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/e14c9b1dfd25569797fb873cf55b4afb2ce8f6a2"
+                },
+                {
+                  "sha": "474b6e9",
+                  "message": "open-iscsi: fix license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/474b6e9dfcb2dbfbd25f14df9f1bc3406b0976ac"
+                },
+                {
+                  "sha": "e989ad8",
+                  "message": "netdiscover: fix license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/e989ad81e25b91afca7e844f141665cacfd0034f"
+                },
+                {
+                  "sha": "b264c6c",
+                  "message": "libnet-1.2.x: fix license",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/b264c6c63618d03c0e70cb587af599f11f5b6534"
+                },
+                {
+                  "sha": "7d15928",
+                  "message": "LICENSE: update GPL v2.0 text",
+                  "author": "George Sapkin",
+                  "date": "2027-01-01T09:03:09Z",
+                  "url": "https://github.com/openwrt/packages/commit/7d159283001c4bd85c26b4bac6bf8c7108026392"
+                },
+                {
                   "sha": "239931a",
                   "message": "netdata: drop package",
                   "author": "George Sapkin",
@@ -1976,83 +2053,6 @@
                   "author": "Alexandru Ardelean",
                   "date": "2026-12-30T08:47:37Z",
                   "url": "https://github.com/openwrt/packages/commit/7c6afe490aa4b6ca8402c700da242d56f94e1f00"
-                },
-                {
-                  "sha": "8624225",
-                  "message": "ddns-scripts: support multiple domains for bind-nsupdate",
-                  "author": "Albert Lee",
-                  "date": "2026-12-30T08:46:10Z",
-                  "url": "https://github.com/openwrt/packages/commit/86242259ce5440c37977480cf7e953aff6271429"
-                },
-                {
-                  "sha": "52336aa",
-                  "message": "minidlna: change dependency to libffmpeg-mini",
-                  "author": "Maxim Storchak",
-                  "date": "2026-12-29T21:06:58Z",
-                  "url": "https://github.com/openwrt/packages/commit/52336aab4fe15139f90f136de9e1debe5df53ede"
-                },
-                {
-                  "sha": "1978213",
-                  "message": "collectd: remove old hack for modbus detection",
-                  "author": "Hannu Nyman",
-                  "date": "2026-12-29T20:34:18Z",
-                  "url": "https://github.com/openwrt/packages/commit/1978213874ede3da960f5ff3a27cfd1f73e62893"
-                },
-                {
-                  "sha": "6bda3cd",
-                  "message": "openssh: update to 10.7_p2",
-                  "author": "John Audia",
-                  "date": "2026-12-29T19:50:36Z",
-                  "url": "https://github.com/openwrt/packages/commit/6bda3cdcc0fb999c076954f707b5f124fb5fb44b"
-                },
-                {
-                  "sha": "e88d045",
-                  "message": "gophish: install the database migrations in /usr/share",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T18:49:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/e88d045196b978917662bfb82d853f7f8ff9acc6"
-                },
-                {
-                  "sha": "373de6c",
-                  "message": "crun: add test-version.sh",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T18:49:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/373de6c554627f9478425b5e9e05b7d36a73d9b2"
-                },
-                {
-                  "sha": "ae7771f",
-                  "message": "luajit: do not claim support for big-endian ARM",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T18:49:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/ae7771f0550dc0ab47e2baacc9e3e5be457b508e"
-                },
-                {
-                  "sha": "685523c",
-                  "message": "libmraa: do not build on loongarch64 and powerpc64",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T18:49:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/685523c3918cf9518e8600b4ba748fbe3edfb688"
-                },
-                {
-                  "sha": "305819d",
-                  "message": "podman: fix build on 32-bit mips",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T18:49:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/305819d90c23e5b6e2579d2f845d65df723ab4a7"
-                },
-                {
-                  "sha": "f358e79",
-                  "message": "gophish: fix build failures with modernc.org/sqlite",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T18:49:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/f358e797474c5cdeb8d924c14ca39274be6e8b78"
-                },
-                {
-                  "sha": "a109b92",
-                  "message": "libnpupnp: download the source from framagit",
-                  "author": "Alexandru Ardelean",
-                  "date": "2026-12-29T18:49:40Z",
-                  "url": "https://github.com/openwrt/packages/commit/a109b92d77884db7c81fc5822395f1c36e74cb28"
                 }
               ]
             },
@@ -5296,10 +5296,10 @@
             }
           ],
           "last_commit": {
-            "sha": "f82c935",
+            "sha": "1eb9599",
             "branch": "main",
-            "date": "2026-12-31T09:15:13Z",
-            "url": "https://github.com/prometheus/prometheus/commit/f82c9356e3fcb13def71da73e2eb1f73c5fb464f"
+            "date": "2026-12-31T09:17:09Z",
+            "url": "https://github.com/prometheus/prometheus/commit/1eb95994052240c0f9eb634f26c80696a0411ba9"
           }
         },
         {
@@ -5924,10 +5924,10 @@
             }
           ],
           "last_commit": {
-            "sha": "c3e6998",
-            "branch": "refactor/metrics-sqlc",
-            "date": "2026-12-31T07:27:08Z",
-            "url": "https://github.com/getarcaneapp/arcane/commit/c3e6998760d8045c743c69093e3ae0624b7adde4"
+            "sha": "e001982",
+            "branch": "refactor/notifications-sqlc",
+            "date": "2026-12-31T07:06:08Z",
+            "url": "https://github.com/getarcaneapp/arcane/commit/e001982618d9dde533395c283e9841c475145996"
           }
         },
         {
